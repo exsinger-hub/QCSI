@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lso"
+version = "1.0.0"
+description = "Quality-Conditional Set Intervention (QCSI) for multimodal generation (AAAI 2027)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "scipy>=1.9"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.optional-dependencies]
+reproduce = ["scikit-learn>=1.1", "matplotlib>=3.6", "pandas>=1.5"]
+experiments = ["torch>=2.0", "pyyaml>=6.0", "scikit-learn>=1.1", "pandas>=1.5", "nibabel>=5.0",
+               "SimpleITK>=2.3", "rasterio>=1.3", "tifffile>=2023.1", "s2cloudless>=1.7",
+               "scipy>=1.9", "tqdm>=4.64"]
+dev = ["pytest>=7"]
+
+[project.urls]
+Repository = "https://github.com/exsinger-hub/QCSI"
+
+[tool.setuptools.packages.find]
+include = ["lso*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "experiments"]
+addopts = "-q --import-mode=importlib"

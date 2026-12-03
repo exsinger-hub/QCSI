@@ -1,0 +1,7 @@
+extends: paper.yaml
+paths:
+  out: outputs/ixi/short
+  checkpoint: train/latest.pt
+training:
+  max_steps: 3000
+  fixed_endpoint: true

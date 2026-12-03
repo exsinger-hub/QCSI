@@ -1,0 +1,300 @@
+{
+ "baseline": "actual stored all-zero-present reference, not a legal native empty set",
+ "checks": {
+  "mobius_max_abs_error": 1.0658141036401503e-14,
+  "shapley_efficiency_max_abs_error": 1.0658141036401503e-14,
+  "stored_shapley_max_abs_error": 2.220446049250313e-16
+ },
+ "groups": {
+  "bias": {
+   "all_source_sign_disagreement": {
+    "ci95": [
+     0.24723048941798945,
+     0.2705450148809524
+    ],
+    "mean": 0.2588045634920635,
+    "n_patients": 224,
+    "n_rows": 16128
+   },
+   "anchored_comp": {
+    "complementary_prevalence": 0.0018601190476190475,
+    "disagreement_rate_complementary": 0.43333333333333335,
+    "disagreement_rate_nonpositive": 0.3146353584296186,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.0025600630169358013,
+    "n_pairs": 16128,
+    "n_patients": 224,
+    "paired_difference": 0.11869797490371475,
+    "paired_difference_ci95": [
+     -0.32221455722887393,
+     0.22634314137631872
+    ],
+    "valid_draws": 9836
+   },
+   "conditional_comp": {
+    "complementary_prevalence": 0.34052579365079366,
+    "disagreement_rate_complementary": 0.3610706482155863,
+    "disagreement_rate_nonpositive": 0.29099285445656264,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.39050807404489957,
+    "n_pairs": 16128,
+    "n_patients": 224,
+    "paired_difference": 0.07007779375902368,
+    "paired_difference_ci95": [
+     0.051624406985187644,
+     0.08888508700984954
+    ],
+    "valid_draws": 10000
+   }
+  },
+  "misregistration": {
+   "all_source_sign_disagreement": {
+    "ci95": [
+     0.18168506117724878,
+     0.19879884534832462
+    ],
+    "mean": 0.19021439594356274,
+    "n_patients": 224,
+    "n_rows": 48384
+   },
+   "anchored_comp": {
+    "complementary_prevalence": 0.003430886243386243,
+    "disagreement_rate_complementary": 0.3253012048192771,
+    "disagreement_rate_nonpositive": 0.5071550043552201,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.0022033621674555246,
+    "n_pairs": 48384,
+    "n_patients": 224,
+    "paired_difference": -0.181853799535943,
+    "paired_difference_ci95": [
+     -0.359466855934694,
+     -0.06950161568980572
+    ],
+    "valid_draws": 10000
+   },
+   "conditional_comp": {
+    "complementary_prevalence": 0.8215525793650794,
+    "disagreement_rate_complementary": 0.4881509433962264,
+    "disagreement_rate_nonpositive": 0.591151262450776,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.7917414721723519,
+    "n_pairs": 48384,
+    "n_patients": 224,
+    "paired_difference": -0.1030003190545496,
+    "paired_difference_ci95": [
+     -0.12632450302276807,
+     -0.08022131529467183
+    ],
+    "valid_draws": 10000
+   }
+  },
+  "motion": {
+   "all_source_sign_disagreement": {
+    "ci95": [
+     0.2584325396825397,
+     0.27823247354497355
+    ],
+    "mean": 0.26822916666666663,
+    "n_patients": 224,
+    "n_rows": 16128
+   },
+   "anchored_comp": {
+    "complementary_prevalence": 0.004774305555555556,
+    "disagreement_rate_complementary": 0.24675324675324675,
+    "disagreement_rate_nonpositive": 0.5197806990218677,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.002272183688112892,
+    "n_pairs": 16128,
+    "n_patients": 224,
+    "paired_difference": -0.273027452268621,
+    "paired_difference_ci95": [
+     -0.5052199959121453,
+     -0.08957433022833834
+    ],
+    "valid_draws": 10000
+   },
+   "conditional_comp": {
+    "complementary_prevalence": 0.47631448412698413,
+    "disagreement_rate_complementary": 0.5545430877375683,
+    "disagreement_rate_nonpositive": 0.4856736916883732,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.5094475005979431,
+    "n_pairs": 16128,
+    "n_patients": 224,
+    "paired_difference": 0.06886939604919512,
+    "paired_difference_ci95": [
+     0.048738891811644564,
+     0.0893872260802951
+    ],
+    "valid_draws": 10000
+   }
+  },
+  "noise": {
+   "all_source_sign_disagreement": {
+    "ci95": [
+     0.250041335978836,
+     0.27314814814814814
+    ],
+    "mean": 0.2614500661375661,
+    "n_patients": 224,
+    "n_rows": 16128
+   },
+   "anchored_comp": {
+    "complementary_prevalence": 0.0025421626984126985,
+    "disagreement_rate_complementary": 0.36585365853658536,
+    "disagreement_rate_nonpositive": 0.3512774289799217,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.002647370278856336,
+    "n_pairs": 16128,
+    "n_patients": 224,
+    "paired_difference": 0.014576229556663656,
+    "paired_difference_ci95": [
+     -0.3522775038758142,
+     0.16254838797857285
+    ],
+    "valid_draws": 10000
+   },
+   "conditional_comp": {
+    "complementary_prevalence": 0.3598090277777778,
+    "disagreement_rate_complementary": 0.3904876787868344,
+    "disagreement_rate_nonpositive": 0.32929782082324455,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.3999294034592305,
+    "n_pairs": 16128,
+    "n_patients": 224,
+    "paired_difference": 0.06118985796358983,
+    "paired_difference_ci95": [
+     0.04362528769961936,
+     0.07880690120799326
+    ],
+    "valid_draws": 10000
+   }
+  },
+  "overall": {
+   "all_source_sign_disagreement": {
+    "ci95": [
+     0.22251973792989413,
+     0.2330029555224869
+    ],
+    "mean": 0.2277364417989419,
+    "n_patients": 224,
+    "n_rows": 161280
+   },
+   "anchored_comp": {
+    "complementary_prevalence": 0.003019593253968254,
+    "disagreement_rate_complementary": 0.31006160164271046,
+    "disagreement_rate_nonpositive": 0.49101018079145237,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.0019089277135849916,
+    "n_pairs": 161280,
+    "n_patients": 224,
+    "paired_difference": -0.1809485791487419,
+    "paired_difference_ci95": [
+     -0.33937634875251516,
+     -0.08182830087350916
+    ],
+    "valid_draws": 10000
+   },
+   "conditional_comp": {
+    "complementary_prevalence": 0.644202628968254,
+    "disagreement_rate_complementary": 0.49903269584299836,
+    "disagreement_rate_nonpositive": 0.47494902671522926,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.655457510555991,
+    "n_pairs": 161280,
+    "n_patients": 224,
+    "paired_difference": 0.024083669127769103,
+    "paired_difference_ci95": [
+     0.005271418483287965,
+     0.04266562079812717
+    ],
+    "valid_draws": 10000
+   }
+  },
+  "regional_dropout": {
+   "all_source_sign_disagreement": {
+    "ci95": [
+     0.32262731481481477,
+     0.3385003306878306
+    ],
+    "mean": 0.3305224867724867,
+    "n_patients": 224,
+    "n_rows": 16128
+   },
+   "anchored_comp": {
+    "complementary_prevalence": 0.002666170634920635,
+    "disagreement_rate_complementary": 0.32558139534883723,
+    "disagreement_rate_nonpositive": 0.6168479950264222,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.0014090177133655394,
+    "n_pairs": 16128,
+    "n_patients": 224,
+    "paired_difference": -0.29126659967758495,
+    "paired_difference_ci95": [
+     -0.6276991809381981,
+     -0.12455680809779145
+    ],
+    "valid_draws": 9976
+   },
+   "conditional_comp": {
+    "complementary_prevalence": 0.41573660714285715,
+    "disagreement_rate_complementary": 0.6541387024608502,
+    "disagreement_rate_nonpositive": 0.588984399872652,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.4414251207729469,
+    "n_pairs": 16128,
+    "n_patients": 224,
+    "paired_difference": 0.0651543025881981,
+    "paired_difference_ci95": [
+     0.043772204405226355,
+     0.0864544089430685
+    ],
+    "valid_draws": 10000
+   }
+  },
+  "subject_swap": {
+   "all_source_sign_disagreement": {
+    "ci95": [
+     0.18548797123015884,
+     0.20630787037037054
+    ],
+    "mean": 0.19590498236331585,
+    "n_patients": 224,
+    "n_rows": 48384
+   },
+   "anchored_comp": {
+    "complementary_prevalence": 0.002686838624338624,
+    "disagreement_rate_complementary": 0.27692307692307694,
+    "disagreement_rate_nonpositive": 0.5287851784308036,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.001408891671884784,
+    "n_pairs": 48384,
+    "n_patients": 224,
+    "paired_difference": -0.2518621015077267,
+    "paired_difference_ci95": [
+     -0.34194086250366057,
+     -0.0827863336502486
+    ],
+    "valid_draws": 10000
+   },
+   "conditional_comp": {
+    "complementary_prevalence": 0.7949942129629629,
+    "disagreement_rate_complementary": 0.508228259456649,
+    "disagreement_rate_nonpositive": 0.605202137312229,
+    "estimand": "pooled pair-conditional rates, bootstrap whole patients (not separate patient subsets)",
+    "fraction_disagreements_in_complementary": 0.7650673137132122,
+    "n_pairs": 48384,
+    "n_patients": 224,
+    "paired_difference": -0.09697387785558009,
+    "paired_difference_ci95": [
+     -0.12364469801462191,
+     -0.07028719242474525
+    ],
+    "valid_draws": 10000
+   }
+  }
+ },
+ "n_case_seed_rows": 80640,
+ "row_sha256": "6b1cd47c2708b755fac7aa97c6666db396f7b1ef2b0ae20ef28857eb93161549",
+ "status": "COMPLETE"
+}

@@ -1,0 +1,2164 @@
+{
+  "endpoints": {
+    "analysis_source_sha256": "str",
+    "bootstrap": {
+      "draws": "int",
+      "interval": "str",
+      "seed": "int",
+      "unit": "str"
+    },
+    "cases_per_cell": "int",
+    "cells": {
+      "bias_position0_severity0.25": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "bias_position0_severity0.5": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "bias_position0_severity0.75": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "bias_position0_severity1.0": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "bias_position1_severity0.25": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "bias_position1_severity0.5": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "bias_position1_severity0.75": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "bias_position1_severity1.0": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "ghost_position0_severity0.5": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "ghost_position0_severity1.0": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "ghost_position1_severity0.5": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "ghost_position1_severity1.0": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "motion_position0_severity0.25": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "motion_position0_severity0.5": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "motion_position0_severity0.75": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "motion_position0_severity1.0": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "motion_position1_severity0.25": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "motion_position1_severity0.5": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "motion_position1_severity0.75": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "motion_position1_severity1.0": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "noise_position0_severity0.25": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "noise_position0_severity0.5": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "noise_position0_severity0.75": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "noise_position0_severity1.0": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "noise_position1_severity0.25": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "noise_position1_severity0.5": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "noise_position1_severity0.75": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "noise_position1_severity1.0": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "resolution_position0_severity0.5": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "resolution_position0_severity1.0": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "resolution_position1_severity0.5": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      },
+      "resolution_position1_severity1.0": {
+        "corruption_position": "int",
+        "corruption_severity": "float",
+        "family": "str",
+        "metrics": {
+          "masked_psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "masked_ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "psnr": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          },
+          "ssim": {
+            "delta_definition": "str",
+            "drop_patient_mean": "float",
+            "keep_patient_mean": "float",
+            "mean": "float",
+            "metric": "str",
+            "n_cases": "int",
+            "n_patients": "int",
+            "patient_bootstrap_95_ci": [
+              "float"
+            ]
+          }
+        }
+      }
+    },
+    "n_cells": "int",
+    "n_patients": "int",
+    "raw_sha256": "str",
+    "schema": "str",
+    "table1_cell_rule": "str",
+    "target_access": "bool"
+  },
+  "position0": {
+    "status": "str",
+    "population": "str",
+    "source": "str",
+    "source_sha256": "str",
+    "n_patients": "int",
+    "n_rows": "int",
+    "K_values": [
+      "int"
+    ],
+    "bootstrap": {
+      "draws": "int",
+      "seed": "int",
+      "unit": "str"
+    },
+    "groups": {
+      "overall": {
+        "n_patients": "int",
+        "n_rows": "int",
+        "severity_values": [
+          "float"
+        ],
+        "metrics": {
+          "ssim_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          },
+          "psnr_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          }
+        }
+      },
+      "bias": {
+        "n_patients": "int",
+        "n_rows": "int",
+        "severity_values": [
+          "float"
+        ],
+        "metrics": {
+          "ssim_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          },
+          "psnr_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          }
+        }
+      },
+      "ghost": {
+        "n_patients": "int",
+        "n_rows": "int",
+        "severity_values": [
+          "float"
+        ],
+        "metrics": {
+          "ssim_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          },
+          "psnr_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          }
+        }
+      },
+      "motion": {
+        "n_patients": "int",
+        "n_rows": "int",
+        "severity_values": [
+          "float"
+        ],
+        "metrics": {
+          "ssim_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          },
+          "psnr_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          }
+        }
+      },
+      "noise": {
+        "n_patients": "int",
+        "n_rows": "int",
+        "severity_values": [
+          "float"
+        ],
+        "metrics": {
+          "ssim_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          },
+          "psnr_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          }
+        }
+      },
+      "resolution": {
+        "n_patients": "int",
+        "n_rows": "int",
+        "severity_values": [
+          "float"
+        ],
+        "metrics": {
+          "ssim_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          },
+          "psnr_brain": {
+            "H": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "V": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            },
+            "U": {
+              "mean": "float",
+              "ci95": [
+                "float"
+              ],
+              "n_patients": "int",
+              "n_rows": "int"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+# Run from the repository root. Relative paths are relative to that directory.
+data_root: data/sen12mscrts
+out: outputs/sen12mscrts
+device: cuda
+seed: 2027
+threads: 4
+paths:
+  raw: raw
+  prepared: prepared
+  archives: archives
+  splits: experiments/sen12mscrts/splits.json
+  train_checksums: experiments/sen12mscrts/checksums/official_train_checksums.sha512
+  test_checksums: experiments/sen12mscrts/checksums/official_test_checksums.sha512
+  published_context: experiments/sen12mscrts/published_context.json
+  checkpoint: null                  # <out>/best.pt
+  validation_arrays: null           # <out>/eval_val.npz
+  test_arrays: null                 # <out>/eval_test.npz
+download:
+  train_url: https://dataserv.ub.tum.de/s/m1639953/download?path=/&files={name}
+  test_url: https://dataserv.ub.tum.de/s/m1659251/download?path=/&files={name}
+  regions: [africa, america, asiaEast, asiaWest, europa]
+  sensors: [s2, s1]
+  timeout: 60
+prepare:
+  image_size: 256
+  workers: 8
+  shard_size: 16
+  cloud_threshold: 0.4
+  cloud_average_over: 4
+  cloud_dilation_size: 2
+  cloud_threads: 2
+  target_max_coverage: 0.001
+model:
+  width: [64, 128, 256, 512]
+  blocks: 2
+train:
+  steps: 60000
+  global_batch: 16
+  microbatch: 1
+  precision: bf16
+  workers: 4
+  validation_workers: 2
+  validation_every: 3000
+  validation_cap: 256
+  inference_batch: 1
+  block_size: 16
+  shuffle_buffer: 32
+  learning_rate: 0.0002
+  betas: [0.9, 0.99]
+  weight_decay: 0.0001
+  warmup_steps: 1000
+  gradient_clip: 1.0
+  ssim_weight: 0.5
+  log_every: 25
+evaluate:
+  batch_size: 1
+  workers: 4
+  precision: bf16
+analysis:
+  bootstrap_draws: 10000
+  bootstrap_seed: 2027
+  delta: 0.002
+  cloud_bins: [0, 0.1, 0.25, 0.5, 0.75, 0.9, 1.000001]
+  cloudy_min: 0.5
+  clearer_peer_max: 0.1
+  logistic_C: 1
+  logistic_max_iter: 2000

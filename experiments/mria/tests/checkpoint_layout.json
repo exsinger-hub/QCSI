@@ -1,0 +1,499 @@
+{
+  "encoder._fallback.net.0.weight": [
+    64,
+    1,
+    3,
+    3
+  ],
+  "encoder._fallback.net.0.bias": [
+    64
+  ],
+  "encoder._fallback.net.1.weight": [
+    64
+  ],
+  "encoder._fallback.net.1.bias": [
+    64
+  ],
+  "encoder._fallback.net.3.weight": [
+    64,
+    64,
+    3,
+    3
+  ],
+  "encoder._fallback.net.3.bias": [
+    64
+  ],
+  "encoder._fallback.net.4.weight": [
+    64
+  ],
+  "encoder._fallback.net.4.bias": [
+    64
+  ],
+  "encoder._fallback.net.6.weight": [
+    128,
+    64,
+    3,
+    3
+  ],
+  "encoder._fallback.net.6.bias": [
+    128
+  ],
+  "encoder._fallback.net.7.weight": [
+    128
+  ],
+  "encoder._fallback.net.7.bias": [
+    128
+  ],
+  "encoder._fallback.net.9.weight": [
+    256,
+    128,
+    3,
+    3
+  ],
+  "encoder._fallback.net.9.bias": [
+    256
+  ],
+  "encoder._fallback.net.10.weight": [
+    256
+  ],
+  "encoder._fallback.net.10.bias": [
+    256
+  ],
+  "tokens.tokens": [
+    4,
+    128
+  ],
+  "tokens.unk": [
+    128
+  ],
+  "hrgf.mlp_rel.0.weight": [
+    128,
+    512
+  ],
+  "hrgf.mlp_rel.0.bias": [
+    128
+  ],
+  "hrgf.mlp_rel.2.weight": [
+    1,
+    128
+  ],
+  "hrgf.mlp_rel.2.bias": [
+    1
+  ],
+  "hrgf.mlp_tau.0.weight": [
+    128,
+    384
+  ],
+  "hrgf.mlp_tau.0.bias": [
+    128
+  ],
+  "hrgf.mlp_tau.2.weight": [
+    1,
+    128
+  ],
+  "hrgf.mlp_tau.2.bias": [
+    1
+  ],
+  "hrgf.conv_w.weight": [
+    1,
+    512,
+    1,
+    1
+  ],
+  "hrgf.conv_w.bias": [
+    1
+  ],
+  "hrgf.hemis_combine.weight": [
+    256,
+    512,
+    1,
+    1
+  ],
+  "hrgf.hemis_combine.bias": [
+    256
+  ],
+  "decoder.in_block.conv1.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "decoder.in_block.conv1.bias": [
+    256
+  ],
+  "decoder.in_block.norm1.weight": [
+    256
+  ],
+  "decoder.in_block.norm1.bias": [
+    256
+  ],
+  "decoder.in_block.conv2.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "decoder.in_block.conv2.bias": [
+    256
+  ],
+  "decoder.in_block.norm2.weight": [
+    256
+  ],
+  "decoder.in_block.norm2.bias": [
+    256
+  ],
+  "decoder.in_block.film.weight": [
+    1024,
+    128
+  ],
+  "decoder.in_block.film.bias": [
+    1024
+  ],
+  "decoder.down1.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "decoder.down1.bias": [
+    256
+  ],
+  "decoder.enc1.conv1.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "decoder.enc1.conv1.bias": [
+    256
+  ],
+  "decoder.enc1.norm1.weight": [
+    256
+  ],
+  "decoder.enc1.norm1.bias": [
+    256
+  ],
+  "decoder.enc1.conv2.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "decoder.enc1.conv2.bias": [
+    256
+  ],
+  "decoder.enc1.norm2.weight": [
+    256
+  ],
+  "decoder.enc1.norm2.bias": [
+    256
+  ],
+  "decoder.enc1.film.weight": [
+    1024,
+    128
+  ],
+  "decoder.enc1.film.bias": [
+    1024
+  ],
+  "decoder.down2.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "decoder.down2.bias": [
+    256
+  ],
+  "decoder.bottleneck.conv1.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "decoder.bottleneck.conv1.bias": [
+    256
+  ],
+  "decoder.bottleneck.norm1.weight": [
+    256
+  ],
+  "decoder.bottleneck.norm1.bias": [
+    256
+  ],
+  "decoder.bottleneck.conv2.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "decoder.bottleneck.conv2.bias": [
+    256
+  ],
+  "decoder.bottleneck.norm2.weight": [
+    256
+  ],
+  "decoder.bottleneck.norm2.bias": [
+    256
+  ],
+  "decoder.bottleneck.film.weight": [
+    1024,
+    128
+  ],
+  "decoder.bottleneck.film.bias": [
+    1024
+  ],
+  "decoder.up1.weight": [
+    256,
+    256,
+    2,
+    2
+  ],
+  "decoder.up1.bias": [
+    256
+  ],
+  "decoder.dec1.conv1.weight": [
+    256,
+    512,
+    3,
+    3
+  ],
+  "decoder.dec1.conv1.bias": [
+    256
+  ],
+  "decoder.dec1.norm1.weight": [
+    256
+  ],
+  "decoder.dec1.norm1.bias": [
+    256
+  ],
+  "decoder.dec1.conv2.weight": [
+    256,
+    256,
+    3,
+    3
+  ],
+  "decoder.dec1.conv2.bias": [
+    256
+  ],
+  "decoder.dec1.norm2.weight": [
+    256
+  ],
+  "decoder.dec1.norm2.bias": [
+    256
+  ],
+  "decoder.dec1.film.weight": [
+    1024,
+    128
+  ],
+  "decoder.dec1.film.bias": [
+    1024
+  ],
+  "decoder.dec1.skip.weight": [
+    256,
+    512,
+    1,
+    1
+  ],
+  "decoder.dec1.skip.bias": [
+    256
+  ],
+  "decoder.up2.weight": [
+    256,
+    128,
+    2,
+    2
+  ],
+  "decoder.up2.bias": [
+    128
+  ],
+  "decoder.dec2.conv1.weight": [
+    128,
+    384,
+    3,
+    3
+  ],
+  "decoder.dec2.conv1.bias": [
+    128
+  ],
+  "decoder.dec2.norm1.weight": [
+    128
+  ],
+  "decoder.dec2.norm1.bias": [
+    128
+  ],
+  "decoder.dec2.conv2.weight": [
+    128,
+    128,
+    3,
+    3
+  ],
+  "decoder.dec2.conv2.bias": [
+    128
+  ],
+  "decoder.dec2.norm2.weight": [
+    128
+  ],
+  "decoder.dec2.norm2.bias": [
+    128
+  ],
+  "decoder.dec2.film.weight": [
+    512,
+    128
+  ],
+  "decoder.dec2.film.bias": [
+    512
+  ],
+  "decoder.dec2.skip.weight": [
+    128,
+    384,
+    1,
+    1
+  ],
+  "decoder.dec2.skip.bias": [
+    128
+  ],
+  "decoder.up3.weight": [
+    128,
+    64,
+    2,
+    2
+  ],
+  "decoder.up3.bias": [
+    64
+  ],
+  "decoder.dec3.conv1.weight": [
+    64,
+    64,
+    3,
+    3
+  ],
+  "decoder.dec3.conv1.bias": [
+    64
+  ],
+  "decoder.dec3.norm1.weight": [
+    64
+  ],
+  "decoder.dec3.norm1.bias": [
+    64
+  ],
+  "decoder.dec3.conv2.weight": [
+    64,
+    64,
+    3,
+    3
+  ],
+  "decoder.dec3.conv2.bias": [
+    64
+  ],
+  "decoder.dec3.norm2.weight": [
+    64
+  ],
+  "decoder.dec3.norm2.bias": [
+    64
+  ],
+  "decoder.dec3.film.weight": [
+    256,
+    128
+  ],
+  "decoder.dec3.film.bias": [
+    256
+  ],
+  "decoder.up4.weight": [
+    64,
+    32,
+    2,
+    2
+  ],
+  "decoder.up4.bias": [
+    32
+  ],
+  "decoder.dec4.conv1.weight": [
+    32,
+    32,
+    3,
+    3
+  ],
+  "decoder.dec4.conv1.bias": [
+    32
+  ],
+  "decoder.dec4.norm1.weight": [
+    32
+  ],
+  "decoder.dec4.norm1.bias": [
+    32
+  ],
+  "decoder.dec4.conv2.weight": [
+    32,
+    32,
+    3,
+    3
+  ],
+  "decoder.dec4.conv2.bias": [
+    32
+  ],
+  "decoder.dec4.norm2.weight": [
+    32
+  ],
+  "decoder.dec4.norm2.bias": [
+    32
+  ],
+  "decoder.dec4.film.weight": [
+    128,
+    128
+  ],
+  "decoder.dec4.film.bias": [
+    128
+  ],
+  "decoder.head.weight": [
+    1,
+    32,
+    1,
+    1
+  ],
+  "decoder.head.bias": [
+    1
+  ],
+  "target_exchange.q.weight": [
+    64,
+    256,
+    1,
+    1
+  ],
+  "target_exchange.k.weight": [
+    64,
+    256,
+    1,
+    1
+  ],
+  "target_exchange.v.weight": [
+    256,
+    256,
+    1,
+    1
+  ],
+  "target_exchange.tq.weight": [
+    64,
+    128
+  ],
+  "target_exchange.tk.weight": [
+    64,
+    128
+  ],
+  "target_exchange.mix.0.weight": [
+    256,
+    512,
+    3,
+    3
+  ],
+  "target_exchange.mix.0.bias": [
+    256
+  ],
+  "target_exchange.out.weight": [
+    256,
+    256,
+    1,
+    1
+  ],
+  "target_exchange.out.bias": [
+    256
+  ]
+}

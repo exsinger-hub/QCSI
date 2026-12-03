@@ -1,0 +1,7 @@
+{
+ "index": 3,
+ "uuid": "GPU-738c70db-86e8-78d2-8601-80f8234d4321",
+ "inventory": "0, GPU-a045dc25-fe10-df7f-0ba1-48b8e62053e2, 2570, 92\n1, GPU-e09bf5ae-f2a8-2951-5f08-e2bc85b1d812, 2270, 0\n2, GPU-f22c5c5d-3353-5e90-1027-3d7e01ce4e59, 2570, 79\n3, GPU-738c70db-86e8-78d2-8601-80f8234d4321, 10, 0\n",
+ "processes": "GPU-a045dc25-fe10-df7f-0ba1-48b8e62053e2\nGPU-a045dc25-fe10-df7f-0ba1-48b8e62053e2\nGPU-e09bf5ae-f2a8-2951-5f08-e2bc85b1d812\nGPU-e09bf5ae-f2a8-2951-5f08-e2bc85b1d812\nGPU-f22c5c5d-3353-5e90-1027-3d7e01ce4e59\nGPU-f22c5c5d-3353-5e90-1027-3d7e01ce4e59\n",
+ "unix_time": 1793028242.4696784
+}

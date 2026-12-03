@@ -1,0 +1,444 @@
+{
+ "schema": "g1-seed-macro-detection-v1",
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2027,
+  "unit": "patient cluster",
+  "stratified": false
+ },
+ "estimand": "mean across seeds within family; equal-weight families; paired resamples shared by all channels/seeds/families",
+ "sources": [
+  {
+   "cohort": "old24",
+   "role": "core",
+   "seed": 21,
+   "remote": "<server_path>",
+   "sha256": "072ea68f1fe8895dc163fb8939c91b098feeda4392c79afdfea53baaeb8e52f2",
+   "local": "old24/core/seed_21/source_records.jsonl"
+  },
+  {
+   "cohort": "old24",
+   "role": "core",
+   "seed": 22,
+   "remote": "<server_path>",
+   "sha256": "bb4e2e5ee25bd3ea9b1fadf794cf06607c392ddedab792210059d4afc4807082",
+   "local": "old24/core/seed_22/source_records.jsonl"
+  },
+  {
+   "cohort": "old24",
+   "role": "core",
+   "seed": 23,
+   "remote": "<server_path>",
+   "sha256": "162a70d6a9e8c8e4d411a92e13981937ba04f6c4761ca0e7faf6567703ff1925",
+   "local": "old24/core/seed_23/source_records.jsonl"
+  },
+  {
+   "cohort": "old24",
+   "role": "continuity",
+   "seed": 21,
+   "remote": "<server_path>",
+   "sha256": "29cb84a53b2f968d36b6122437825a587230cc146f0ceb131d974d24bcd03633",
+   "local": "old24/continuity/seed_21/source_records.jsonl"
+  },
+  {
+   "cohort": "old24",
+   "role": "continuity",
+   "seed": 22,
+   "remote": "<server_path>",
+   "sha256": "506133accdaee141ed554b93bd759b5929801dd0351cb2af2afe1a23ee8c35ad",
+   "local": "old24/continuity/seed_22/source_records.jsonl"
+  },
+  {
+   "cohort": "old24",
+   "role": "continuity",
+   "seed": 23,
+   "remote": "<server_path>",
+   "sha256": "305780092a12f35b2a61af79c160b28c0e112f101732e9c3b470dbc8a20ca71f",
+   "local": "old24/continuity/seed_23/source_records.jsonl"
+  },
+  {
+   "cohort": "new224",
+   "role": "core",
+   "seed": 21,
+   "remote": "<server_path>",
+   "local": "new224/core/seed_21/source_records.jsonl",
+   "sha256": "10a5a12a24d9a0baa4a738e8fc7c5d69fbdb15baf1c7f182af5ad73048d17d3f"
+  },
+  {
+   "cohort": "new224",
+   "role": "core",
+   "seed": 22,
+   "remote": "<server_path>",
+   "local": "new224/core/seed_22/source_records.jsonl",
+   "sha256": "e2cd1df2a747d78abef20cb95c2289e635a17aef5a1c9c31671b4408b0f12103"
+  },
+  {
+   "cohort": "new224",
+   "role": "core",
+   "seed": 23,
+   "remote": "<server_path>",
+   "local": "new224/core/seed_23/source_records.jsonl",
+   "sha256": "7f548a90792fa0febee851f8396398e9fda739647d9ad083e900c18d98732b00"
+  },
+  {
+   "cohort": "new224",
+   "role": "continuity",
+   "seed": 21,
+   "remote": "<server_path>",
+   "local": "new224/continuity/seed_21/source_records.jsonl",
+   "sha256": "a6166012ef0b76f14659e55d65d131a667532f0b02f9a8991b6e7a805526b125"
+  },
+  {
+   "cohort": "new224",
+   "role": "continuity",
+   "seed": 22,
+   "remote": "<server_path>",
+   "local": "new224/continuity/seed_22/source_records.jsonl",
+   "sha256": "cb2841f37c1347243814ef207efe925103fac95dc20cf0d1c1ef0b6600bd5a34"
+  },
+  {
+   "cohort": "new224",
+   "role": "continuity",
+   "seed": 23,
+   "remote": "<server_path>",
+   "local": "new224/continuity/seed_23/source_records.jsonl",
+   "sha256": "f096fc2ba84c38c8a74358965b748c1201fccc46a1bfad23ff6ea39bbe7108dc"
+  }
+ ],
+ "groups": {
+  "old24": {
+   "bias": {
+    "unary": {
+     "auc": 0.6559606481481481,
+     "ci95": [
+      0.6207682291666666,
+      0.7078278718171296
+     ],
+     "n_patients": 24
+    },
+    "relational": {
+     "auc": 0.528686021090535,
+     "ci95": [
+      0.5199749730742027,
+      0.5354456520865484
+     ],
+     "n_patients": 24
+    },
+    "relational_minus_unary": {
+     "mean": -0.12727462705761317,
+     "ci95": [
+      -0.17640863112461425,
+      -0.09597394024884265
+     ],
+     "n_patients": 24
+    }
+   },
+   "misregistration": {
+    "unary": {
+     "auc": 0.6789641203703703,
+     "ci95": [
+      0.6562377427340534,
+      0.707347125771605
+     ],
+     "n_patients": 24
+    },
+    "relational": {
+     "auc": 0.8086955589849109,
+     "ci95": [
+      0.7731039248703274,
+      0.8503660658150435
+     ],
+     "n_patients": 24
+    },
+    "relational_minus_unary": {
+     "mean": 0.1297314386145405,
+     "ci95": [
+      0.08690256433613408,
+      0.1768784371695673
+     ],
+     "n_patients": 24
+    }
+   },
+   "motion": {
+    "unary": {
+     "auc": 0.7297092013888888,
+     "ci95": [
+      0.6461579499421296,
+      0.8249095775462963
+     ],
+     "n_patients": 24
+    },
+    "relational": {
+     "auc": 0.7126093106995884,
+     "ci95": [
+      0.6744664572884514,
+      0.759499582047325
+     ],
+     "n_patients": 24
+    },
+    "relational_minus_unary": {
+     "mean": -0.0170998906893004,
+     "ci95": [
+      -0.11180861987204221,
+      0.07394642771026226
+     ],
+     "n_patients": 24
+    }
+   },
+   "noise": {
+    "unary": {
+     "auc": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_patients": 24
+    },
+    "relational": {
+     "auc": 0.6323362750771605,
+     "ci95": [
+      0.6062562291023662,
+      0.6648463622042181
+     ],
+     "n_patients": 24
+    },
+    "relational_minus_unary": {
+     "mean": -0.3676637249228395,
+     "ci95": [
+      -0.39374377089763374,
+      -0.33515363779578194
+     ],
+     "n_patients": 24
+    }
+   },
+   "regional_dropout": {
+    "unary": {
+     "auc": 0.7300528067129629,
+     "ci95": [
+      0.6998688874421296,
+      0.7669650607638888
+     ],
+     "n_patients": 24
+    },
+    "relational": {
+     "auc": 0.5660023630401234,
+     "ci95": [
+      0.5556759178883744,
+      0.5835485387731482
+     ],
+     "n_patients": 24
+    },
+    "relational_minus_unary": {
+     "mean": -0.1640504436728395,
+     "ci95": [
+      -0.1999852812339249,
+      -0.13003698278356493
+     ],
+     "n_patients": 24
+    }
+   },
+   "subject_swap": {
+    "unary": {
+     "auc": 0.44275655864197533,
+     "ci95": [
+      0.3937349295910494,
+      0.4825071735146605
+     ],
+     "n_patients": 24
+    },
+    "relational": {
+     "auc": 0.8551555087591449,
+     "ci95": [
+      0.8108802994255829,
+      0.9008958409243542
+     ],
+     "n_patients": 24
+    },
+    "relational_minus_unary": {
+     "mean": 0.4123989501171696,
+     "ci95": [
+      0.35065046117684046,
+      0.4853103253958047
+     ],
+     "n_patients": 24
+    }
+   },
+   "family_equalized_difference": {
+    "mean": -0.022326382935147077,
+    "ci95": [
+     -0.05259214848066461,
+     0.005753707246180041
+    ],
+    "n_patients": 24
+   }
+  },
+  "new224": {
+   "bias": {
+    "unary": {
+     "auc": 0.617945249388818,
+     "ci95": [
+      0.6049046834309896,
+      0.6329641329187925
+     ],
+     "n_patients": 224
+    },
+    "relational": {
+     "auc": 0.5246689523248536,
+     "ci95": [
+      0.5224228781817633,
+      0.5268946122150032
+     ],
+     "n_patients": 224
+    },
+    "relational_minus_unary": {
+     "mean": -0.09327629706396445,
+     "ci95": [
+      -0.10801533059648559,
+      -0.08058341063069115
+     ],
+     "n_patients": 224
+    }
+   },
+   "misregistration": {
+    "unary": {
+     "auc": 0.6688133695318405,
+     "ci95": [
+      0.6622852224521536,
+      0.6758044957213569
+     ],
+     "n_patients": 224
+    },
+    "relational": {
+     "auc": 0.7879905915334401,
+     "ci95": [
+      0.7743212600493998,
+      0.8022737300735363
+     ],
+     "n_patients": 224
+    },
+    "relational_minus_unary": {
+     "mean": 0.11917722200159964,
+     "ci95": [
+      0.10363223504447464,
+      0.13514868403958807
+     ],
+     "n_patients": 224
+    }
+   },
+   "motion": {
+    "unary": {
+     "auc": 0.7006914826477466,
+     "ci95": [
+      0.6735698051193133,
+      0.7299703688848586
+     ],
+     "n_patients": 224
+    },
+    "relational": {
+     "auc": 0.6931424764458735,
+     "ci95": [
+      0.6799214294618129,
+      0.7069624187904872
+     ],
+     "n_patients": 224
+    },
+    "relational_minus_unary": {
+     "mean": -0.007549006201873154,
+     "ci95": [
+      -0.03892245015139306,
+      0.022992477359324782
+     ],
+     "n_patients": 224
+    }
+   },
+   "noise": {
+    "unary": {
+     "auc": 0.9995602977519132,
+     "ci95": [
+      0.9988726972722684,
+      1.0
+     ],
+     "n_patients": 224
+    },
+    "relational": {
+     "auc": 0.6282370085078303,
+     "ci95": [
+      0.6191878465117601,
+      0.637973576067797
+     ],
+     "n_patients": 224
+    },
+    "relational_minus_unary": {
+     "mean": -0.371323289244083,
+     "ci95": [
+      -0.3803979194623811,
+      -0.3614825109595705
+     ],
+     "n_patients": 224
+    }
+   },
+   "regional_dropout": {
+    "unary": {
+     "auc": 0.7220888721699618,
+     "ci95": [
+      0.7129221754009221,
+      0.7324544789839764
+     ],
+     "n_patients": 224
+    },
+    "relational": {
+     "auc": 0.5584428921308107,
+     "ci95": [
+      0.5543915832934736,
+      0.563171055131308
+     ],
+     "n_patients": 224
+    },
+    "relational_minus_unary": {
+     "mean": -0.1636459800391511,
+     "ci95": [
+      -0.1726143984747761,
+      -0.15518670402867085
+     ],
+     "n_patients": 224
+    }
+   },
+   "subject_swap": {
+    "unary": {
+     "auc": 0.4633252063846372,
+     "ci95": [
+      0.4519199224286069,
+      0.4741486426113414
+     ],
+     "n_patients": 224
+    },
+    "relational": {
+     "auc": 0.8317667412559642,
+     "ci95": [
+      0.8166282358423452,
+      0.8467949536381936
+     ],
+     "n_patients": 224
+    },
+    "relational_minus_unary": {
+     "mean": 0.36844153487132697,
+     "ci95": [
+      0.3494936394493236,
+      0.3885480439101277
+     ],
+     "n_patients": 224
+    }
+   },
+   "family_equalized_difference": {
+    "mean": -0.02469596927935751,
+    "ci95": [
+     -0.034288045096606296,
+     -0.015181488426257387
+    ],
+    "n_patients": 224
+   }
+  }
+ },
+ "note": "Locally recomputed; original records remain unchanged. Historical CI seed was 20260715, not 2027.",
+ "point_reproduction_passed": true
+}

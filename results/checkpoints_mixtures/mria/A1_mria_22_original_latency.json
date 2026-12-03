@@ -1,0 +1,505 @@
+{
+ "status": "COMPLETE",
+ "utc": "2026-10-27T10:05:55.500491+00:00",
+ "raw_sha256": "f18e1afbc8081b2c830cc568ce83371c65274702e597386df3f54e52d3a97671",
+ "gpu": {
+  "utc": "2026-10-27T09:30:56.932879+00:00",
+  "gpu": 1,
+  "query": "1, GPU-e09bf5ae-f2a8-2951-5f08-e2bc85b1d812, NVIDIA GeForce RTX 3090, 10, 0, 34\n",
+  "host": "ubun"
+ },
+ "torch": "2.1.2+cu118",
+ "cuda": "11.8",
+ "groups": {
+  "keep_all|K=3": {
+   "metrics": {
+    "input_preparation_wall_ms": {
+     "mean": {
+      "estimate": 0.5974525527562946,
+      "ci95": [
+       0.5884523825079668,
+       0.6048751779599115
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 0.6015589809976518,
+      "ci95": [
+       0.5940145812928677,
+       0.6058926810510457
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "device_forward_ms": {
+     "mean": {
+      "estimate": 6.416811418533325,
+      "ci95": [
+       6.377349248602987,
+       6.453487494140863
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 6.428516793251038,
+      "ci95": [
+       6.378476786613465,
+       6.479430389404297
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "forward_wall_ms": {
+     "mean": {
+      "estimate": 6.477770092897117,
+      "ci95": [
+       6.438750551569683,
+       6.513676433605724
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 6.499283795710653,
+      "ci95": [
+       6.437725620344281,
+       6.535556702874601
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "output_transfer_ms": {
+     "mean": {
+      "estimate": 0.12894970714114606,
+      "ci95": [
+       0.12756072617776226,
+       0.13026208303926978
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 0.12959480518475175,
+      "ci95": [
+       0.12712631141766906,
+       0.1302727614529431
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "metric_wall_ms": {
+     "mean": {
+      "estimate": 0.00046689383452758193,
+      "ci95": [
+       0.00045002492697676644,
+       0.0004885008092969656
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 0.00045156339183449745,
+      "ci95": [
+       0.0004443107172846794,
+       0.0004782574251294136
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "action_forward_wall_ms": {
+     "mean": {
+      "estimate": 6.573026531259529,
+      "ci95": [
+       6.534824981317797,
+       6.6079621775134
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 6.575314747169614,
+      "ci95": [
+       6.5463397884741426,
+       6.630975985899568
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "scoring_plus_action_wall_ms": {
+     "mean": {
+      "estimate": 13.777665777888615,
+      "ci95": [
+       13.700408501317725,
+       13.847182189565501
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 13.805701211094856,
+      "ci95": [
+       13.726633973419666,
+       13.889142707921565
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    }
+   },
+   "forwards": 1,
+   "precision": "FP32",
+   "batch_size": 1,
+   "repetitions_per_patient": 10,
+   "warmup": 5
+  },
+  "relational|K=3": {
+   "metrics": {
+    "input_preparation_wall_ms": {
+     "mean": {
+      "estimate": 0.7046324186376296,
+      "ci95": [
+       0.6939919948126771,
+       0.72135165824875
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 0.6952167022973299,
+      "ci95": [
+       0.6925598252564669,
+       0.6993489750311708
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "device_forward_ms": {
+     "mean": {
+      "estimate": 14.765116602182388,
+      "ci95": [
+       14.695961470603942,
+       14.858744102716447
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 14.730064153671265,
+      "ci95": [
+       14.676645052433015,
+       14.785692834854125
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "forward_wall_ms": {
+     "mean": {
+      "estimate": 14.82543471356621,
+      "ci95": [
+       14.755039856427175,
+       14.92086372742051
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 14.789735432714224,
+      "ci95": [
+       14.735253886028659,
+       14.844832301605493
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "output_transfer_ms": {
+     "mean": {
+      "estimate": 0.3178552389726974,
+      "ci95": [
+       0.314824983724975,
+       0.3213283833611058
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 0.31663861591368914,
+      "ci95": [
+       0.31331321224570274,
+       0.3207840258255601
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "metric_wall_ms": {
+     "mean": {
+      "estimate": 23.21841080847662,
+      "ci95": [
+       22.89147547660832,
+       23.655009747271833
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 22.857973456848413,
+      "ci95": [
+       22.811997612006962,
+       23.26811138773337
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "action_forward_wall_ms": {
+     "mean": {
+      "estimate": 6.606120549258776,
+      "ci95": [
+       6.565748815773986,
+       6.663454949448351
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 6.579152075573802,
+      "ci95": [
+       6.559932418167591,
+       6.597928213886917
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "scoring_plus_action_wall_ms": {
+     "mean": {
+      "estimate": 45.67245372891193,
+      "ci95": [
+       45.23516605160694,
+       46.27437552699121
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 45.205009705387056,
+      "ci95": [
+       45.07400949951261,
+       45.774439710658044
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    }
+   },
+   "forwards": 3,
+   "precision": "FP32",
+   "batch_size": 1,
+   "repetitions_per_patient": 10,
+   "warmup": 5
+  },
+  "LSO|K=3": {
+   "metrics": {
+    "input_preparation_wall_ms": {
+     "mean": {
+      "estimate": 2.1549455923377536,
+      "ci95": [
+       2.1361221342158387,
+       2.1829137057284242
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 2.1472196909599006,
+      "ci95": [
+       2.132059179712087,
+       2.1597980987280607
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "device_forward_ms": {
+     "mean": {
+      "estimate": 45.857658219337466,
+      "ci95": [
+       45.716376385688775,
+       46.03717994391918
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 45.8600191116333,
+      "ci95": [
+       45.665391540527345,
+       45.89501800537109
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "forward_wall_ms": {
+     "mean": {
+      "estimate": 45.91759843315231,
+      "ci95": [
+       45.775268085999414,
+       46.09860756998387
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 45.9194504073821,
+      "ci95": [
+       45.72519515641034,
+       45.95426437444985
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "output_transfer_ms": {
+     "mean": {
+      "estimate": 0.846646394347772,
+      "ci95": [
+       0.8424720567199984,
+       0.8514479643054074
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 0.8450123481452465,
+      "ci95": [
+       0.8407199988141656,
+       0.8514890912920237
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "metric_wall_ms": {
+     "mean": {
+      "estimate": 71.45765944442246,
+      "ci95": [
+       70.7728063446848,
+       72.41079628551233
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 71.01228568935767,
+      "ci95": [
+       70.57751058600843,
+       71.26829561311752
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "action_forward_wall_ms": {
+     "mean": {
+      "estimate": 6.600722657458391,
+      "ci95": [
+       6.540345840330701,
+       6.699827945631114
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 6.5747231361456215,
+      "ci95": [
+       6.528825051500462,
+       6.587549812102225
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    },
+    "scoring_plus_action_wall_ms": {
+     "mean": {
+      "estimate": 126.97757252171868,
+      "ci95": [
+       126.12730610868311,
+       128.2193539653963
+      ],
+      "n_patients": 16,
+      "n_rows": 160,
+      "classification": "positive"
+     },
+     "median_patient_mean": {
+      "estimate": 126.2932593934238,
+      "ci95": [
+       125.91063708532602,
+       126.6570006031543
+      ],
+      "n_patients": 16,
+      "n_rows": 160
+     }
+    }
+   },
+   "forwards": 9,
+   "precision": "FP32",
+   "batch_size": 1,
+   "repetitions_per_patient": 10,
+   "warmup": 5
+  }
+ },
+ "paired": {
+  "relational_minus_keep_all|K=3": {
+   "estimate": 8.348305183649064,
+   "ci95": [
+    8.262136105671523,
+    8.45361363761127
+   ],
+   "n_patients": 16,
+   "n_rows": 160,
+   "classification": "positive"
+  },
+  "LSO_minus_relational|K=3": {
+   "estimate": 31.092541617155074,
+   "ci95": [
+    30.98529374882579,
+    31.20221186950803
+   ],
+   "n_patients": 16,
+   "n_rows": 160,
+   "classification": "positive"
+  }
+ }
+}

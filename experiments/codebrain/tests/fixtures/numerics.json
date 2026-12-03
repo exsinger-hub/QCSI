@@ -1,0 +1,412 @@
+{
+  "standardized_sha256": "a62d50e7f6167cca2bcea4ed0d353a848511e61790a795396615beb3cc7848f0",
+  "unary": [
+    0.01743553655197131,
+    0.08564814180135727,
+    0.5023148059844971,
+    0.8495370149612427,
+    0.5848958333333333
+  ],
+  "corruptions": {
+    "noise|0.25": {
+      "seed": 2969278754521856637,
+      "sha256": "965c9e05dacf76f709b4f8ef3333b2338e78bf65e0385452b36458b46a02d98e"
+    },
+    "noise|0.5": {
+      "seed": 4132877362919968177,
+      "sha256": "6458af7d208677c1668949e9663066f8b3973a5635e7568a89916268693781a7"
+    },
+    "noise|0.75": {
+      "seed": 17633503275318513602,
+      "sha256": "4f8eea6a4b05a7d3926b12bbba30de8fca3b9f9be10e6e447493d50f557b3fd8"
+    },
+    "noise|1.0": {
+      "seed": 6242812333847985510,
+      "sha256": "b948133531e92a5a92fb3c30cf18e5af8179700a8fb02e3289e0ef1286927f96"
+    },
+    "motion|0.25": {
+      "seed": 1019237933529674996,
+      "sha256": "b065069dc1985df35fa984754d5b0c979de4deca4d7083ac0d62dc0838226119"
+    },
+    "motion|0.5": {
+      "seed": 8677712285647037831,
+      "sha256": "c613daf8be4891040d961532b19bf781b58621786e6b3e8b263686e8aa898521"
+    },
+    "motion|0.75": {
+      "seed": 10289208604797468559,
+      "sha256": "4e060e1372e9cd1406db5ea712c279efe022ca4d0d374d1f45a231d515e4481e"
+    },
+    "motion|1.0": {
+      "seed": 8706058411167124383,
+      "sha256": "0afc7db15bb51c0a3faf72195ec5812979c2c89f220c4554315c261d59764e17"
+    },
+    "bias|0.25": {
+      "seed": 3556836943562327651,
+      "sha256": "c9938464677cec0d372d658134af9029f68648ccba607565a99d5bc50a570b69"
+    },
+    "bias|0.5": {
+      "seed": 2702887125792560914,
+      "sha256": "3d6af3e1c3c31f381b6a5b0caba21f3b4ea8fa43cd61b97b9543c4b6bfa29f3c"
+    },
+    "bias|0.75": {
+      "seed": 1239078068886086555,
+      "sha256": "08cc92fb387646d22e0df4af1debef3188c5f87008b3bc23e4e47954b2d9cd75"
+    },
+    "bias|1.0": {
+      "seed": 3518713545825100237,
+      "sha256": "326f799b6d2fc36ea39970d799285ae1f9b8df2984ea40c8de19f51052912b23"
+    },
+    "ghost|0.5": {
+      "seed": 18123036045956893509,
+      "sha256": "313218e8aaa2f9e092e7b2652aa9c82a87cb803ea5f006f5acf133240f540d1e"
+    },
+    "ghost|1.0": {
+      "seed": 9328211544327464313,
+      "sha256": "081b3869fad30ca1f72551bdef4d8d0acdcae3d094e025b2829f2532df20c494"
+    },
+    "resolution|0.5": {
+      "seed": 6105771069396667069,
+      "sha256": "3bd704a6497eda03ab20fcce5d99af4327b56776b6d7880f8031ce323844448f"
+    },
+    "resolution|1.0": {
+      "seed": 10278485507772749539,
+      "sha256": "a20884e87f1a854bc7e5b0eaf08c7f80dac7dd73f2deebb5033af12381e2724f"
+    }
+  },
+  "metrics": {
+    "ssim_brain": 0.981241002214777,
+    "ssim_whole": 0.8293678570583455,
+    "psnr_brain": 26.104276593761078,
+    "psnr_whole": 24.598775424073985
+  },
+  "calibration_panel": [
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "cfe68e6058f324091eb2693aac5357bde4300ac366785520cb55faf294b7bd7c",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t2f",
+      "family": "clean",
+      "input_modalities": [
+        "t2w",
+        "t2f"
+      ],
+      "k_inputs": 2,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 114,
+      "slice_role": "tumor_max",
+      "subject_id": "BraTS-MEN-00016-000",
+      "target_modality": "t1c"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "a005bc9d640d690e9df4fb49688fe8204b859b4985dbdfdd178c0fb5148e7998",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t2f",
+      "family": "clean",
+      "input_modalities": [
+        "t1n",
+        "t2w",
+        "t2f"
+      ],
+      "k_inputs": 3,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 113,
+      "slice_role": "adjacent",
+      "subject_id": "BraTS-MEN-00016-000",
+      "target_modality": "t1c"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "f0254893d6dac2a3b2587af8028c54c5b19fce61a58a80ac1ac82557e1326586",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t1c",
+      "family": "clean",
+      "input_modalities": [
+        "t1c",
+        "t2f"
+      ],
+      "k_inputs": 2,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 113,
+      "slice_role": "adjacent",
+      "subject_id": "BraTS-MEN-00016-000",
+      "target_modality": "t1n"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "e874e311eaf1c9f56a3dbdb845d6ccc513f4358b77315019a671557c3e50fd93",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t2w",
+      "family": "clean",
+      "input_modalities": [
+        "t1c",
+        "t2w",
+        "t2f"
+      ],
+      "k_inputs": 3,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 113,
+      "slice_role": "adjacent",
+      "subject_id": "BraTS-MEN-00016-000",
+      "target_modality": "t1n"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "36ace5248eb4dfa99b51b6dd74fb3566eca7db6874acbbbe5cdaca197dcc8312",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t1c",
+      "family": "clean",
+      "input_modalities": [
+        "t1c",
+        "t2w"
+      ],
+      "k_inputs": 2,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 113,
+      "slice_role": "adjacent",
+      "subject_id": "BraTS-MEN-00016-000",
+      "target_modality": "t2f"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "fb17a749e794c3f87dc7cb51a62569544998999388e770034cc69b37588aaff6",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t1n",
+      "family": "clean",
+      "input_modalities": [
+        "t1n",
+        "t1c",
+        "t2w"
+      ],
+      "k_inputs": 3,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 77,
+      "slice_role": "brain_median",
+      "subject_id": "BraTS-MEN-00016-000",
+      "target_modality": "t2f"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "d3cc6d540a146bbb898a3360b9ec21e98b509b8cd346b99eae83b8d8501af3d3",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t2f",
+      "family": "clean",
+      "input_modalities": [
+        "t1n",
+        "t2f"
+      ],
+      "k_inputs": 2,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 77,
+      "slice_role": "brain_median",
+      "subject_id": "BraTS-MEN-00016-000",
+      "target_modality": "t2w"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "34ff3f07514ab128e4afd2de8789dbf46d8bfb3308dafb031b66f927542ed568",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t1c",
+      "family": "clean",
+      "input_modalities": [
+        "t1n",
+        "t1c",
+        "t2f"
+      ],
+      "k_inputs": 3,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 77,
+      "slice_role": "brain_median",
+      "subject_id": "BraTS-MEN-00016-000",
+      "target_modality": "t2w"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "3e7bb511722ad451504277ad3bb7d15589110968786a495b4bbc6c5ae0b720b7",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t2w",
+      "family": "clean",
+      "input_modalities": [
+        "t1n",
+        "t2w"
+      ],
+      "k_inputs": 2,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 91,
+      "slice_role": "tumor_max",
+      "subject_id": "BraTS-MEN-00018-000",
+      "target_modality": "t1c"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "8d7da177a1394002c5c5fb420b6c93a89b2c1ade22cafc95ee1edadd0ca78422",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t1n",
+      "family": "clean",
+      "input_modalities": [
+        "t1n",
+        "t2w",
+        "t2f"
+      ],
+      "k_inputs": 3,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 91,
+      "slice_role": "tumor_max",
+      "subject_id": "BraTS-MEN-00018-000",
+      "target_modality": "t1c"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "5a6bd5fc92362ec3d8f955259a87bbd3d873eca6488660bb30ae7a9f1951a5c9",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t1c",
+      "family": "clean",
+      "input_modalities": [
+        "t1c",
+        "t2w"
+      ],
+      "k_inputs": 2,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 90,
+      "slice_role": "adjacent",
+      "subject_id": "BraTS-MEN-00018-000",
+      "target_modality": "t1n"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "c4750cb21b722484b0e906ba472f52a5d05310a0fc1f7fe30ac465d7ca6c18cd",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t2f",
+      "family": "clean",
+      "input_modalities": [
+        "t1c",
+        "t2w",
+        "t2f"
+      ],
+      "k_inputs": 3,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 77,
+      "slice_role": "brain_median",
+      "subject_id": "BraTS-MEN-00018-000",
+      "target_modality": "t1n"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "a41037fb5df2b040fda7b64cb296b3aaea1a7eddeb164b040074458467ce566b",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t1c",
+      "family": "clean",
+      "input_modalities": [
+        "t1n",
+        "t1c"
+      ],
+      "k_inputs": 2,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 90,
+      "slice_role": "adjacent",
+      "subject_id": "BraTS-MEN-00018-000",
+      "target_modality": "t2f"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "5f551390f877ddfaaf0b6f5819d954b61e6d70f83719f9bac91d84da5413ce9c",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t2w",
+      "family": "clean",
+      "input_modalities": [
+        "t1n",
+        "t1c",
+        "t2w"
+      ],
+      "k_inputs": 3,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 77,
+      "slice_role": "brain_median",
+      "subject_id": "BraTS-MEN-00018-000",
+      "target_modality": "t2f"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "758e55e5d6a284c99e68711691785c14ac655450a2c9ce9b97da20e17b779fca",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t1c",
+      "family": "clean",
+      "input_modalities": [
+        "t1c",
+        "t2f"
+      ],
+      "k_inputs": 2,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 90,
+      "slice_role": "adjacent",
+      "subject_id": "BraTS-MEN-00018-000",
+      "target_modality": "t2w"
+    },
+    {
+      "anomaly_params": {},
+      "bad_sources": [],
+      "case_id": "21ee43cf817f1cf7449e6decc443a0e1506ca96f94fd292575145be2094f6560",
+      "cohort": "MEN",
+      "condition_role": "clean",
+      "designated_source": "t1n",
+      "family": "clean",
+      "input_modalities": [
+        "t1n",
+        "t1c",
+        "t2f"
+      ],
+      "k_inputs": 3,
+      "lesion_eligible": true,
+      "partition": "train",
+      "slice_k": 77,
+      "slice_role": "brain_median",
+      "subject_id": "BraTS-MEN-00018-000",
+      "target_modality": "t2w"
+    }
+  ]
+}

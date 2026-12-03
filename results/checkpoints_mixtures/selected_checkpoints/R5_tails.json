@@ -1,0 +1,95 @@
+{
+ "status": "COMPLETE",
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2027,
+  "unit": "patient",
+  "strata": "MEN/MET",
+  "interval": "percentile 95%",
+  "refit_during_bootstrap": false
+ },
+ "harm_threshold": -0.002,
+ "severe_threshold": -0.02,
+ "tails": {
+  "mria_3k": {
+   "mean_loss_given_harm": {
+    "mean": 0.036496582187586606,
+    "ci95": [
+     0.03165070973666933,
+     0.041907716067533525
+    ],
+    "valid_draws": 10000
+   },
+   "severe_rate": {
+    "mean": 0.04651602965747702,
+    "ci95": [
+     0.03894485562865497,
+     0.055581825657894726
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deleted_U_p05": -0.0459732319381333,
+   "deleted_U_p01": -0.1048695435512752,
+   "deleted_U_min": -0.27589245277290875,
+   "n_deletions": 67578,
+   "n_harmful": 12402,
+   "n_severe": 7127
+  },
+  "codebrain": {
+   "mean_loss_given_harm": {
+    "mean": 0.0337704241359464,
+    "ci95": [
+     0.028339908583371494,
+     0.039365698295719856
+    ],
+    "valid_draws": 10000
+   },
+   "severe_rate": {
+    "mean": 0.03501674107142857,
+    "ci95": [
+     0.02734375,
+     0.04359654017857143
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 14336
+   },
+   "deleted_U_p05": -0.059203793320286136,
+   "deleted_U_p01": -0.1032819364590285,
+   "deleted_U_min": -0.1453807276338367,
+   "n_deletions": 3221,
+   "n_harmful": 877,
+   "n_severe": 502
+  },
+  "mria_selected": {
+   "mean_loss_given_harm": {
+    "mean": 0.03356532268583138,
+    "ci95": [
+     0.02992173654040656,
+     0.037301286931077975
+    ],
+    "valid_draws": 10000
+   },
+   "severe_rate": {
+    "mean": 0.04598083751044276,
+    "ci95": [
+     0.038187591374269005,
+     0.05447880769632414
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deleted_U_p05": -0.04161821923311726,
+   "deleted_U_p01": -0.09119930793769193,
+   "deleted_U_min": -0.2450569579160709,
+   "n_deletions": 70775,
+   "n_harmful": 12125,
+   "n_severe": 7045
+  }
+ },
+ "elapsed_seconds": 6.254640199244022,
+ "utc": "2026-10-28T12:52:13.977590+00:00"
+}

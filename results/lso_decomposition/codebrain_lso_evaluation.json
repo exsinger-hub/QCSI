@@ -1,0 +1,2933 @@
+{
+ "K2": {
+  "reason": "S minus {i,j} is empty; the trained generator requires nonempty sources.",
+  "status": "UNDEFINED"
+ },
+ "bootstrap": {
+  "draws": 10000,
+  "refit_during_bootstrap": false,
+  "seed": 2027,
+  "unit": "patient"
+ },
+ "cv": "Five patient-disjoint outer folds; raw LSO has no fitted parameters. Inner OOF raw scores would be identical, so threshold uses outer-training cases only.",
+ "folds": [
+  {
+   "fold": 0,
+   "test_patients": [
+    "BraTS-MEN-00103-000",
+    "BraTS-MEN-00199-000",
+    "BraTS-MEN-00207-000",
+    "BraTS-MEN-00223-000",
+    "BraTS-MEN-00278-000",
+    "BraTS-MEN-00293-000",
+    "BraTS-MEN-00313-000",
+    "BraTS-MEN-00338-000",
+    "BraTS-MEN-00433-000",
+    "BraTS-MEN-00498-000",
+    "BraTS-MEN-00521-000",
+    "BraTS-MEN-00571-000",
+    "BraTS-MEN-00613-000",
+    "BraTS-MEN-00650-000",
+    "BraTS-MEN-00669-000",
+    "BraTS-MEN-00677-000",
+    "BraTS-MEN-00729-000",
+    "BraTS-MEN-00734-000",
+    "BraTS-MEN-00739-000",
+    "BraTS-MEN-00808-000",
+    "BraTS-MEN-00818-000",
+    "BraTS-MEN-00898-000",
+    "BraTS-MEN-00971-000",
+    "BraTS-MEN-00982-000",
+    "BraTS-MEN-01003-007",
+    "BraTS-MEN-01044-000",
+    "BraTS-MEN-01062-000",
+    "BraTS-MEN-01073-000",
+    "BraTS-MEN-01076-000",
+    "BraTS-MEN-01117-000",
+    "BraTS-MEN-01140-000",
+    "BraTS-MEN-01198-004",
+    "BraTS-MEN-01218-000",
+    "BraTS-MEN-01257-000",
+    "BraTS-MEN-01363-000",
+    "BraTS-MET-00016-000",
+    "BraTS-MET-00017-000",
+    "BraTS-MET-00106-000",
+    "BraTS-MET-00159-000",
+    "BraTS-MET-00189-000",
+    "BraTS-MET-00222-000",
+    "BraTS-MET-00263-000",
+    "BraTS-MET-00301-000",
+    "BraTS-MET-00805-000",
+    "BraTS-MET-00808-000"
+   ],
+   "threshold": 0.020000000000000018,
+   "train_patients": [
+    "BraTS-MEN-00004-000",
+    "BraTS-MEN-00008-000",
+    "BraTS-MEN-00026-000",
+    "BraTS-MEN-00027-000",
+    "BraTS-MEN-00065-000",
+    "BraTS-MEN-00075-000",
+    "BraTS-MEN-00076-000",
+    "BraTS-MEN-00083-000",
+    "BraTS-MEN-00113-000",
+    "BraTS-MEN-00123-000",
+    "BraTS-MEN-00138-000",
+    "BraTS-MEN-00140-000",
+    "BraTS-MEN-00144-000",
+    "BraTS-MEN-00154-000",
+    "BraTS-MEN-00170-000",
+    "BraTS-MEN-00192-000",
+    "BraTS-MEN-00194-000",
+    "BraTS-MEN-00202-000",
+    "BraTS-MEN-00238-000",
+    "BraTS-MEN-00243-000",
+    "BraTS-MEN-00244-000",
+    "BraTS-MEN-00259-000",
+    "BraTS-MEN-00286-000",
+    "BraTS-MEN-00290-000",
+    "BraTS-MEN-00298-000",
+    "BraTS-MEN-00306-000",
+    "BraTS-MEN-00319-000",
+    "BraTS-MEN-00354-000",
+    "BraTS-MEN-00381-000",
+    "BraTS-MEN-00398-000",
+    "BraTS-MEN-00403-000",
+    "BraTS-MEN-00415-000",
+    "BraTS-MEN-00416-000",
+    "BraTS-MEN-00429-000",
+    "BraTS-MEN-00444-000",
+    "BraTS-MEN-00466-000",
+    "BraTS-MEN-00472-000",
+    "BraTS-MEN-00476-000",
+    "BraTS-MEN-00487-000",
+    "BraTS-MEN-00505-000",
+    "BraTS-MEN-00517-000",
+    "BraTS-MEN-00518-000",
+    "BraTS-MEN-00534-000",
+    "BraTS-MEN-00535-000",
+    "BraTS-MEN-00542-000",
+    "BraTS-MEN-00563-000",
+    "BraTS-MEN-00575-000",
+    "BraTS-MEN-00576-009",
+    "BraTS-MEN-00579-000",
+    "BraTS-MEN-00606-000",
+    "BraTS-MEN-00615-000",
+    "BraTS-MEN-00619-000",
+    "BraTS-MEN-00622-000",
+    "BraTS-MEN-00625-000",
+    "BraTS-MEN-00628-000",
+    "BraTS-MEN-00632-000",
+    "BraTS-MEN-00637-000",
+    "BraTS-MEN-00641-000",
+    "BraTS-MEN-00645-000",
+    "BraTS-MEN-00663-000",
+    "BraTS-MEN-00685-000",
+    "BraTS-MEN-00693-000",
+    "BraTS-MEN-00697-000",
+    "BraTS-MEN-00702-000",
+    "BraTS-MEN-00708-000",
+    "BraTS-MEN-00709-000",
+    "BraTS-MEN-00719-000",
+    "BraTS-MEN-00725-000",
+    "BraTS-MEN-00737-000",
+    "BraTS-MEN-00741-000",
+    "BraTS-MEN-00766-000",
+    "BraTS-MEN-00768-000",
+    "BraTS-MEN-00790-000",
+    "BraTS-MEN-00792-000",
+    "BraTS-MEN-00794-000",
+    "BraTS-MEN-00798-000",
+    "BraTS-MEN-00824-000",
+    "BraTS-MEN-00826-000",
+    "BraTS-MEN-00861-000",
+    "BraTS-MEN-00894-000",
+    "BraTS-MEN-00909-000",
+    "BraTS-MEN-00911-000",
+    "BraTS-MEN-00916-000",
+    "BraTS-MEN-00921-000",
+    "BraTS-MEN-00945-000",
+    "BraTS-MEN-00965-000",
+    "BraTS-MEN-00966-000",
+    "BraTS-MEN-00977-000",
+    "BraTS-MEN-01005-000",
+    "BraTS-MEN-01012-000",
+    "BraTS-MEN-01015-000",
+    "BraTS-MEN-01018-000",
+    "BraTS-MEN-01030-000",
+    "BraTS-MEN-01036-000",
+    "BraTS-MEN-01038-000",
+    "BraTS-MEN-01039-000",
+    "BraTS-MEN-01051-000",
+    "BraTS-MEN-01054-000",
+    "BraTS-MEN-01055-000",
+    "BraTS-MEN-01060-000",
+    "BraTS-MEN-01061-000",
+    "BraTS-MEN-01066-000",
+    "BraTS-MEN-01078-000",
+    "BraTS-MEN-01081-000",
+    "BraTS-MEN-01103-000",
+    "BraTS-MEN-01108-000",
+    "BraTS-MEN-01113-000",
+    "BraTS-MEN-01129-000",
+    "BraTS-MEN-01147-000",
+    "BraTS-MEN-01165-000",
+    "BraTS-MEN-01178-000",
+    "BraTS-MEN-01194-000",
+    "BraTS-MEN-01214-000",
+    "BraTS-MEN-01215-000",
+    "BraTS-MEN-01226-000",
+    "BraTS-MEN-01240-000",
+    "BraTS-MEN-01241-000",
+    "BraTS-MEN-01247-000",
+    "BraTS-MEN-01252-000",
+    "BraTS-MEN-01259-000",
+    "BraTS-MEN-01266-000",
+    "BraTS-MEN-01271-000",
+    "BraTS-MEN-01275-000",
+    "BraTS-MEN-01282-000",
+    "BraTS-MEN-01298-000",
+    "BraTS-MEN-01303-000",
+    "BraTS-MEN-01308-000",
+    "BraTS-MEN-01320-000",
+    "BraTS-MEN-01327-000",
+    "BraTS-MEN-01330-000",
+    "BraTS-MEN-01333-000",
+    "BraTS-MEN-01335-000",
+    "BraTS-MEN-01338-000",
+    "BraTS-MEN-01367-000",
+    "BraTS-MEN-01368-000",
+    "BraTS-MEN-01371-000",
+    "BraTS-MEN-01375-000",
+    "BraTS-MEN-01382-000",
+    "BraTS-MEN-01389-000",
+    "BraTS-MEN-01403-000",
+    "BraTS-MEN-01416-000",
+    "BraTS-MET-00003-000",
+    "BraTS-MET-00010-000",
+    "BraTS-MET-00025-000",
+    "BraTS-MET-00032-000",
+    "BraTS-MET-00089-000",
+    "BraTS-MET-00108-000",
+    "BraTS-MET-00109-000",
+    "BraTS-MET-00115-000",
+    "BraTS-MET-00121-000",
+    "BraTS-MET-00133-000",
+    "BraTS-MET-00140-000",
+    "BraTS-MET-00164-000",
+    "BraTS-MET-00182-000",
+    "BraTS-MET-00193-000",
+    "BraTS-MET-00202-000",
+    "BraTS-MET-00205-000",
+    "BraTS-MET-00212-000",
+    "BraTS-MET-00227-000",
+    "BraTS-MET-00237-000",
+    "BraTS-MET-00238-000",
+    "BraTS-MET-00262-000",
+    "BraTS-MET-00264-000",
+    "BraTS-MET-00268-000",
+    "BraTS-MET-00269-000",
+    "BraTS-MET-00271-000",
+    "BraTS-MET-00283-000",
+    "BraTS-MET-00304-000",
+    "BraTS-MET-00376-000",
+    "BraTS-MET-00380-000",
+    "BraTS-MET-00404-000",
+    "BraTS-MET-00413-000",
+    "BraTS-MET-00546-000",
+    "BraTS-MET-00547-000",
+    "BraTS-MET-00788-000",
+    "BraTS-MET-00791-000",
+    "BraTS-MET-00793-000",
+    "BraTS-MET-00797-000",
+    "BraTS-MET-00803-000"
+   ],
+   "training_patient_mean_gain": 0.004872275135412642
+  },
+  {
+   "fold": 1,
+   "test_patients": [
+    "BraTS-MEN-00027-000",
+    "BraTS-MEN-00075-000",
+    "BraTS-MEN-00123-000",
+    "BraTS-MEN-00138-000",
+    "BraTS-MEN-00140-000",
+    "BraTS-MEN-00154-000",
+    "BraTS-MEN-00238-000",
+    "BraTS-MEN-00244-000",
+    "BraTS-MEN-00398-000",
+    "BraTS-MEN-00415-000",
+    "BraTS-MEN-00466-000",
+    "BraTS-MEN-00517-000",
+    "BraTS-MEN-00534-000",
+    "BraTS-MEN-00575-000",
+    "BraTS-MEN-00606-000",
+    "BraTS-MEN-00632-000",
+    "BraTS-MEN-00645-000",
+    "BraTS-MEN-00663-000",
+    "BraTS-MEN-00685-000",
+    "BraTS-MEN-00766-000",
+    "BraTS-MEN-00768-000",
+    "BraTS-MEN-00790-000",
+    "BraTS-MEN-00794-000",
+    "BraTS-MEN-00824-000",
+    "BraTS-MEN-00826-000",
+    "BraTS-MEN-01038-000",
+    "BraTS-MEN-01078-000",
+    "BraTS-MEN-01081-000",
+    "BraTS-MEN-01241-000",
+    "BraTS-MEN-01266-000",
+    "BraTS-MEN-01308-000",
+    "BraTS-MEN-01327-000",
+    "BraTS-MEN-01368-000",
+    "BraTS-MEN-01389-000",
+    "BraTS-MET-00032-000",
+    "BraTS-MET-00089-000",
+    "BraTS-MET-00108-000",
+    "BraTS-MET-00121-000",
+    "BraTS-MET-00140-000",
+    "BraTS-MET-00262-000",
+    "BraTS-MET-00268-000",
+    "BraTS-MET-00269-000",
+    "BraTS-MET-00376-000",
+    "BraTS-MET-00413-000",
+    "BraTS-MET-00791-000"
+   ],
+   "threshold": 0.020000000000000018,
+   "train_patients": [
+    "BraTS-MEN-00004-000",
+    "BraTS-MEN-00008-000",
+    "BraTS-MEN-00026-000",
+    "BraTS-MEN-00065-000",
+    "BraTS-MEN-00076-000",
+    "BraTS-MEN-00083-000",
+    "BraTS-MEN-00103-000",
+    "BraTS-MEN-00113-000",
+    "BraTS-MEN-00144-000",
+    "BraTS-MEN-00170-000",
+    "BraTS-MEN-00192-000",
+    "BraTS-MEN-00194-000",
+    "BraTS-MEN-00199-000",
+    "BraTS-MEN-00202-000",
+    "BraTS-MEN-00207-000",
+    "BraTS-MEN-00223-000",
+    "BraTS-MEN-00243-000",
+    "BraTS-MEN-00259-000",
+    "BraTS-MEN-00278-000",
+    "BraTS-MEN-00286-000",
+    "BraTS-MEN-00290-000",
+    "BraTS-MEN-00293-000",
+    "BraTS-MEN-00298-000",
+    "BraTS-MEN-00306-000",
+    "BraTS-MEN-00313-000",
+    "BraTS-MEN-00319-000",
+    "BraTS-MEN-00338-000",
+    "BraTS-MEN-00354-000",
+    "BraTS-MEN-00381-000",
+    "BraTS-MEN-00403-000",
+    "BraTS-MEN-00416-000",
+    "BraTS-MEN-00429-000",
+    "BraTS-MEN-00433-000",
+    "BraTS-MEN-00444-000",
+    "BraTS-MEN-00472-000",
+    "BraTS-MEN-00476-000",
+    "BraTS-MEN-00487-000",
+    "BraTS-MEN-00498-000",
+    "BraTS-MEN-00505-000",
+    "BraTS-MEN-00518-000",
+    "BraTS-MEN-00521-000",
+    "BraTS-MEN-00535-000",
+    "BraTS-MEN-00542-000",
+    "BraTS-MEN-00563-000",
+    "BraTS-MEN-00571-000",
+    "BraTS-MEN-00576-009",
+    "BraTS-MEN-00579-000",
+    "BraTS-MEN-00613-000",
+    "BraTS-MEN-00615-000",
+    "BraTS-MEN-00619-000",
+    "BraTS-MEN-00622-000",
+    "BraTS-MEN-00625-000",
+    "BraTS-MEN-00628-000",
+    "BraTS-MEN-00637-000",
+    "BraTS-MEN-00641-000",
+    "BraTS-MEN-00650-000",
+    "BraTS-MEN-00669-000",
+    "BraTS-MEN-00677-000",
+    "BraTS-MEN-00693-000",
+    "BraTS-MEN-00697-000",
+    "BraTS-MEN-00702-000",
+    "BraTS-MEN-00708-000",
+    "BraTS-MEN-00709-000",
+    "BraTS-MEN-00719-000",
+    "BraTS-MEN-00725-000",
+    "BraTS-MEN-00729-000",
+    "BraTS-MEN-00734-000",
+    "BraTS-MEN-00737-000",
+    "BraTS-MEN-00739-000",
+    "BraTS-MEN-00741-000",
+    "BraTS-MEN-00792-000",
+    "BraTS-MEN-00798-000",
+    "BraTS-MEN-00808-000",
+    "BraTS-MEN-00818-000",
+    "BraTS-MEN-00861-000",
+    "BraTS-MEN-00894-000",
+    "BraTS-MEN-00898-000",
+    "BraTS-MEN-00909-000",
+    "BraTS-MEN-00911-000",
+    "BraTS-MEN-00916-000",
+    "BraTS-MEN-00921-000",
+    "BraTS-MEN-00945-000",
+    "BraTS-MEN-00965-000",
+    "BraTS-MEN-00966-000",
+    "BraTS-MEN-00971-000",
+    "BraTS-MEN-00977-000",
+    "BraTS-MEN-00982-000",
+    "BraTS-MEN-01003-007",
+    "BraTS-MEN-01005-000",
+    "BraTS-MEN-01012-000",
+    "BraTS-MEN-01015-000",
+    "BraTS-MEN-01018-000",
+    "BraTS-MEN-01030-000",
+    "BraTS-MEN-01036-000",
+    "BraTS-MEN-01039-000",
+    "BraTS-MEN-01044-000",
+    "BraTS-MEN-01051-000",
+    "BraTS-MEN-01054-000",
+    "BraTS-MEN-01055-000",
+    "BraTS-MEN-01060-000",
+    "BraTS-MEN-01061-000",
+    "BraTS-MEN-01062-000",
+    "BraTS-MEN-01066-000",
+    "BraTS-MEN-01073-000",
+    "BraTS-MEN-01076-000",
+    "BraTS-MEN-01103-000",
+    "BraTS-MEN-01108-000",
+    "BraTS-MEN-01113-000",
+    "BraTS-MEN-01117-000",
+    "BraTS-MEN-01129-000",
+    "BraTS-MEN-01140-000",
+    "BraTS-MEN-01147-000",
+    "BraTS-MEN-01165-000",
+    "BraTS-MEN-01178-000",
+    "BraTS-MEN-01194-000",
+    "BraTS-MEN-01198-004",
+    "BraTS-MEN-01214-000",
+    "BraTS-MEN-01215-000",
+    "BraTS-MEN-01218-000",
+    "BraTS-MEN-01226-000",
+    "BraTS-MEN-01240-000",
+    "BraTS-MEN-01247-000",
+    "BraTS-MEN-01252-000",
+    "BraTS-MEN-01257-000",
+    "BraTS-MEN-01259-000",
+    "BraTS-MEN-01271-000",
+    "BraTS-MEN-01275-000",
+    "BraTS-MEN-01282-000",
+    "BraTS-MEN-01298-000",
+    "BraTS-MEN-01303-000",
+    "BraTS-MEN-01320-000",
+    "BraTS-MEN-01330-000",
+    "BraTS-MEN-01333-000",
+    "BraTS-MEN-01335-000",
+    "BraTS-MEN-01338-000",
+    "BraTS-MEN-01363-000",
+    "BraTS-MEN-01367-000",
+    "BraTS-MEN-01371-000",
+    "BraTS-MEN-01375-000",
+    "BraTS-MEN-01382-000",
+    "BraTS-MEN-01403-000",
+    "BraTS-MEN-01416-000",
+    "BraTS-MET-00003-000",
+    "BraTS-MET-00010-000",
+    "BraTS-MET-00016-000",
+    "BraTS-MET-00017-000",
+    "BraTS-MET-00025-000",
+    "BraTS-MET-00106-000",
+    "BraTS-MET-00109-000",
+    "BraTS-MET-00115-000",
+    "BraTS-MET-00133-000",
+    "BraTS-MET-00159-000",
+    "BraTS-MET-00164-000",
+    "BraTS-MET-00182-000",
+    "BraTS-MET-00189-000",
+    "BraTS-MET-00193-000",
+    "BraTS-MET-00202-000",
+    "BraTS-MET-00205-000",
+    "BraTS-MET-00212-000",
+    "BraTS-MET-00222-000",
+    "BraTS-MET-00227-000",
+    "BraTS-MET-00237-000",
+    "BraTS-MET-00238-000",
+    "BraTS-MET-00263-000",
+    "BraTS-MET-00264-000",
+    "BraTS-MET-00271-000",
+    "BraTS-MET-00283-000",
+    "BraTS-MET-00301-000",
+    "BraTS-MET-00304-000",
+    "BraTS-MET-00380-000",
+    "BraTS-MET-00404-000",
+    "BraTS-MET-00546-000",
+    "BraTS-MET-00547-000",
+    "BraTS-MET-00788-000",
+    "BraTS-MET-00793-000",
+    "BraTS-MET-00797-000",
+    "BraTS-MET-00803-000",
+    "BraTS-MET-00805-000",
+    "BraTS-MET-00808-000"
+   ],
+   "training_patient_mean_gain": 0.005121357883742782
+  },
+  {
+   "fold": 2,
+   "test_patients": [
+    "BraTS-MEN-00004-000",
+    "BraTS-MEN-00008-000",
+    "BraTS-MEN-00144-000",
+    "BraTS-MEN-00194-000",
+    "BraTS-MEN-00319-000",
+    "BraTS-MEN-00381-000",
+    "BraTS-MEN-00444-000",
+    "BraTS-MEN-00518-000",
+    "BraTS-MEN-00542-000",
+    "BraTS-MEN-00579-000",
+    "BraTS-MEN-00619-000",
+    "BraTS-MEN-00628-000",
+    "BraTS-MEN-00641-000",
+    "BraTS-MEN-00725-000",
+    "BraTS-MEN-00861-000",
+    "BraTS-MEN-00909-000",
+    "BraTS-MEN-00916-000",
+    "BraTS-MEN-01005-000",
+    "BraTS-MEN-01030-000",
+    "BraTS-MEN-01051-000",
+    "BraTS-MEN-01055-000",
+    "BraTS-MEN-01060-000",
+    "BraTS-MEN-01103-000",
+    "BraTS-MEN-01108-000",
+    "BraTS-MEN-01147-000",
+    "BraTS-MEN-01194-000",
+    "BraTS-MEN-01215-000",
+    "BraTS-MEN-01240-000",
+    "BraTS-MEN-01247-000",
+    "BraTS-MEN-01259-000",
+    "BraTS-MEN-01298-000",
+    "BraTS-MEN-01367-000",
+    "BraTS-MEN-01371-000",
+    "BraTS-MEN-01375-000",
+    "BraTS-MEN-01382-000",
+    "BraTS-MEN-01403-000",
+    "BraTS-MET-00010-000",
+    "BraTS-MET-00115-000",
+    "BraTS-MET-00133-000",
+    "BraTS-MET-00164-000",
+    "BraTS-MET-00182-000",
+    "BraTS-MET-00227-000",
+    "BraTS-MET-00271-000",
+    "BraTS-MET-00793-000",
+    "BraTS-MET-00797-000"
+   ],
+   "threshold": 0.020000000000000018,
+   "train_patients": [
+    "BraTS-MEN-00026-000",
+    "BraTS-MEN-00027-000",
+    "BraTS-MEN-00065-000",
+    "BraTS-MEN-00075-000",
+    "BraTS-MEN-00076-000",
+    "BraTS-MEN-00083-000",
+    "BraTS-MEN-00103-000",
+    "BraTS-MEN-00113-000",
+    "BraTS-MEN-00123-000",
+    "BraTS-MEN-00138-000",
+    "BraTS-MEN-00140-000",
+    "BraTS-MEN-00154-000",
+    "BraTS-MEN-00170-000",
+    "BraTS-MEN-00192-000",
+    "BraTS-MEN-00199-000",
+    "BraTS-MEN-00202-000",
+    "BraTS-MEN-00207-000",
+    "BraTS-MEN-00223-000",
+    "BraTS-MEN-00238-000",
+    "BraTS-MEN-00243-000",
+    "BraTS-MEN-00244-000",
+    "BraTS-MEN-00259-000",
+    "BraTS-MEN-00278-000",
+    "BraTS-MEN-00286-000",
+    "BraTS-MEN-00290-000",
+    "BraTS-MEN-00293-000",
+    "BraTS-MEN-00298-000",
+    "BraTS-MEN-00306-000",
+    "BraTS-MEN-00313-000",
+    "BraTS-MEN-00338-000",
+    "BraTS-MEN-00354-000",
+    "BraTS-MEN-00398-000",
+    "BraTS-MEN-00403-000",
+    "BraTS-MEN-00415-000",
+    "BraTS-MEN-00416-000",
+    "BraTS-MEN-00429-000",
+    "BraTS-MEN-00433-000",
+    "BraTS-MEN-00466-000",
+    "BraTS-MEN-00472-000",
+    "BraTS-MEN-00476-000",
+    "BraTS-MEN-00487-000",
+    "BraTS-MEN-00498-000",
+    "BraTS-MEN-00505-000",
+    "BraTS-MEN-00517-000",
+    "BraTS-MEN-00521-000",
+    "BraTS-MEN-00534-000",
+    "BraTS-MEN-00535-000",
+    "BraTS-MEN-00563-000",
+    "BraTS-MEN-00571-000",
+    "BraTS-MEN-00575-000",
+    "BraTS-MEN-00576-009",
+    "BraTS-MEN-00606-000",
+    "BraTS-MEN-00613-000",
+    "BraTS-MEN-00615-000",
+    "BraTS-MEN-00622-000",
+    "BraTS-MEN-00625-000",
+    "BraTS-MEN-00632-000",
+    "BraTS-MEN-00637-000",
+    "BraTS-MEN-00645-000",
+    "BraTS-MEN-00650-000",
+    "BraTS-MEN-00663-000",
+    "BraTS-MEN-00669-000",
+    "BraTS-MEN-00677-000",
+    "BraTS-MEN-00685-000",
+    "BraTS-MEN-00693-000",
+    "BraTS-MEN-00697-000",
+    "BraTS-MEN-00702-000",
+    "BraTS-MEN-00708-000",
+    "BraTS-MEN-00709-000",
+    "BraTS-MEN-00719-000",
+    "BraTS-MEN-00729-000",
+    "BraTS-MEN-00734-000",
+    "BraTS-MEN-00737-000",
+    "BraTS-MEN-00739-000",
+    "BraTS-MEN-00741-000",
+    "BraTS-MEN-00766-000",
+    "BraTS-MEN-00768-000",
+    "BraTS-MEN-00790-000",
+    "BraTS-MEN-00792-000",
+    "BraTS-MEN-00794-000",
+    "BraTS-MEN-00798-000",
+    "BraTS-MEN-00808-000",
+    "BraTS-MEN-00818-000",
+    "BraTS-MEN-00824-000",
+    "BraTS-MEN-00826-000",
+    "BraTS-MEN-00894-000",
+    "BraTS-MEN-00898-000",
+    "BraTS-MEN-00911-000",
+    "BraTS-MEN-00921-000",
+    "BraTS-MEN-00945-000",
+    "BraTS-MEN-00965-000",
+    "BraTS-MEN-00966-000",
+    "BraTS-MEN-00971-000",
+    "BraTS-MEN-00977-000",
+    "BraTS-MEN-00982-000",
+    "BraTS-MEN-01003-007",
+    "BraTS-MEN-01012-000",
+    "BraTS-MEN-01015-000",
+    "BraTS-MEN-01018-000",
+    "BraTS-MEN-01036-000",
+    "BraTS-MEN-01038-000",
+    "BraTS-MEN-01039-000",
+    "BraTS-MEN-01044-000",
+    "BraTS-MEN-01054-000",
+    "BraTS-MEN-01061-000",
+    "BraTS-MEN-01062-000",
+    "BraTS-MEN-01066-000",
+    "BraTS-MEN-01073-000",
+    "BraTS-MEN-01076-000",
+    "BraTS-MEN-01078-000",
+    "BraTS-MEN-01081-000",
+    "BraTS-MEN-01113-000",
+    "BraTS-MEN-01117-000",
+    "BraTS-MEN-01129-000",
+    "BraTS-MEN-01140-000",
+    "BraTS-MEN-01165-000",
+    "BraTS-MEN-01178-000",
+    "BraTS-MEN-01198-004",
+    "BraTS-MEN-01214-000",
+    "BraTS-MEN-01218-000",
+    "BraTS-MEN-01226-000",
+    "BraTS-MEN-01241-000",
+    "BraTS-MEN-01252-000",
+    "BraTS-MEN-01257-000",
+    "BraTS-MEN-01266-000",
+    "BraTS-MEN-01271-000",
+    "BraTS-MEN-01275-000",
+    "BraTS-MEN-01282-000",
+    "BraTS-MEN-01303-000",
+    "BraTS-MEN-01308-000",
+    "BraTS-MEN-01320-000",
+    "BraTS-MEN-01327-000",
+    "BraTS-MEN-01330-000",
+    "BraTS-MEN-01333-000",
+    "BraTS-MEN-01335-000",
+    "BraTS-MEN-01338-000",
+    "BraTS-MEN-01363-000",
+    "BraTS-MEN-01368-000",
+    "BraTS-MEN-01389-000",
+    "BraTS-MEN-01416-000",
+    "BraTS-MET-00003-000",
+    "BraTS-MET-00016-000",
+    "BraTS-MET-00017-000",
+    "BraTS-MET-00025-000",
+    "BraTS-MET-00032-000",
+    "BraTS-MET-00089-000",
+    "BraTS-MET-00106-000",
+    "BraTS-MET-00108-000",
+    "BraTS-MET-00109-000",
+    "BraTS-MET-00121-000",
+    "BraTS-MET-00140-000",
+    "BraTS-MET-00159-000",
+    "BraTS-MET-00189-000",
+    "BraTS-MET-00193-000",
+    "BraTS-MET-00202-000",
+    "BraTS-MET-00205-000",
+    "BraTS-MET-00212-000",
+    "BraTS-MET-00222-000",
+    "BraTS-MET-00237-000",
+    "BraTS-MET-00238-000",
+    "BraTS-MET-00262-000",
+    "BraTS-MET-00263-000",
+    "BraTS-MET-00264-000",
+    "BraTS-MET-00268-000",
+    "BraTS-MET-00269-000",
+    "BraTS-MET-00283-000",
+    "BraTS-MET-00301-000",
+    "BraTS-MET-00304-000",
+    "BraTS-MET-00376-000",
+    "BraTS-MET-00380-000",
+    "BraTS-MET-00404-000",
+    "BraTS-MET-00413-000",
+    "BraTS-MET-00546-000",
+    "BraTS-MET-00547-000",
+    "BraTS-MET-00788-000",
+    "BraTS-MET-00791-000",
+    "BraTS-MET-00803-000",
+    "BraTS-MET-00805-000",
+    "BraTS-MET-00808-000"
+   ],
+   "training_patient_mean_gain": 0.004882473052141334
+  },
+  {
+   "fold": 3,
+   "test_patients": [
+    "BraTS-MEN-00026-000",
+    "BraTS-MEN-00083-000",
+    "BraTS-MEN-00192-000",
+    "BraTS-MEN-00298-000",
+    "BraTS-MEN-00306-000",
+    "BraTS-MEN-00354-000",
+    "BraTS-MEN-00416-000",
+    "BraTS-MEN-00476-000",
+    "BraTS-MEN-00535-000",
+    "BraTS-MEN-00576-009",
+    "BraTS-MEN-00615-000",
+    "BraTS-MEN-00637-000",
+    "BraTS-MEN-00693-000",
+    "BraTS-MEN-00702-000",
+    "BraTS-MEN-00798-000",
+    "BraTS-MEN-00921-000",
+    "BraTS-MEN-00945-000",
+    "BraTS-MEN-00977-000",
+    "BraTS-MEN-01012-000",
+    "BraTS-MEN-01039-000",
+    "BraTS-MEN-01054-000",
+    "BraTS-MEN-01061-000",
+    "BraTS-MEN-01066-000",
+    "BraTS-MEN-01113-000",
+    "BraTS-MEN-01129-000",
+    "BraTS-MEN-01165-000",
+    "BraTS-MEN-01178-000",
+    "BraTS-MEN-01252-000",
+    "BraTS-MEN-01271-000",
+    "BraTS-MEN-01282-000",
+    "BraTS-MEN-01303-000",
+    "BraTS-MEN-01320-000",
+    "BraTS-MEN-01330-000",
+    "BraTS-MEN-01333-000",
+    "BraTS-MEN-01335-000",
+    "BraTS-MEN-01338-000",
+    "BraTS-MEN-01416-000",
+    "BraTS-MET-00025-000",
+    "BraTS-MET-00109-000",
+    "BraTS-MET-00193-000",
+    "BraTS-MET-00264-000",
+    "BraTS-MET-00304-000",
+    "BraTS-MET-00380-000",
+    "BraTS-MET-00546-000",
+    "BraTS-MET-00788-000"
+   ],
+   "threshold": 0.015000000000000124,
+   "train_patients": [
+    "BraTS-MEN-00004-000",
+    "BraTS-MEN-00008-000",
+    "BraTS-MEN-00027-000",
+    "BraTS-MEN-00065-000",
+    "BraTS-MEN-00075-000",
+    "BraTS-MEN-00076-000",
+    "BraTS-MEN-00103-000",
+    "BraTS-MEN-00113-000",
+    "BraTS-MEN-00123-000",
+    "BraTS-MEN-00138-000",
+    "BraTS-MEN-00140-000",
+    "BraTS-MEN-00144-000",
+    "BraTS-MEN-00154-000",
+    "BraTS-MEN-00170-000",
+    "BraTS-MEN-00194-000",
+    "BraTS-MEN-00199-000",
+    "BraTS-MEN-00202-000",
+    "BraTS-MEN-00207-000",
+    "BraTS-MEN-00223-000",
+    "BraTS-MEN-00238-000",
+    "BraTS-MEN-00243-000",
+    "BraTS-MEN-00244-000",
+    "BraTS-MEN-00259-000",
+    "BraTS-MEN-00278-000",
+    "BraTS-MEN-00286-000",
+    "BraTS-MEN-00290-000",
+    "BraTS-MEN-00293-000",
+    "BraTS-MEN-00313-000",
+    "BraTS-MEN-00319-000",
+    "BraTS-MEN-00338-000",
+    "BraTS-MEN-00381-000",
+    "BraTS-MEN-00398-000",
+    "BraTS-MEN-00403-000",
+    "BraTS-MEN-00415-000",
+    "BraTS-MEN-00429-000",
+    "BraTS-MEN-00433-000",
+    "BraTS-MEN-00444-000",
+    "BraTS-MEN-00466-000",
+    "BraTS-MEN-00472-000",
+    "BraTS-MEN-00487-000",
+    "BraTS-MEN-00498-000",
+    "BraTS-MEN-00505-000",
+    "BraTS-MEN-00517-000",
+    "BraTS-MEN-00518-000",
+    "BraTS-MEN-00521-000",
+    "BraTS-MEN-00534-000",
+    "BraTS-MEN-00542-000",
+    "BraTS-MEN-00563-000",
+    "BraTS-MEN-00571-000",
+    "BraTS-MEN-00575-000",
+    "BraTS-MEN-00579-000",
+    "BraTS-MEN-00606-000",
+    "BraTS-MEN-00613-000",
+    "BraTS-MEN-00619-000",
+    "BraTS-MEN-00622-000",
+    "BraTS-MEN-00625-000",
+    "BraTS-MEN-00628-000",
+    "BraTS-MEN-00632-000",
+    "BraTS-MEN-00641-000",
+    "BraTS-MEN-00645-000",
+    "BraTS-MEN-00650-000",
+    "BraTS-MEN-00663-000",
+    "BraTS-MEN-00669-000",
+    "BraTS-MEN-00677-000",
+    "BraTS-MEN-00685-000",
+    "BraTS-MEN-00697-000",
+    "BraTS-MEN-00708-000",
+    "BraTS-MEN-00709-000",
+    "BraTS-MEN-00719-000",
+    "BraTS-MEN-00725-000",
+    "BraTS-MEN-00729-000",
+    "BraTS-MEN-00734-000",
+    "BraTS-MEN-00737-000",
+    "BraTS-MEN-00739-000",
+    "BraTS-MEN-00741-000",
+    "BraTS-MEN-00766-000",
+    "BraTS-MEN-00768-000",
+    "BraTS-MEN-00790-000",
+    "BraTS-MEN-00792-000",
+    "BraTS-MEN-00794-000",
+    "BraTS-MEN-00808-000",
+    "BraTS-MEN-00818-000",
+    "BraTS-MEN-00824-000",
+    "BraTS-MEN-00826-000",
+    "BraTS-MEN-00861-000",
+    "BraTS-MEN-00894-000",
+    "BraTS-MEN-00898-000",
+    "BraTS-MEN-00909-000",
+    "BraTS-MEN-00911-000",
+    "BraTS-MEN-00916-000",
+    "BraTS-MEN-00965-000",
+    "BraTS-MEN-00966-000",
+    "BraTS-MEN-00971-000",
+    "BraTS-MEN-00982-000",
+    "BraTS-MEN-01003-007",
+    "BraTS-MEN-01005-000",
+    "BraTS-MEN-01015-000",
+    "BraTS-MEN-01018-000",
+    "BraTS-MEN-01030-000",
+    "BraTS-MEN-01036-000",
+    "BraTS-MEN-01038-000",
+    "BraTS-MEN-01044-000",
+    "BraTS-MEN-01051-000",
+    "BraTS-MEN-01055-000",
+    "BraTS-MEN-01060-000",
+    "BraTS-MEN-01062-000",
+    "BraTS-MEN-01073-000",
+    "BraTS-MEN-01076-000",
+    "BraTS-MEN-01078-000",
+    "BraTS-MEN-01081-000",
+    "BraTS-MEN-01103-000",
+    "BraTS-MEN-01108-000",
+    "BraTS-MEN-01117-000",
+    "BraTS-MEN-01140-000",
+    "BraTS-MEN-01147-000",
+    "BraTS-MEN-01194-000",
+    "BraTS-MEN-01198-004",
+    "BraTS-MEN-01214-000",
+    "BraTS-MEN-01215-000",
+    "BraTS-MEN-01218-000",
+    "BraTS-MEN-01226-000",
+    "BraTS-MEN-01240-000",
+    "BraTS-MEN-01241-000",
+    "BraTS-MEN-01247-000",
+    "BraTS-MEN-01257-000",
+    "BraTS-MEN-01259-000",
+    "BraTS-MEN-01266-000",
+    "BraTS-MEN-01275-000",
+    "BraTS-MEN-01298-000",
+    "BraTS-MEN-01308-000",
+    "BraTS-MEN-01327-000",
+    "BraTS-MEN-01363-000",
+    "BraTS-MEN-01367-000",
+    "BraTS-MEN-01368-000",
+    "BraTS-MEN-01371-000",
+    "BraTS-MEN-01375-000",
+    "BraTS-MEN-01382-000",
+    "BraTS-MEN-01389-000",
+    "BraTS-MEN-01403-000",
+    "BraTS-MET-00003-000",
+    "BraTS-MET-00010-000",
+    "BraTS-MET-00016-000",
+    "BraTS-MET-00017-000",
+    "BraTS-MET-00032-000",
+    "BraTS-MET-00089-000",
+    "BraTS-MET-00106-000",
+    "BraTS-MET-00108-000",
+    "BraTS-MET-00115-000",
+    "BraTS-MET-00121-000",
+    "BraTS-MET-00133-000",
+    "BraTS-MET-00140-000",
+    "BraTS-MET-00159-000",
+    "BraTS-MET-00164-000",
+    "BraTS-MET-00182-000",
+    "BraTS-MET-00189-000",
+    "BraTS-MET-00202-000",
+    "BraTS-MET-00205-000",
+    "BraTS-MET-00212-000",
+    "BraTS-MET-00222-000",
+    "BraTS-MET-00227-000",
+    "BraTS-MET-00237-000",
+    "BraTS-MET-00238-000",
+    "BraTS-MET-00262-000",
+    "BraTS-MET-00263-000",
+    "BraTS-MET-00268-000",
+    "BraTS-MET-00269-000",
+    "BraTS-MET-00271-000",
+    "BraTS-MET-00283-000",
+    "BraTS-MET-00301-000",
+    "BraTS-MET-00376-000",
+    "BraTS-MET-00404-000",
+    "BraTS-MET-00413-000",
+    "BraTS-MET-00547-000",
+    "BraTS-MET-00791-000",
+    "BraTS-MET-00793-000",
+    "BraTS-MET-00797-000",
+    "BraTS-MET-00803-000",
+    "BraTS-MET-00805-000",
+    "BraTS-MET-00808-000"
+   ],
+   "training_patient_mean_gain": 0.004666501905768152
+  },
+  {
+   "fold": 4,
+   "test_patients": [
+    "BraTS-MEN-00065-000",
+    "BraTS-MEN-00076-000",
+    "BraTS-MEN-00113-000",
+    "BraTS-MEN-00170-000",
+    "BraTS-MEN-00202-000",
+    "BraTS-MEN-00243-000",
+    "BraTS-MEN-00259-000",
+    "BraTS-MEN-00286-000",
+    "BraTS-MEN-00290-000",
+    "BraTS-MEN-00403-000",
+    "BraTS-MEN-00429-000",
+    "BraTS-MEN-00472-000",
+    "BraTS-MEN-00487-000",
+    "BraTS-MEN-00505-000",
+    "BraTS-MEN-00563-000",
+    "BraTS-MEN-00622-000",
+    "BraTS-MEN-00625-000",
+    "BraTS-MEN-00697-000",
+    "BraTS-MEN-00708-000",
+    "BraTS-MEN-00709-000",
+    "BraTS-MEN-00719-000",
+    "BraTS-MEN-00737-000",
+    "BraTS-MEN-00741-000",
+    "BraTS-MEN-00792-000",
+    "BraTS-MEN-00894-000",
+    "BraTS-MEN-00911-000",
+    "BraTS-MEN-00965-000",
+    "BraTS-MEN-00966-000",
+    "BraTS-MEN-01015-000",
+    "BraTS-MEN-01018-000",
+    "BraTS-MEN-01036-000",
+    "BraTS-MEN-01214-000",
+    "BraTS-MEN-01226-000",
+    "BraTS-MEN-01275-000",
+    "BraTS-MET-00003-000",
+    "BraTS-MET-00202-000",
+    "BraTS-MET-00205-000",
+    "BraTS-MET-00212-000",
+    "BraTS-MET-00237-000",
+    "BraTS-MET-00238-000",
+    "BraTS-MET-00283-000",
+    "BraTS-MET-00404-000",
+    "BraTS-MET-00547-000",
+    "BraTS-MET-00803-000"
+   ],
+   "threshold": 0.020000000000000018,
+   "train_patients": [
+    "BraTS-MEN-00004-000",
+    "BraTS-MEN-00008-000",
+    "BraTS-MEN-00026-000",
+    "BraTS-MEN-00027-000",
+    "BraTS-MEN-00075-000",
+    "BraTS-MEN-00083-000",
+    "BraTS-MEN-00103-000",
+    "BraTS-MEN-00123-000",
+    "BraTS-MEN-00138-000",
+    "BraTS-MEN-00140-000",
+    "BraTS-MEN-00144-000",
+    "BraTS-MEN-00154-000",
+    "BraTS-MEN-00192-000",
+    "BraTS-MEN-00194-000",
+    "BraTS-MEN-00199-000",
+    "BraTS-MEN-00207-000",
+    "BraTS-MEN-00223-000",
+    "BraTS-MEN-00238-000",
+    "BraTS-MEN-00244-000",
+    "BraTS-MEN-00278-000",
+    "BraTS-MEN-00293-000",
+    "BraTS-MEN-00298-000",
+    "BraTS-MEN-00306-000",
+    "BraTS-MEN-00313-000",
+    "BraTS-MEN-00319-000",
+    "BraTS-MEN-00338-000",
+    "BraTS-MEN-00354-000",
+    "BraTS-MEN-00381-000",
+    "BraTS-MEN-00398-000",
+    "BraTS-MEN-00415-000",
+    "BraTS-MEN-00416-000",
+    "BraTS-MEN-00433-000",
+    "BraTS-MEN-00444-000",
+    "BraTS-MEN-00466-000",
+    "BraTS-MEN-00476-000",
+    "BraTS-MEN-00498-000",
+    "BraTS-MEN-00517-000",
+    "BraTS-MEN-00518-000",
+    "BraTS-MEN-00521-000",
+    "BraTS-MEN-00534-000",
+    "BraTS-MEN-00535-000",
+    "BraTS-MEN-00542-000",
+    "BraTS-MEN-00571-000",
+    "BraTS-MEN-00575-000",
+    "BraTS-MEN-00576-009",
+    "BraTS-MEN-00579-000",
+    "BraTS-MEN-00606-000",
+    "BraTS-MEN-00613-000",
+    "BraTS-MEN-00615-000",
+    "BraTS-MEN-00619-000",
+    "BraTS-MEN-00628-000",
+    "BraTS-MEN-00632-000",
+    "BraTS-MEN-00637-000",
+    "BraTS-MEN-00641-000",
+    "BraTS-MEN-00645-000",
+    "BraTS-MEN-00650-000",
+    "BraTS-MEN-00663-000",
+    "BraTS-MEN-00669-000",
+    "BraTS-MEN-00677-000",
+    "BraTS-MEN-00685-000",
+    "BraTS-MEN-00693-000",
+    "BraTS-MEN-00702-000",
+    "BraTS-MEN-00725-000",
+    "BraTS-MEN-00729-000",
+    "BraTS-MEN-00734-000",
+    "BraTS-MEN-00739-000",
+    "BraTS-MEN-00766-000",
+    "BraTS-MEN-00768-000",
+    "BraTS-MEN-00790-000",
+    "BraTS-MEN-00794-000",
+    "BraTS-MEN-00798-000",
+    "BraTS-MEN-00808-000",
+    "BraTS-MEN-00818-000",
+    "BraTS-MEN-00824-000",
+    "BraTS-MEN-00826-000",
+    "BraTS-MEN-00861-000",
+    "BraTS-MEN-00898-000",
+    "BraTS-MEN-00909-000",
+    "BraTS-MEN-00916-000",
+    "BraTS-MEN-00921-000",
+    "BraTS-MEN-00945-000",
+    "BraTS-MEN-00971-000",
+    "BraTS-MEN-00977-000",
+    "BraTS-MEN-00982-000",
+    "BraTS-MEN-01003-007",
+    "BraTS-MEN-01005-000",
+    "BraTS-MEN-01012-000",
+    "BraTS-MEN-01030-000",
+    "BraTS-MEN-01038-000",
+    "BraTS-MEN-01039-000",
+    "BraTS-MEN-01044-000",
+    "BraTS-MEN-01051-000",
+    "BraTS-MEN-01054-000",
+    "BraTS-MEN-01055-000",
+    "BraTS-MEN-01060-000",
+    "BraTS-MEN-01061-000",
+    "BraTS-MEN-01062-000",
+    "BraTS-MEN-01066-000",
+    "BraTS-MEN-01073-000",
+    "BraTS-MEN-01076-000",
+    "BraTS-MEN-01078-000",
+    "BraTS-MEN-01081-000",
+    "BraTS-MEN-01103-000",
+    "BraTS-MEN-01108-000",
+    "BraTS-MEN-01113-000",
+    "BraTS-MEN-01117-000",
+    "BraTS-MEN-01129-000",
+    "BraTS-MEN-01140-000",
+    "BraTS-MEN-01147-000",
+    "BraTS-MEN-01165-000",
+    "BraTS-MEN-01178-000",
+    "BraTS-MEN-01194-000",
+    "BraTS-MEN-01198-004",
+    "BraTS-MEN-01215-000",
+    "BraTS-MEN-01218-000",
+    "BraTS-MEN-01240-000",
+    "BraTS-MEN-01241-000",
+    "BraTS-MEN-01247-000",
+    "BraTS-MEN-01252-000",
+    "BraTS-MEN-01257-000",
+    "BraTS-MEN-01259-000",
+    "BraTS-MEN-01266-000",
+    "BraTS-MEN-01271-000",
+    "BraTS-MEN-01282-000",
+    "BraTS-MEN-01298-000",
+    "BraTS-MEN-01303-000",
+    "BraTS-MEN-01308-000",
+    "BraTS-MEN-01320-000",
+    "BraTS-MEN-01327-000",
+    "BraTS-MEN-01330-000",
+    "BraTS-MEN-01333-000",
+    "BraTS-MEN-01335-000",
+    "BraTS-MEN-01338-000",
+    "BraTS-MEN-01363-000",
+    "BraTS-MEN-01367-000",
+    "BraTS-MEN-01368-000",
+    "BraTS-MEN-01371-000",
+    "BraTS-MEN-01375-000",
+    "BraTS-MEN-01382-000",
+    "BraTS-MEN-01389-000",
+    "BraTS-MEN-01403-000",
+    "BraTS-MEN-01416-000",
+    "BraTS-MET-00010-000",
+    "BraTS-MET-00016-000",
+    "BraTS-MET-00017-000",
+    "BraTS-MET-00025-000",
+    "BraTS-MET-00032-000",
+    "BraTS-MET-00089-000",
+    "BraTS-MET-00106-000",
+    "BraTS-MET-00108-000",
+    "BraTS-MET-00109-000",
+    "BraTS-MET-00115-000",
+    "BraTS-MET-00121-000",
+    "BraTS-MET-00133-000",
+    "BraTS-MET-00140-000",
+    "BraTS-MET-00159-000",
+    "BraTS-MET-00164-000",
+    "BraTS-MET-00182-000",
+    "BraTS-MET-00189-000",
+    "BraTS-MET-00193-000",
+    "BraTS-MET-00222-000",
+    "BraTS-MET-00227-000",
+    "BraTS-MET-00262-000",
+    "BraTS-MET-00263-000",
+    "BraTS-MET-00264-000",
+    "BraTS-MET-00268-000",
+    "BraTS-MET-00269-000",
+    "BraTS-MET-00271-000",
+    "BraTS-MET-00301-000",
+    "BraTS-MET-00304-000",
+    "BraTS-MET-00376-000",
+    "BraTS-MET-00380-000",
+    "BraTS-MET-00413-000",
+    "BraTS-MET-00546-000",
+    "BraTS-MET-00788-000",
+    "BraTS-MET-00791-000",
+    "BraTS-MET-00793-000",
+    "BraTS-MET-00797-000",
+    "BraTS-MET-00805-000",
+    "BraTS-MET-00808-000"
+   ],
+   "training_patient_mean_gain": 0.005169700182594767
+  }
+ ],
+ "groups": {
+  "bias": {
+   "all_pairs_sign_transport_agreement": {
+    "ci95": [
+     0.7278645833333334,
+     0.758418201264881
+    ],
+    "mean": 0.7435360863095237,
+    "n_patients": 224,
+    "n_rows": 21504
+   },
+   "benefit_auc": {
+    "LSO": {
+     "auc": 0.6202007947346788,
+     "ci95": [
+      0.5842511279794871,
+      0.6537958330155811
+     ],
+     "n_negative": 8891,
+     "n_patients": 224,
+     "n_positive": 1861,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    },
+    "combined": {
+     "auc": 0.555069816539206,
+     "ci95": [
+      0.5307472027586521,
+      0.5792248941211514
+     ],
+     "n_negative": 8891,
+     "n_patients": 224,
+     "n_positive": 1861,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.5378950669554509,
+     "ci95": [
+      0.5132169410269647,
+      0.5617289900068266
+     ],
+     "n_negative": 8891,
+     "n_patients": 224,
+     "n_positive": 1861,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.54629433153366,
+     "ci95": [
+      0.5202465359399613,
+      0.572386394177242
+     ],
+     "n_negative": 8891,
+     "n_patients": 224,
+     "n_positive": 1861,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    }
+   },
+   "clean_pseudotarget_only_sign_transport_agreement": {
+    "ci95": [
+     0.7209821428571429,
+     0.7539760044642857
+    ],
+    "mean": 0.73779296875,
+    "n_patients": 224,
+    "n_rows": 14336
+   },
+   "policies": {
+    "LSO": {
+     "gain": {
+      "ci95": [
+       -0.0013257256486785966,
+       0.00040608992717212645
+      ],
+      "mean": -0.00045937439612628214,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.028459821428571428,
+       0.04966517857142857
+      ],
+      "mean": 0.03850446428571429,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "ci95": [
+       -0.027277936705611322,
+       -0.021506851885011138
+      ],
+      "mean": -0.024403959402530633,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.677734375,
+       0.7352120535714286
+      ],
+      "mean": 0.70703125,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "ci95": [
+       0.007217714859054403,
+       0.00920211433481499
+      ],
+      "mean": 0.008164451914579015,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    }
+   },
+   "policy_metrics_same_brain_ssim_actions": {
+    "psnr_brain": {
+     "LSO": {
+      "ci95": [
+       -0.03964198251870376,
+       -0.001915701156227085
+      ],
+      "mean": -0.02031137696413839,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       -0.2988163422346158,
+       -0.16376359952264546
+      ],
+      "mean": -0.2310805085267266,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.20506034274804083,
+       0.2788721698449949
+      ],
+      "mean": 0.24169990252265125,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "psnr_whole": {
+     "LSO": {
+      "ci95": [
+       -0.039642781768100675,
+       -0.002011729629572189
+      ],
+      "mean": -0.02037160075071783,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       -0.30154428828598745,
+       -0.1669879479014365
+      ],
+      "mean": -0.23415156715229626,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.2065213249010404,
+       0.2801820364395851
+      ],
+      "mean": 0.24294957307901624,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "ssim_brain": {
+     "LSO": {
+      "ci95": [
+       -0.0013257256486785966,
+       0.00040608992717212645
+      ],
+      "mean": -0.00045937439612628214,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       -0.027277936705611322,
+       -0.021506851885011138
+      ],
+      "mean": -0.024403959402530633,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.007217714859054403,
+       0.00920211433481499
+      ],
+      "mean": 0.008164451914579015,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "ssim_whole": {
+     "LSO": {
+      "ci95": [
+       -0.0003247918652379089,
+       5.2498196525897116e-05
+      ],
+      "mean": -0.0001373030252508812,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       -0.006375954014718978,
+       -0.005033563720046034
+      ],
+      "mean": -0.00571215707371858,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.001752633335816364,
+       0.002242140527347242
+      ],
+      "mean": 0.00198907070483357,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    }
+   },
+   "sign_agreement": {
+    "ci95": [
+     0.7661830357142857,
+     0.7978980654761906
+    ],
+    "mean": 0.7824590773809524,
+    "n_patients": 224,
+    "n_rows": 10752
+   },
+   "spearman": {
+    "ci95": [
+     0.013863411763701908,
+     0.13809238878416416
+    ],
+    "n_patients": 224,
+    "n_rows": 10752,
+    "ranks_recomputed": true,
+    "rho": 0.07658901098772891,
+    "valid_draws": 10000
+   }
+  },
+  "ghost": {
+   "all_pairs_sign_transport_agreement": {
+    "ci95": [
+     0.755766369047619,
+     0.7828311011904762
+    ],
+    "mean": 0.769624255952381,
+    "n_patients": 224,
+    "n_rows": 10752
+   },
+   "benefit_auc": {
+    "LSO": {
+     "auc": 0.8486061978005583,
+     "ci95": [
+      0.8265621887917243,
+      0.868598840536805
+     ],
+     "n_negative": 3972,
+     "n_patients": 224,
+     "n_positive": 1404,
+     "n_rows": 5376,
+     "valid_draws": 10000
+    },
+    "combined": {
+     "auc": 0.8265669515669516,
+     "ci95": [
+      0.8076016766368733,
+      0.8443877866885205
+     ],
+     "n_negative": 3972,
+     "n_patients": 224,
+     "n_positive": 1404,
+     "n_rows": 5376,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.7252462393449302,
+     "ci95": [
+      0.7041839945404257,
+      0.7453789590749375
+     ],
+     "n_negative": 3972,
+     "n_patients": 224,
+     "n_positive": 1404,
+     "n_rows": 5376,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.8087746705571479,
+     "ci95": [
+      0.7886783800013251,
+      0.8282433159950381
+     ],
+     "n_negative": 3972,
+     "n_patients": 224,
+     "n_positive": 1404,
+     "n_rows": 5376,
+     "valid_draws": 10000
+    }
+   },
+   "clean_pseudotarget_only_sign_transport_agreement": {
+    "ci95": [
+     0.7320033482142857,
+     0.7674386160714286
+    ],
+    "mean": 0.75,
+    "n_patients": 224,
+    "n_rows": 7168
+   },
+   "policies": {
+    "LSO": {
+     "gain": {
+      "ci95": [
+       0.005975900991914559,
+       0.011846068860899665
+      ],
+      "mean": 0.008891440354333724,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "harm_rate": {
+      "ci95": [
+       0.14676339285714285,
+       0.19754464285714285
+      ],
+      "mean": 0.17131696428571427,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "ci95": [
+       0.014957135477744616,
+       0.02017899471820379
+      ],
+      "mean": 0.017545171189094943,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "harm_rate": {
+      "ci95": [
+       0.25279017857142855,
+       0.3130580357142857
+      ],
+      "mean": 0.28292410714285715,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "ci95": [
+       0.025291027707635774,
+       0.02875890835393561
+      ],
+      "mean": 0.02696492137036655,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    }
+   },
+   "policy_metrics_same_brain_ssim_actions": {
+    "psnr_brain": {
+     "LSO": {
+      "ci95": [
+       0.13204304324234103,
+       0.2837232368508347
+      ],
+      "mean": 0.20812129324695458,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "label_informed": {
+      "ci95": [
+       0.2618123284624204,
+       0.4268752013572851
+      ],
+      "mean": 0.344922488436219,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.47846005031177985,
+       0.6022765425131117
+      ],
+      "mean": 0.539892352485881,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "psnr_whole": {
+     "LSO": {
+      "ci95": [
+       0.9274852482783705,
+       1.2299495335676267
+      ],
+      "mean": 1.0766119990973675,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "label_informed": {
+      "ci95": [
+       2.193666077702254,
+       2.4364018824954687
+      ],
+      "mean": 2.315472049064602,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       1.991462418750113,
+       2.2312180136823256
+      ],
+      "mean": 2.1110520999472806,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "ssim_brain": {
+     "LSO": {
+      "ci95": [
+       0.005975900991914559,
+       0.011846068860899665
+      ],
+      "mean": 0.008891440354333724,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "label_informed": {
+      "ci95": [
+       0.014957135477744616,
+       0.02017899471820379
+      ],
+      "mean": 0.017545171189094943,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.025291027707635774,
+       0.02875890835393561
+      ],
+      "mean": 0.02696492137036655,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "ssim_whole": {
+     "LSO": {
+      "ci95": [
+       0.02319463624252735,
+       0.027189683016441608
+      ],
+      "mean": 0.025177880674520443,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "label_informed": {
+      "ci95": [
+       0.04173378300800879,
+       0.04369970053566387
+      ],
+      "mean": 0.04273407018541502,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.031628338975364524,
+       0.03501783840029642
+      ],
+      "mean": 0.03334442766135161,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    }
+   },
+   "sign_agreement": {
+    "ci95": [
+     0.7959449404761906,
+     0.8296130952380952
+    ],
+    "mean": 0.8130580357142858,
+    "n_patients": 224,
+    "n_rows": 5376
+   },
+   "spearman": {
+    "ci95": [
+     0.40450034810439417,
+     0.48458590542903474
+    ],
+    "n_patients": 224,
+    "n_rows": 5376,
+    "ranks_recomputed": true,
+    "rho": 0.44610102375566657,
+    "valid_draws": 10000
+   }
+  },
+  "motion": {
+   "all_pairs_sign_transport_agreement": {
+    "ci95": [
+     0.7305152529761906,
+     0.7576729910714285
+    ],
+    "mean": 0.7443731398809523,
+    "n_patients": 224,
+    "n_rows": 21504
+   },
+   "benefit_auc": {
+    "LSO": {
+     "auc": 0.7633247951737862,
+     "ci95": [
+      0.7396341647872655,
+      0.7861638618508239
+     ],
+     "n_negative": 8666,
+     "n_patients": 224,
+     "n_positive": 2086,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    },
+    "combined": {
+     "auc": 0.7159516179318167,
+     "ci95": [
+      0.6923155296366651,
+      0.7387109527084258
+     ],
+     "n_negative": 8666,
+     "n_patients": 224,
+     "n_positive": 2086,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.6214113232546762,
+     "ci95": [
+      0.601170764160176,
+      0.6412193063030449
+     ],
+     "n_negative": 8666,
+     "n_patients": 224,
+     "n_positive": 2086,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.7039901089080014,
+     "ci95": [
+      0.6801912494353815,
+      0.7276326639108234
+     ],
+     "n_negative": 8666,
+     "n_patients": 224,
+     "n_positive": 2086,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    }
+   },
+   "clean_pseudotarget_only_sign_transport_agreement": {
+    "ci95": [
+     0.7465105329241072,
+     0.7751813616071429
+    ],
+    "mean": 0.76123046875,
+    "n_patients": 224,
+    "n_rows": 14336
+   },
+   "policies": {
+    "LSO": {
+     "gain": {
+      "ci95": [
+       0.002316993392957943,
+       0.004524838656989646
+      ],
+      "mean": 0.0034303581895828404,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.05859375,
+       0.08482142857142858
+      ],
+      "mean": 0.07114955357142858,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "ci95": [
+       -0.009647703114866263,
+       -0.00535322748792282
+      ],
+      "mean": -0.007521797224368784,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.5119977678571429,
+       0.5616629464285714
+      ],
+      "mean": 0.537109375,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "ci95": [
+       0.011670817575352679,
+       0.013605931202955068
+      ],
+      "mean": 0.012592492694608512,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    }
+   },
+   "policy_metrics_same_brain_ssim_actions": {
+    "psnr_brain": {
+     "LSO": {
+      "ci95": [
+       -0.0802715399306293,
+       -0.014418379413970893
+      ],
+      "mean": -0.045785502459394015,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       -0.3730885131208223,
+       -0.24127999110605763
+      ],
+      "mean": -0.3060850177489684,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.1318881620267961,
+       0.19905041010833133
+      ],
+      "mean": 0.16500827534021292,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "psnr_whole": {
+     "LSO": {
+      "ci95": [
+       0.027871722156021014,
+       0.09890673004715395
+      ],
+      "mean": 0.06414722930722873,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       -0.11009150723252505,
+       0.026044443750535266
+      ],
+      "mean": -0.04106384840078061,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.26947799505057596,
+       0.34533443398850666
+      ],
+      "mean": 0.30706515562544506,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "ssim_brain": {
+     "LSO": {
+      "ci95": [
+       0.002316993392957943,
+       0.004524838656989646
+      ],
+      "mean": 0.0034303581895828404,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       -0.009647703114866263,
+       -0.00535322748792282
+      ],
+      "mean": -0.007521797224368784,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.011670817575352679,
+       0.013605931202955068
+      ],
+      "mean": 0.012592492694608512,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "ssim_whole": {
+     "LSO": {
+      "ci95": [
+       0.0022419823423761548,
+       0.002968788333455854
+      ],
+      "mean": 0.0025988472786887913,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       0.002051892975072576,
+       0.003307462786921304
+      ],
+      "mean": 0.002675938770671971,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.005032211533559115,
+       0.005726912604902969
+      ],
+      "mean": 0.005370961316949198,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    }
+   },
+   "sign_agreement": {
+    "ci95": [
+     0.7944568452380951,
+     0.8215215773809524
+    ],
+    "mean": 0.8083147321428571,
+    "n_patients": 224,
+    "n_rows": 10752
+   },
+   "spearman": {
+    "ci95": [
+     0.2549102542083959,
+     0.34248445420316703
+    ],
+    "n_patients": 224,
+    "n_rows": 10752,
+    "ranks_recomputed": true,
+    "rho": 0.299997914943779,
+    "valid_draws": 10000
+   }
+  },
+  "noise": {
+   "all_pairs_sign_transport_agreement": {
+    "ci95": [
+     0.7446509951636904,
+     0.7764136904761906
+    ],
+    "mean": 0.7607421875,
+    "n_patients": 224,
+    "n_rows": 21504
+   },
+   "benefit_auc": {
+    "LSO": {
+     "auc": 0.6025063475974485,
+     "ci95": [
+      0.5656789340023891,
+      0.6381315267638245
+     ],
+     "n_negative": 8963,
+     "n_patients": 224,
+     "n_positive": 1789,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    },
+    "combined": {
+     "auc": 0.6495372223688131,
+     "ci95": [
+      0.6221453660281575,
+      0.6772427832580805
+     ],
+     "n_negative": 8963,
+     "n_patients": 224,
+     "n_positive": 1789,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.581230631587895,
+     "ci95": [
+      0.5650025172317217,
+      0.5970156682777142
+     ],
+     "n_negative": 8963,
+     "n_patients": 224,
+     "n_positive": 1789,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.6473348884086974,
+     "ci95": [
+      0.6200491931441874,
+      0.6745520050072733
+     ],
+     "n_negative": 8963,
+     "n_patients": 224,
+     "n_positive": 1789,
+     "n_rows": 10752,
+     "valid_draws": 10000
+    }
+   },
+   "clean_pseudotarget_only_sign_transport_agreement": {
+    "ci95": [
+     0.7264910016741072,
+     0.7596976143973214
+    ],
+    "mean": 0.7433035714285714,
+    "n_patients": 224,
+    "n_rows": 14336
+   },
+   "policies": {
+    "LSO": {
+     "gain": {
+      "ci95": [
+       -0.0005532516029739523,
+       0.001098947466672729
+      ],
+      "mean": 0.0002553424899570119,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.017299107142857144,
+       0.03431919642857143
+      ],
+      "mean": 0.025390625,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "ci95": [
+       -0.024691693426056302,
+       -0.018544182001293357
+      ],
+      "mean": -0.02166064758199731,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.6356026785714286,
+       0.6944754464285714
+      ],
+      "mean": 0.666015625,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "ci95": [
+       0.007389161094035378,
+       0.009571102616631945
+      ],
+      "mean": 0.008441105491561084,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    }
+   },
+   "policy_metrics_same_brain_ssim_actions": {
+    "psnr_brain": {
+     "LSO": {
+      "ci95": [
+       -0.04227115283723617,
+       0.006992403834606819
+      ],
+      "mean": -0.016375455059027044,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       -0.6111317156272469,
+       -0.45843198792799555
+      ],
+      "mean": -0.5331333566103266,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.12088185684155578,
+       0.19003066487948667
+      ],
+      "mean": 0.15538977996710754,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "psnr_whole": {
+     "LSO": {
+      "ci95": [
+       -0.03928094622563374,
+       0.008607159778860902
+      ],
+      "mean": -0.014094371381800684,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       -0.5741375130133253,
+       -0.42261694513633247
+      ],
+      "mean": -0.49680148598247953,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.11707038048596648,
+       0.18474735020901178
+      ],
+      "mean": 0.1507882535598472,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "ssim_brain": {
+     "LSO": {
+      "ci95": [
+       -0.0005532516029739523,
+       0.001098947466672729
+      ],
+      "mean": 0.0002553424899570119,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       -0.024691693426056302,
+       -0.018544182001293357
+      ],
+      "mean": -0.02166064758199731,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.007389161094035378,
+       0.009571102616631945
+      ],
+      "mean": 0.008441105491561084,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    },
+    "ssim_whole": {
+     "LSO": {
+      "ci95": [
+       0.002156410934932603,
+       0.005078688965226982
+      ],
+      "mean": 0.003606864371903928,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "label_informed": {
+      "ci95": [
+       0.039815000197826945,
+       0.047780406028818195
+      ],
+      "mean": 0.04364231220553634,
+      "n_patients": 224,
+      "n_rows": 3584
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.00234176642211245,
+       0.010175609218107388
+      ],
+      "mean": 0.006236349147468714,
+      "n_patients": 224,
+      "n_rows": 3584
+     }
+    }
+   },
+   "sign_agreement": {
+    "ci95": [
+     0.7841331845238094,
+     0.8159412202380955
+    ],
+    "mean": 0.8003162202380951,
+    "n_patients": 224,
+    "n_rows": 10752
+   },
+   "spearman": {
+    "ci95": [
+     0.016628203074172565,
+     0.13655844541183412
+    ],
+    "n_patients": 224,
+    "n_rows": 10752,
+    "ranks_recomputed": true,
+    "rho": 0.07718638034710844,
+    "valid_draws": 10000
+   }
+  },
+  "overall": {
+   "all_pairs_sign_transport_agreement": {
+    "ci95": [
+     0.7443150111607143,
+     0.7701017833891368
+    ],
+    "mean": 0.757510230654762,
+    "n_patients": 224,
+    "n_rows": 86016
+   },
+   "benefit_auc": {
+    "LSO": {
+     "auc": 0.734593793699661,
+     "ci95": [
+      0.7101500527859811,
+      0.7581314701458189
+     ],
+     "n_negative": 34541,
+     "n_patients": 224,
+     "n_positive": 8467,
+     "n_rows": 43008,
+     "valid_draws": 10000
+    },
+    "combined": {
+     "auc": 0.6212360853874839,
+     "ci95": [
+      0.6061283857919202,
+      0.6356067795386312
+     ],
+     "n_negative": 34541,
+     "n_patients": 224,
+     "n_positive": 8467,
+     "n_rows": 43008,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.5833999225196443,
+     "ci95": [
+      0.5714783251594484,
+      0.594658123599273
+     ],
+     "n_negative": 34541,
+     "n_patients": 224,
+     "n_positive": 8467,
+     "n_rows": 43008,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.6254392009821478,
+     "ci95": [
+      0.6082265611080617,
+      0.6421492087446935
+     ],
+     "n_negative": 34541,
+     "n_patients": 224,
+     "n_positive": 8467,
+     "n_rows": 43008,
+     "valid_draws": 10000
+    }
+   },
+   "clean_pseudotarget_only_sign_transport_agreement": {
+    "ci95": [
+     0.7433890206473215,
+     0.7698102678571429
+    ],
+    "mean": 0.7569580078125,
+    "n_patients": 224,
+    "n_rows": 57344
+   },
+   "policies": {
+    "LSO": {
+     "gain": {
+      "ci95": [
+       0.003885144251059593,
+       0.005895099567678549
+      ],
+      "mean": 0.004893919747541519,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0517578125,
+       0.07142857142857142
+      ],
+      "mean": 0.06117466517857143,
+      "n_patients": 224,
+      "n_rows": 14336
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 14336
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "ci95": [
+       -0.011213868439914539,
+       -0.006342768000663737
+      ],
+      "mean": -0.008781037694942534,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "harm_rate": {
+      "ci95": [
+       0.5302716936383929,
+       0.5770089285714286
+      ],
+      "mean": 0.55419921875,
+      "n_patients": 224,
+      "n_rows": 14336
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "ci95": [
+       0.013697509089460512,
+       0.01566798651852155
+      ],
+      "mean": 0.014639215120087382,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 14336
+     }
+    }
+   },
+   "policy_metrics_same_brain_ssim_actions": {
+    "psnr_brain": {
+     "LSO": {
+      "ci95": [
+       -0.0009167866664101501,
+       0.053286932795287054
+      ],
+      "mean": 0.026973646100514427,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "label_informed": {
+      "ci95": [
+       -0.2848955383576293,
+       -0.1530429922763657
+      ],
+      "mean": -0.21788919202577267,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.2181987408616814,
+       0.28533676733469154
+      ],
+      "mean": 0.25171773949872395,
+      "n_patients": 224,
+      "n_rows": 14336
+     }
+    },
+    "psnr_whole": {
+     "LSO": {
+      "ci95": [
+       0.16676736099745895,
+       0.23790502907648717
+      ],
+      "mean": 0.20257307104920694,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "label_informed": {
+      "ci95": [
+       0.09131062326756284,
+       0.22787830928428332
+      ],
+      "mean": 0.16001457167493488,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.48804497493630045,
+       0.5663495397218358
+      ],
+      "mean": 0.526909288597374,
+      "n_patients": 224,
+      "n_rows": 14336
+     }
+    },
+    "ssim_brain": {
+     "LSO": {
+      "ci95": [
+       0.003885144251059593,
+       0.005895099567678549
+      ],
+      "mean": 0.004893919747541519,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "label_informed": {
+      "ci95": [
+       -0.011213868439914539,
+       -0.006342768000663737
+      ],
+      "mean": -0.008781037694942534,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.013697509089460512,
+       0.01566798651852155
+      ],
+      "mean": 0.014639215120087382,
+      "n_patients": 224,
+      "n_rows": 14336
+     }
+    },
+    "ssim_whole": {
+     "LSO": {
+      "ci95": [
+       0.00531432847747068,
+       0.006476629974701911
+      ],
+      "mean": 0.0058906622739912295,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "label_informed": {
+      "ci95": [
+       0.015726772748510514,
+       0.017982380120642488
+      ],
+      "mean": 0.016843772370639123,
+      "n_patients": 224,
+      "n_rows": 14336
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.007954258597529839,
+       0.01029041514018491
+      ],
+      "mean": 0.009119411581307205,
+      "n_patients": 224,
+      "n_rows": 14336
+     }
+    }
+   },
+   "sign_agreement": {
+    "ci95": [
+     0.7938988095238095,
+     0.8197085425967261
+    ],
+    "mean": 0.80712890625,
+    "n_patients": 224,
+    "n_rows": 43008
+   },
+   "spearman": {
+    "ci95": [
+     0.21380359040727961,
+     0.3046272101159034
+    ],
+    "n_patients": 224,
+    "n_rows": 43008,
+    "ranks_recomputed": true,
+    "rho": 0.2603544567859345,
+    "valid_draws": 10000
+   }
+  },
+  "resolution": {
+   "all_pairs_sign_transport_agreement": {
+    "ci95": [
+     0.7803199404761906,
+     0.8056175595238094
+    ],
+    "mean": 0.7931547619047619,
+    "n_patients": 224,
+    "n_rows": 10752
+   },
+   "benefit_auc": {
+    "LSO": {
+     "auc": 0.8689743185540059,
+     "ci95": [
+      0.8511818004083515,
+      0.8855919322930988
+     ],
+     "n_negative": 4049,
+     "n_patients": 224,
+     "n_positive": 1327,
+     "n_rows": 5376,
+     "valid_draws": 10000
+    },
+    "combined": {
+     "auc": 0.5310868760472457,
+     "ci95": [
+      0.5073226603408921,
+      0.5542353380073564
+     ],
+     "n_negative": 4049,
+     "n_patients": 224,
+     "n_positive": 1327,
+     "n_rows": 5376,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.694027738202498,
+     "ci95": [
+      0.6764230960096721,
+      0.7114176016043187
+     ],
+     "n_negative": 4049,
+     "n_patients": 224,
+     "n_positive": 1327,
+     "n_rows": 5376,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.45960932979441926,
+     "ci95": [
+      0.43596825594245814,
+      0.48254336856268304
+     ],
+     "n_negative": 4049,
+     "n_patients": 224,
+     "n_positive": 1327,
+     "n_rows": 5376,
+     "valid_draws": 10000
+    }
+   },
+   "clean_pseudotarget_only_sign_transport_agreement": {
+    "ci95": [
+     0.8076171875,
+     0.833984375
+    ],
+    "mean": 0.8210100446428571,
+    "n_patients": 224,
+    "n_rows": 7168
+   },
+   "policies": {
+    "LSO": {
+     "gain": {
+      "ci95": [
+       0.021880322460866956,
+       0.025736151888480416
+      ],
+      "mean": 0.023807265059171284,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "harm_rate": {
+      "ci95": [
+       0.03794642857142857,
+       0.05915178571428571
+      ],
+      "mean": 0.04799107142857143,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "ci95": [
+       0.017044440301379065,
+       0.021712242531663956
+      ],
+      "mean": 0.019379335669158244,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "harm_rate": {
+      "ci95": [
+       0.3091517857142857,
+       0.3510044642857143
+      ],
+      "mean": 0.33035714285714285,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "ci95": [
+       0.030128140025213062,
+       0.03342683000540726
+      ],
+      "mean": 0.03175269938883528,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "harm_rate": {
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "mean": 0.0,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    }
+   },
+   "policy_metrics_same_brain_ssim_actions": {
+    "psnr_brain": {
+     "LSO": {
+      "ci95": [
+       0.1317590896272536,
+       0.21175615919844262
+      ],
+      "mean": 0.17261254452227973,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "label_informed": {
+      "ci95": [
+       -0.011276857910933068,
+       0.11242971173211905
+      ],
+      "mean": 0.05256174112964264,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.3094537198268652,
+       0.3904210989256901
+      ],
+      "mean": 0.3496536478439673,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "psnr_whole": {
+     "LSO": {
+      "ci95": [
+       0.4314219728555668,
+       0.5370875380022004
+      ],
+      "mean": 0.4846100549468676,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "label_informed": {
+      "ci95": [
+       0.43505741969258516,
+       0.5812095572321602
+      ],
+      "mean": 0.50867832740599,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.64988028793753,
+       0.7550663658501005
+      ],
+      "mean": 0.7026162443030939,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "ssim_brain": {
+     "LSO": {
+      "ci95": [
+       0.021880322460866956,
+       0.025736151888480416
+      ],
+      "mean": 0.023807265059171284,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "label_informed": {
+      "ci95": [
+       0.017044440301379065,
+       0.021712242531663956
+      ],
+      "mean": 0.019379335669158244,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.030128140025213062,
+       0.03342683000540726
+      ],
+      "mean": 0.03175269938883528,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    },
+    "ssim_whole": {
+     "LSO": {
+      "ci95": [
+       0.009182556566974281,
+       0.010426380726967844
+      ],
+      "mean": 0.009810600266725719,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "label_informed": {
+      "ci95": [
+       0.010084380604920461,
+       0.011504722736267028
+      ],
+      "mean": 0.010803920974718492,
+      "n_patients": 224,
+      "n_rows": 1792
+     },
+     "single_deletion_oracle": {
+      "ci95": [
+       0.01189044756887849,
+       0.012946659781818592
+      ],
+      "mean": 0.012418102650603054,
+      "n_patients": 224,
+      "n_rows": 1792
+     }
+    }
+   },
+   "sign_agreement": {
+    "ci95": [
+     0.8489583333333331,
+     0.8744419642857142
+    ],
+    "mean": 0.8617931547619049,
+    "n_patients": 224,
+    "n_rows": 5376
+   },
+   "spearman": {
+    "ci95": [
+     0.4547232221590954,
+     0.5136818933653714
+    ],
+    "n_patients": 224,
+    "n_rows": 5376,
+    "ranks_recomputed": true,
+    "rho": 0.4852336386306385,
+    "valid_draws": 10000
+   }
+  }
+ },
+ "missing_cases": 0,
+ "n_cases": 14336,
+ "n_patients": 224,
+ "n_source_rows": 43008,
+ "oracle_definition": "max(0,max_i U_i), no 0.002 margin; benefit/harm event uses 0.002",
+ "sources_sha256": {
+  "<server_path>": "2714a4fb87e6768a6feda6be8d0c3918d96f2ec07b31fd5e417b843c16baa4b2"
+ },
+ "status": "COMPLETE",
+ "threshold_grid": "401 fixed points [-1,1] plus +/- infinity; ties prefer larger threshold",
+ "updated_utc": "2026-10-26T07:03:40.773216+00:00"
+}

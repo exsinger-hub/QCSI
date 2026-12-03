@@ -1,0 +1,147 @@
+{
+ "N2_ixi": {
+  "download_hashes_passed": true,
+  "verified_files": 228,
+  "complete_bound_files_locally_verified": 168,
+  "complete_remote_only_files": [],
+  "split_counts": {
+   "train": 403,
+   "val": 56,
+   "test": 118
+  },
+  "test_sites": {
+   "Guys": 65,
+   "HH": 38,
+   "IOP": 15
+  },
+  "slices": 67370,
+  "test_records": 118,
+  "evaluation_rows": 368160,
+  "patient_table_rows": 46020,
+  "patient_table_patients": 118,
+  "patient_rows_per_subject": [
+   390
+  ],
+  "training": {
+   "saturated": true,
+   "stop_step": 84000,
+   "selected_step": 74000,
+   "first_val_ssim": 0.5031773458257109,
+   "best_val_ssim": 0.6956283307571756,
+   "last_val_ssim": 0.6950671260644021,
+   "n_validation_checks": 84,
+   "n_validation_patients": 56,
+   "first50_loss": 0.6693957340717316,
+   "last50_loss": 0.13482770264148713
+  },
+  "all_policy_folds_disjoint_complete": true
+ },
+ "N3_brats_large": {
+  "download_hashes_passed": true,
+  "verified_files": 55,
+  "mria": {
+   "reproduction_passed": true,
+   "reproduction_patients": 24,
+   "reproduction_rows": 8640,
+   "reproduction_numeric_checks": 946080,
+   "max_abs_difference": 0,
+   "enlarged_patients": 224,
+   "enlarged_rows": 80640,
+   "cohort_counts": {
+    "MEN": 112,
+    "MET": 112
+   },
+   "n_original": 24,
+   "n_added": 200,
+   "training_patient_overlap": 0,
+   "complete": true
+  },
+  "codebrain": {
+   "reproduction_passed": true,
+   "reproduction_patients": 42,
+   "reproduction_rows": 10752,
+   "reproduction_numeric_checks": 86016,
+   "max_abs_difference": 0,
+   "enlarged_patients": 224,
+   "enlarged_rows": 57344,
+   "cohort_counts": {
+    "MEN": 176,
+    "MET": 48
+   },
+   "n_original": 42,
+   "n_added": 182,
+   "training_patient_overlap": 0,
+   "complete": true
+  },
+  "unique_patients_union": 309,
+  "patient_overlap_between_models": 139,
+  "training": "not applicable: frozen-generator inference, no training or checkpoint selection in N3"
+ },
+ "N4_sar_arch2": {
+  "download_hashes_passed": true,
+  "verified_files": 130,
+  "official_split": {
+   "train": 155,
+   "validation": 10,
+   "test": 10
+  },
+  "training": {
+   "official": {
+    "steps": 120000,
+    "first50_loss": 0.794753075838089,
+    "last50_loss": 0.08928026914596558,
+    "validation_recorded": true
+   },
+   "fold0": {
+    "steps": 120000,
+    "first50_loss": 0.7847688210010528,
+    "last50_loss": 0.08275864675641059,
+    "validation_recorded": false
+   },
+   "fold1": {
+    "steps": 120000,
+    "first50_loss": 0.7835328948497772,
+    "last50_loss": 0.08103003866970539,
+    "validation_recorded": false
+   },
+   "fold2": {
+    "steps": 120000,
+    "first50_loss": 0.7784772908687592,
+    "last50_loss": 0.07580271571874618,
+    "validation_recorded": false
+   },
+   "fold3": {
+    "steps": 120000,
+    "first50_loss": 0.7869760727882386,
+    "last50_loss": 0.0758993510901928,
+    "validation_recorded": false
+   },
+   "fold4": {
+    "steps": 120000,
+    "first50_loss": 0.7836940252780914,
+    "last50_loss": 0.07371717110276223,
+    "validation_recorded": false
+   }
+  },
+  "official_validation": {
+   "first": 0.8477312326431274,
+   "best": 0.8887734413146973,
+   "last": 0.8885602355003357,
+   "selected_step": 112500,
+   "checks": 16,
+   "last_five_min": 0.8860263824462891,
+   "last_five_max": 0.8887734413146973
+  },
+  "independent_npz_check": {
+   "all_metrics_finite": true,
+   "native_zero_fill_aligned": true,
+   "unique_crossfit_patches": 122218,
+   "disjoint_heldout_rois": 175
+  },
+  "figure_arrays": {
+   "file": "G1_roi_figure_arrays.npz",
+   "source": "runs/fold*/eval_fold*_step112500.npz",
+   "rule": "ROI mean of retained-stem metric minus keep metric; sign reversed for SAM; highcloud: cloud_frac>=0.5"
+  }
+ }
+}

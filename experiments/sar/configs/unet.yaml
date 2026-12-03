@@ -1,0 +1,32 @@
+# SAR U-Net configuration (paper settings).  Paths are relative to the repository root.
+architecture: unet
+data_root: data/sen12mscr
+source_dir: normalized
+processed_dir: proc
+split_file: experiments/sar/splits.json
+out: runs/sar/unet
+device: cuda
+seed: 0
+iterations: 120000
+batch_size: 8
+workers: 6
+eval_workers: 6
+eval_batch_size: 24
+eval_every: 7500
+validation_limit: 1024
+block: 32
+buffer: 256
+amp: true
+model:
+  widths: [64, 128, 256, 512]
+  blocks: 2
+analysis:
+  selected_step: 97500
+  bootstrap_draws: 10000
+  e4_bootstrap_draws: 2000
+  result_file: runs/sar/unet/results/sar_results.json
+  zerofill_file: runs/sar/unet/results/sar_zerofill.json
+  specialists_file: runs/sar/unet/results/sar_specialists.json
+  e4_file: runs/sar/unet/results/e4_bootstrap_10000.json
+  fidelity_file: runs/sar/results/fidelity_patch_bootstrap.json
+

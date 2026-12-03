@@ -1,0 +1,68 @@
+{
+ "note": "Additional pre-specified 10,000-draw ROI bootstrap; historical analyze.py remains unchanged.",
+ "weighted_auc_matches_explicit_replication_tests": true,
+ "architectures": {
+  "unet": {
+   "step": 97500,
+   "E4_detection": {
+    "unary_cloud_score": {
+     "auroc": 0.9819828333725487,
+     "ci": [
+      0.972236506682925,
+      0.9903074290847992
+     ],
+     "n_roi": 175,
+     "n_pos": 55530,
+     "n_neg": 27608,
+     "bootstrap_draws_requested": 10000,
+     "bootstrap_draws_valid": 10000,
+     "seed": 2027
+    },
+    "relational_singleton_disagreement": {
+     "auroc": 0.27389532276704714,
+     "ci": [
+      0.24029572584112474,
+      0.3092102356962139
+     ],
+     "n_roi": 175,
+     "n_pos": 55530,
+     "n_neg": 27608,
+     "bootstrap_draws_requested": 10000,
+     "bootstrap_draws_valid": 10000,
+     "seed": 2027
+    }
+   }
+  },
+  "transformer": {
+   "step": 112500,
+   "E4_detection": {
+    "unary_cloud_score": {
+     "auroc": 0.9819828333725487,
+     "ci": [
+      0.972236506682925,
+      0.9903074290847992
+     ],
+     "n_roi": 175,
+     "n_pos": 55530,
+     "n_neg": 27608,
+     "bootstrap_draws_requested": 10000,
+     "bootstrap_draws_valid": 10000,
+     "seed": 2027
+    },
+    "relational_singleton_disagreement": {
+     "auroc": 0.34704378966512367,
+     "ci": [
+      0.3065896761517144,
+      0.38887248406916974
+     ],
+     "n_roi": 175,
+     "n_pos": 55530,
+     "n_neg": 27608,
+     "bootstrap_draws_requested": 10000,
+     "bootstrap_draws_valid": 10000,
+     "seed": 2027
+    }
+   }
+  }
+ }
+}

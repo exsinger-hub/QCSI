@@ -1,0 +1,18 @@
+{
+ "status": "LOCKED_ON_VALIDATION_ONLY",
+ "utc": "2026-10-26T15:24:02.178502+00:00",
+ "threshold": 0.28,
+ "validation_training_gain": 0.0001536401009471,
+ "n_roi": 5,
+ "n_patches": 1405,
+ "rois": [
+  "ROIs1868/127",
+  "ROIs1868/17",
+  "ROIs1970/65",
+  "ROIs2017/117",
+  "ROIs2017/22"
+ ],
+ "validation_scores_sha256": "e70b241e287de22fc0e79a780ac9e0d2f9ebdec9c1a34e0bff796de466076d4a",
+ "protocol_sha256": "9d2e2b2e633f3153a5fd9682667b15f6cf48e98f02536391b6b23fb0ab2e8c9a",
+ "test_outcomes_loaded": false
+}

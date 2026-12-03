@@ -1,0 +1,290 @@
+[
+ {
+  "brain_ssim_utility_b_minus_a": 0.006056010538715989,
+  "ci95": [
+   -0.006300099048421816,
+   0.018541851238936386
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 38,
+  "site_a": "Guys",
+  "site_b": "HH"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.04171948039643175,
+  "ci95": [
+   -0.05274084288962036,
+   -0.03020075476494608
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 15,
+  "site_a": "Guys",
+  "site_b": "IOP"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.04777549093514774,
+  "ci95": [
+   -0.055831683855307256,
+   -0.038590130020130085
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 38,
+  "patients_b": 15,
+  "site_a": "HH",
+  "site_b": "IOP"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.001468591547092053,
+  "ci95": [
+   -0.002859039551514077,
+   -0.00011667311635692992
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 38,
+  "site_a": "Guys",
+  "site_b": "HH",
+  "source": "T1",
+  "target": "PD"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": 5.874914381841668e-05,
+  "ci95": [
+   -0.001422047271656622,
+   0.0014997889019825455
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 15,
+  "site_a": "Guys",
+  "site_b": "IOP",
+  "source": "T1",
+  "target": "PD"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": 0.0015273406909104698,
+  "ci95": [
+   0.000213273589453557,
+   0.0027977509013214015
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 38,
+  "patients_b": 15,
+  "site_a": "HH",
+  "site_b": "IOP",
+  "source": "T1",
+  "target": "PD"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": 0.026923080684132294,
+  "ci95": [
+   -0.011113500712385815,
+   0.06532426684324942
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 38,
+  "site_a": "Guys",
+  "site_b": "HH",
+  "source": "T2",
+  "target": "PD"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.11240649373698686,
+  "ci95": [
+   -0.14565045532892787,
+   -0.07743905022053636
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 15,
+  "site_a": "Guys",
+  "site_b": "IOP",
+  "source": "T2",
+  "target": "PD"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.13932957442111915,
+  "ci95": [
+   -0.1628761861684541,
+   -0.11166875456185335
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 38,
+  "patients_b": 15,
+  "site_a": "HH",
+  "site_b": "IOP",
+  "source": "T2",
+  "target": "PD"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.006248018737080453,
+  "ci95": [
+   -0.009147162786678233,
+   -0.0033723576888091715
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 38,
+  "site_a": "Guys",
+  "site_b": "HH",
+  "source": "PD",
+  "target": "T1"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": 0.0038988988918709083,
+  "ci95": [
+   0.0005203018061686593,
+   0.0073424758920623695
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 15,
+  "site_a": "Guys",
+  "site_b": "IOP",
+  "source": "PD",
+  "target": "T1"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": 0.010146917628951362,
+  "ci95": [
+   0.006532021821598319,
+   0.013796731110791383
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 38,
+  "patients_b": 15,
+  "site_a": "HH",
+  "site_b": "IOP",
+  "source": "PD",
+  "target": "T1"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.006321104632415201,
+  "ci95": [
+   -0.008864912866022423,
+   -0.0038438826003495924
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 38,
+  "site_a": "Guys",
+  "site_b": "HH",
+  "source": "T2",
+  "target": "T1"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.0009949875948839487,
+  "ci95": [
+   -0.007197957581834817,
+   0.005485998926598692
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 15,
+  "site_a": "Guys",
+  "site_b": "IOP",
+  "source": "T2",
+  "target": "T1"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": 0.005326117037531252,
+  "ci95": [
+   -0.0009574496355496906,
+   0.011920278884880802
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 38,
+  "patients_b": 15,
+  "site_a": "HH",
+  "site_b": "IOP",
+  "source": "T2",
+  "target": "T1"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": 0.025542204350684272,
+  "ci95": [
+   -0.013556559762825415,
+   0.06494359271639817
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 38,
+  "site_a": "Guys",
+  "site_b": "HH",
+  "source": "PD",
+  "target": "T2"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.1333281897926611,
+  "ci95": [
+   -0.17112062594401217,
+   -0.09330436023523163
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 15,
+  "site_a": "Guys",
+  "site_b": "IOP",
+  "source": "PD",
+  "target": "T2"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.15887039414334536,
+  "ci95": [
+   -0.18891798940133792,
+   -0.12623698945297882
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 38,
+  "patients_b": 15,
+  "site_a": "HH",
+  "site_b": "IOP",
+  "source": "PD",
+  "target": "T2"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.0020915068859328747,
+  "ci95": [
+   -0.004688840179330608,
+   0.0007735076860165325
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 38,
+  "site_a": "Guys",
+  "site_b": "HH",
+  "source": "T1",
+  "target": "T2"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.007544859289747962,
+  "ci95": [
+   -0.011012673249093372,
+   -0.004162963326008879
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 65,
+  "patients_b": 15,
+  "site_a": "Guys",
+  "site_b": "IOP",
+  "source": "T1",
+  "target": "T2"
+ },
+ {
+  "brain_ssim_utility_b_minus_a": -0.005453352403815087,
+  "ci95": [
+   -0.009184828038994983,
+   -0.0020276924747770044
+  ],
+  "interpretation": "site/scanner-associated difference; not a causal scanner effect",
+  "patients_a": 38,
+  "patients_b": 15,
+  "site_a": "HH",
+  "site_b": "IOP",
+  "source": "T1",
+  "target": "T2"
+ }
+]

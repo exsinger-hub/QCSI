@@ -1,0 +1,715 @@
+{
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2027,
+  "stratified": false,
+  "unit": "patient"
+ },
+ "clean": {
+  "benefit-both": {
+   "brain_ssim_change": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     -0.013854832909378377,
+     -0.009180294317461693
+    ],
+    "mean": -0.01151774227624211,
+    "n_cases": 8064,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "deletion_rate": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.4594494047619047,
+     0.5522073412698413
+    ],
+    "mean": 0.5062003968253969,
+    "n_cases": 8064,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "patient_ever_deletion": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.8973214285714286,
+     0.9642857142857143
+    ],
+    "mean": 0.9330357142857143,
+    "n_cases": 224,
+    "n_patients": 224,
+    "unit": "patient"
+   }
+  },
+  "benefit-c": {
+   "brain_ssim_change": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     -0.013834810379311929,
+     -0.00915256192362375
+    ],
+    "mean": -0.011496243314470472,
+    "n_cases": 8064,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "deletion_rate": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.45721726190476186,
+     0.5503472222222222
+    ],
+    "mean": 0.5043402777777778,
+    "n_cases": 8064,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "patient_ever_deletion": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.8705357142857143,
+     0.9464285714285714
+    ],
+    "mean": 0.9107142857142857,
+    "n_cases": 224,
+    "n_patients": 224,
+    "unit": "patient"
+   }
+  },
+  "benefit-u": {
+   "brain_ssim_change": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "n_cases": 8064,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "deletion_rate": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "n_cases": 8064,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "patient_ever_deletion": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mean": 0.0,
+    "n_cases": 224,
+    "n_patients": 224,
+    "unit": "patient"
+   }
+  }
+ },
+ "n_patients": 224,
+ "replacement": {
+  "bias": {
+   "all_source_sign_agreement": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.8120866402116403,
+     0.829943783068783
+    ],
+    "mean": 0.8208912037037036,
+    "n_cases": 24192,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "corrupted": {
+    "conditional_replacement": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.021162179479682557,
+      -0.019127902762339357
+     ],
+     "mean": -0.020161025888914514,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "native_removal": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.016470373900653618,
+      -0.014458170970475442
+     ],
+     "mean": -0.01547137683211838,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "zero_fill": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.24900355670508992,
+      -0.2351060318422331
+     ],
+     "mean": -0.2419563961570979,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    }
+   },
+   "patient_mean_spearman": {
+    "ci95": [
+     0.6979288914227666,
+     0.8208705425630933
+    ],
+    "n_patients": 224,
+    "n_source_rows": 24192,
+    "rho": 0.7664200298953663,
+    "valid_draws": 10000
+   },
+   "pooled_source_spearman": {
+    "ci95": [
+     0.7675518041984426,
+     0.8043447149264397
+    ],
+    "n_patients": 224,
+    "n_source_rows": 24192,
+    "rho": 0.7861968526166715,
+    "valid_draws": 10000
+   },
+   "replacement_minus_removal": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     -0.005323205778852034,
+     -0.0040390161600373144
+    ],
+    "mean": -0.004689649056796133,
+    "n_cases": 8064,
+    "n_patients": 224,
+    "unit": "patient"
+   }
+  },
+  "misregistration": {
+   "all_source_sign_agreement": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.9632795276675483,
+     0.970541225749559
+    ],
+    "mean": 0.9670001102292769,
+    "n_cases": 72576,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "corrupted": {
+    "conditional_replacement": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      0.05814138206674462,
+      0.06445170439958904
+     ],
+     "mean": 0.06129981941870398,
+     "n_cases": 24192,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "native_removal": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      0.06247626264970267,
+      0.06917192564878161
+     ],
+     "mean": 0.06580382210870576,
+     "n_cases": 24192,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "zero_fill": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.17679552988667882,
+      -0.16892443262533255
+     ],
+     "mean": -0.1728194210107143,
+     "n_cases": 24192,
+     "n_patients": 224,
+     "unit": "patient"
+    }
+   },
+   "patient_mean_spearman": {
+    "ci95": [
+     0.778951353475252,
+     0.8690980343095664
+    ],
+    "n_patients": 224,
+    "n_source_rows": 72576,
+    "rho": 0.8300320307495197,
+    "valid_draws": 10000
+   },
+   "pooled_source_spearman": {
+    "ci95": [
+     0.9659703873390968,
+     0.9699131442476671
+    ],
+    "n_patients": 224,
+    "n_source_rows": 72576,
+    "rho": 0.9680357047347813,
+    "valid_draws": 10000
+   },
+   "replacement_minus_removal": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     -0.005026186519349806,
+     -0.003976891226591492
+    ],
+    "mean": -0.004504002690001791,
+    "n_cases": 24192,
+    "n_patients": 224,
+    "unit": "patient"
+   }
+  },
+  "motion": {
+   "all_source_sign_agreement": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.8456101190476192,
+     0.8583416005291006
+    ],
+    "mean": 0.8519345238095238,
+    "n_cases": 24192,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "corrupted": {
+    "conditional_replacement": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.0036598547629197054,
+      -0.00020407272988061755
+     ],
+     "mean": -0.0019424988808039684,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "native_removal": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      0.0007501390429643871,
+      0.0047330038560862
+     ],
+     "mean": 0.0027471501759921634,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "zero_fill": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.23042530088490867,
+      -0.21728256107294844
+     ],
+     "mean": -0.22373786914898736,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    }
+   },
+   "patient_mean_spearman": {
+    "ci95": [
+     0.5503579691149121,
+     0.7258320817252532
+    ],
+    "n_patients": 224,
+    "n_source_rows": 24192,
+    "rho": 0.6447725816784114,
+    "valid_draws": 10000
+   },
+   "pooled_source_spearman": {
+    "ci95": [
+     0.836625668818914,
+     0.8534992354623148
+    ],
+    "n_patients": 224,
+    "n_source_rows": 24192,
+    "rho": 0.8451128930585584,
+    "valid_draws": 10000
+   },
+   "replacement_minus_removal": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     -0.005323205778852034,
+     -0.0040390161600373144
+    ],
+    "mean": -0.004689649056796133,
+    "n_cases": 8064,
+    "n_patients": 224,
+    "unit": "patient"
+   }
+  },
+  "noise": {
+   "all_source_sign_agreement": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.8071676587301587,
+     0.8233723958333334
+    ],
+    "mean": 0.8153108465608465,
+    "n_cases": 24192,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "corrupted": {
+    "conditional_replacement": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.019471931307589507,
+      -0.0170655018449972
+     ],
+     "mean": -0.018287468716219144,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "native_removal": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.014867069868224812,
+      -0.01228707111050603
+     ],
+     "mean": -0.01359781965942301,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "zero_fill": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.24742702736690322,
+      -0.23291407096086222
+     ],
+     "mean": -0.24008283898440255,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    }
+   },
+   "patient_mean_spearman": {
+    "ci95": [
+     0.6406910228237722,
+     0.782382424780485
+    ],
+    "n_patients": 224,
+    "n_source_rows": 24192,
+    "rho": 0.7185447362801624,
+    "valid_draws": 10000
+   },
+   "pooled_source_spearman": {
+    "ci95": [
+     0.7306410267726002,
+     0.7678138199082923
+    ],
+    "n_patients": 224,
+    "n_source_rows": 24192,
+    "rho": 0.7492367948959145,
+    "valid_draws": 10000
+   },
+   "replacement_minus_removal": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     -0.005323205778852034,
+     -0.0040390161600373144
+    ],
+    "mean": -0.004689649056796133,
+    "n_cases": 8064,
+    "n_patients": 224,
+    "unit": "patient"
+   }
+  },
+  "overall": {
+   "all_source_sign_agreement": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.9108340567129629,
+     0.9168444113756615
+    ],
+    "mean": 0.9138723544973545,
+    "n_cases": 241920,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "corrupted": {
+    "conditional_replacement": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      0.03485202462315192,
+      0.03984838532430212
+     ],
+     "mean": 0.03734140791971306,
+     "n_cases": 80640,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "native_removal": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      0.039340429161407495,
+      0.04459457438348715
+     ],
+     "mean": 0.04191966915643259,
+     "n_cases": 80640,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "zero_fill": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.19671723194492244,
+      -0.1871239148670685
+     ],
+     "mean": -0.19184828444521124,
+     "n_cases": 80640,
+     "n_patients": 224,
+     "unit": "patient"
+    }
+   },
+   "patient_mean_spearman": {
+    "ci95": [
+     0.5970245076090998,
+     0.7556645914639926
+    ],
+    "n_patients": 224,
+    "n_source_rows": 241920,
+    "rho": 0.6830664104206706,
+    "valid_draws": 10000
+   },
+   "pooled_source_spearman": {
+    "ci95": [
+     0.934721535938064,
+     0.9418670516053197
+    ],
+    "n_patients": 224,
+    "n_source_rows": 241920,
+    "rho": 0.9383126862255193,
+    "valid_draws": 10000
+   },
+   "replacement_minus_removal": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     -0.005140711850868469,
+     -0.004001483231220256
+    ],
+    "mean": -0.004578261236719527,
+    "n_cases": 80640,
+    "n_patients": 224,
+    "unit": "patient"
+   }
+  },
+  "regional_dropout": {
+   "all_source_sign_agreement": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.8511904761904763,
+     0.8645006613756614
+    ],
+    "mean": 0.8578455687830687,
+    "n_cases": 24192,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "corrupted": {
+    "conditional_replacement": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      0.028805695329979092,
+      0.034146054143985395
+     ],
+     "mean": 0.03147762875277484,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "native_removal": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      0.033443046126379834,
+      0.03893033682086024
+     ],
+     "mean": 0.03616727780957098,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "zero_fill": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.196662505480877,
+      -0.18418064183491858
+     ],
+     "mean": -0.19031774151540853,
+     "n_cases": 8064,
+     "n_patients": 224,
+     "unit": "patient"
+    }
+   },
+   "patient_mean_spearman": {
+    "ci95": [
+     0.7012467424680305,
+     0.8235622551888797
+    ],
+    "n_patients": 224,
+    "n_source_rows": 24192,
+    "rho": 0.7685426008968611,
+    "valid_draws": 10000
+   },
+   "pooled_source_spearman": {
+    "ci95": [
+     0.8587462741007924,
+     0.876818754098597
+    ],
+    "n_patients": 224,
+    "n_source_rows": 24192,
+    "rho": 0.8677825951204935,
+    "valid_draws": 10000
+   },
+   "replacement_minus_removal": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     -0.005323205778852034,
+     -0.0040390161600373144
+    ],
+    "mean": -0.004689649056796133,
+    "n_cases": 8064,
+    "n_patients": 224,
+    "unit": "patient"
+   }
+  },
+  "subject_swap": {
+   "all_source_sign_agreement": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     0.9591872657627865,
+     0.968460648148148
+    ],
+    "mean": 0.9639136904761905,
+    "n_cases": 72576,
+    "n_patients": 224,
+    "unit": "patient"
+   },
+   "corrupted": {
+    "conditional_replacement": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      0.061867535937764506,
+      0.07037761072955462
+     ],
+     "mean": 0.06614266189139383,
+     "n_cases": 24192,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "native_removal": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      0.06634686879595442,
+      0.07495958520857073
+     ],
+     "mean": 0.07064666458139564,
+     "n_cases": 24192,
+     "n_patients": 224,
+     "unit": "patient"
+    },
+    "zero_fill": {
+     "bootstrap_draws": 10000,
+     "bootstrap_seed": 2027,
+     "ci95": [
+      -0.17221361638210553,
+      -0.16373756907991355
+     ],
+     "mean": -0.16797657853802445,
+     "n_cases": 24192,
+     "n_patients": 224,
+     "unit": "patient"
+    }
+   },
+   "patient_mean_spearman": {
+    "ci95": [
+     0.7573057364179497,
+     0.8601986773086611
+    ],
+    "n_patients": 224,
+    "n_source_rows": 72576,
+    "rho": 0.8159748024770447,
+    "valid_draws": 10000
+   },
+   "pooled_source_spearman": {
+    "ci95": [
+     0.962095105767564,
+     0.9665707321248476
+    ],
+    "n_patients": 224,
+    "n_source_rows": 72576,
+    "rho": 0.9644534831760603,
+    "valid_draws": 10000
+   },
+   "replacement_minus_removal": {
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 2027,
+    "ci95": [
+     -0.005026186519349806,
+     -0.003976891226591492
+    ],
+    "mean": -0.004504002690001791,
+    "n_cases": 24192,
+    "n_patients": 224,
+    "unit": "patient"
+   }
+  }
+ }
+}

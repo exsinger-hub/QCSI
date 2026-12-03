@@ -1,0 +1,124 @@
+{
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2027,
+  "unit": "ROI cluster",
+  "estimand": "patch-weighted mean; bootstrap resamples whole ROIs and recomputes sum/count"
+ },
+ "sources": {
+  "unet": {
+   "path": "N4_sar_arch2\\baseline\\eval_official_test_step97500.npz",
+   "sha256": "068a1408038327c7435393b785885163449c40886972817a5eef287ec42d86ad"
+  },
+  "transformer": {
+   "path": "N4_sar_arch2\\runs\\official\\eval_official_test_step112500.npz",
+   "sha256": "c4665e8489f0641c613c76e3c81376c7ed1af2934a237d9dd6e22a42dc9db9d6"
+  }
+ },
+ "architectures": {
+  "unet": {
+   "ssim": {
+    "mean": 0.8914697296046836,
+    "ci95": [
+     0.8639917890324217,
+     0.9183708111553501
+    ],
+    "n_roi": 10,
+    "n_patches": 7899,
+    "source_array": "keep_ssim"
+   },
+   "ssim_rgb": {
+    "mean": 0.9279832764545081,
+    "ci95": [
+     0.9001489420819987,
+     0.9525154849289518
+    ],
+    "n_roi": 10,
+    "n_patches": 7899,
+    "source_array": "keep_ssim_rgb"
+   },
+   "psnr": {
+    "mean": 29.142833287632303,
+    "ci95": [
+     27.711465352856063,
+     30.656441390725288
+    ],
+    "n_roi": 10,
+    "n_patches": 7899,
+    "source_array": "keep_psnr"
+   },
+   "mae": {
+    "mean": 0.02643959401970052,
+    "ci95": [
+     0.022354328336854093,
+     0.03036085537519037
+    ],
+    "n_roi": 10,
+    "n_patches": 7899,
+    "source_array": "keep_mae"
+   },
+   "sam": {
+    "mean": 8.338059391261867,
+    "ci95": [
+     6.660331107570475,
+     9.911311076192241
+    ],
+    "n_roi": 10,
+    "n_patches": 7899,
+    "source_array": "keep_sam"
+   }
+  },
+  "transformer": {
+   "ssim": {
+    "mean": 0.8659650359082515,
+    "ci95": [
+     0.8347205467081693,
+     0.895254772059564
+    ],
+    "n_roi": 10,
+    "n_patches": 7899,
+    "source_array": "keep_ssim"
+   },
+   "ssim_rgb": {
+    "mean": 0.8957059300840768,
+    "ci95": [
+     0.8662649254247548,
+     0.9220777364217694
+    ],
+    "n_roi": 10,
+    "n_patches": 7899,
+    "source_array": "keep_ssim_rgb"
+   },
+   "psnr": {
+    "mean": 28.851941955528737,
+    "ci95": [
+     27.416436183638893,
+     30.346086844747465
+    ],
+    "n_roi": 10,
+    "n_patches": 7899,
+    "source_array": "keep_psnr"
+   },
+   "mae": {
+    "mean": 0.027654126552144043,
+    "ci95": [
+     0.023412893055418337,
+     0.03178161618783798
+    ],
+    "n_roi": 10,
+    "n_patches": 7899,
+    "source_array": "keep_mae"
+   },
+   "sam": {
+    "mean": 8.617892927815,
+    "ci95": [
+     6.984301807125294,
+     10.136339187773965
+    ],
+    "n_roi": 10,
+    "n_patches": 7899,
+    "source_array": "keep_sam"
+   }
+  }
+ }
+}

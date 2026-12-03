@@ -1,0 +1,54 @@
+{
+ "id": "sen12mscrts",
+ "label": "SEN12MS-CR-TS",
+ "policy": null,
+ "detection_channel": null,
+ "metrics": {
+  "benefit": {
+   "mean": 0.6049042758471964,
+   "ci95": [
+    0.5606609922371893,
+    0.6584630072641215
+   ],
+   "source": {
+    "record": "N1_sen12mscrts/G2/remote/results/N1_results.json",
+    "field": "/E5_harm_detection_and_benefit_prediction/benefit_prediction/models/combined/auroc"
+   },
+   "ci_source": {
+    "record": "N1_sen12mscrts/G2/remote/results/N1_results.json",
+    "field": "/E5_harm_detection_and_benefit_prediction/benefit_prediction/models/combined/ci95"
+   }
+  },
+  "oracle": {
+   "mean": 0.011803365362522142,
+   "ci95": [
+    0.008694718765943828,
+    0.01502411806608247
+   ],
+   "source": {
+    "record": "N1_sen12mscrts/G2/remote/results/N1_results.json",
+    "field": "/E4_full_lattice/best_single_gain_over_keep/mean"
+   },
+   "ci_source": {
+    "record": "N1_sen12mscrts/G2/remote/results/N1_results.json",
+    "field": "/E4_full_lattice/best_single_gain_over_keep/ci95"
+   }
+  }
+ },
+ "n_roi": 13,
+ "n_patches": 3431,
+ "natural_K": 4,
+ "definitions": {
+  "benefit": "Combined input-only optical logistic predictor of LOO deltaSSIM > 0.002; official-validation fit, official-test pooled source-unit AUC; whole-ROI clustered CI, no test fitting.",
+  "oracle": "ROI-macro max(0, four single-deletion deltaSSIM) over all test patches; zero margin; single-deletion, not full-lattice oracle.",
+  "ci": "10000 ROI-cluster draws, PCG64 multinomial, seed 2027; marginal percentile 95%; classifiers fixed.",
+  "units": "13-band SSIM for gain; AUROC for benefit; bootstrap n=13 ROIs."
+ },
+ "omitted": {
+  "detection": "No independent corruption/cloud-reference label or detector AUROC.",
+  "label_gain": "No case-level designated-source label-drop policy. E2 optical-cloud/peer strata are separately reported, not interchangeable.",
+  "label_harm": "No label-drop selected-action/harm record.",
+  "learned_gain": "No executable learned action rule or threshold.",
+  "learned_harm": "No executable learned action/harm record."
+ }
+}

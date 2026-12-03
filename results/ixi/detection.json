@@ -1,0 +1,1986 @@
+[
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.5564795945849016,
+    "ci95": [
+     0.5534936321604055,
+     0.5597772767942708
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.03440179554212082,
+     0.04461034535943148
+    ],
+    "mean": 0.03952392726188203
+   },
+   "unary": {
+    "auroc": 0.5169556673230196,
+    "ci95": [
+     0.51358741118079,
+     0.5206405877815928
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "bias",
+  "severity": 0.25,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.020893914558995943,
+     -0.012531754100635333
+    ],
+    "mean": -0.016668237695107724
+   },
+   "unary": {
+    "auroc": 0.5166682376951077,
+    "ci95": [
+     0.5125317541006353,
+     0.5208939145589959
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.6546711787601087,
+    "ci95": [
+     0.6497936949766053,
+     0.6599146015123823
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.07455606601511533,
+     0.09544124172841202
+    ],
+    "mean": 0.08493793315498521
+   },
+   "unary": {
+    "auroc": 0.5697332456051235,
+    "ci95": [
+     0.5611008433180987,
+     0.5785674268574102
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "bias",
+  "severity": 0.5,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.08088218608358368,
+     -0.06003459192661188
+    ],
+    "mean": -0.07055220652191652
+   },
+   "unary": {
+    "auroc": 0.5705522065219165,
+    "ci95": [
+     0.5600345919266119,
+     0.5808821860835837
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.728591620383684,
+    "ci95": [
+     0.7228716788334185,
+     0.7347434653944903
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.07949068816531508,
+     0.10604618165901518
+    ],
+    "mean": 0.09251711672890817
+   },
+   "unary": {
+    "auroc": 0.6360745036547758,
+    "ci95": [
+     0.6239488035184623,
+     0.6480967559322601
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "bias",
+  "severity": 0.75,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.15147255550468686,
+     -0.1221774058305621
+    ],
+    "mean": -0.13714959831546614
+   },
+   "unary": {
+    "auroc": 0.6371495983154661,
+    "ci95": [
+     0.6221774058305621,
+     0.6514725555046869
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.7816932544527557,
+    "ci95": [
+     0.7750590055215488,
+     0.7888139081277619
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.06864109406420588,
+     0.09781381183991816
+    ],
+    "mean": 0.08287383868579878
+   },
+   "unary": {
+    "auroc": 0.6988194157669569,
+    "ci95": [
+     0.6853979670642711,
+     0.7120336235309729
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "bias",
+  "severity": 1.0,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.21575614035219362,
+     -0.18290805219405612
+    ],
+    "mean": -0.19977004382921115
+   },
+   "unary": {
+    "auroc": 0.6997700438292112,
+    "ci95": [
+     0.6829080521940561,
+     0.7157561403521936
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.7817066580684157,
+    "ci95": [
+     0.7772661181283769,
+     0.7867102200013416
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.26573098129802986,
+     0.2809731342915137
+    ],
+    "mean": 0.2733690792177371
+   },
+   "unary": {
+    "auroc": 0.5083375788506785,
+    "ci95": [
+     0.5028141553465392,
+     0.5143210635388784
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "dropout",
+  "severity": 0.25,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.006409359638834483,
+     0.01688289036565504
+    ],
+    "mean": 0.005235951015828744
+   },
+   "unary": {
+    "auroc": 0.49476404898417126,
+    "ci95": [
+     0.48311710963434495,
+     0.5064093596388345
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.8554994848024284,
+    "ci95": [
+     0.8479979237487685,
+     0.8636584339789067
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.28198547119756284,
+     0.31158199103915457
+    ],
+    "mean": 0.2974890726244023
+   },
+   "unary": {
+    "auroc": 0.5580104121780262,
+    "ci95": [
+     0.5469940490440227,
+     0.5707112723721994
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "dropout",
+  "severity": 0.5,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.07783407763923195,
+     -0.042165274934965295
+    ],
+    "mean": -0.05953711517284521
+   },
+   "unary": {
+    "auroc": 0.5595371151728452,
+    "ci95": [
+     0.5421652749349652,
+     0.5778340776392319
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9036793112012895,
+    "ci95": [
+     0.8947352109492307,
+     0.9127735662370577
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.25123371554210555,
+     0.2902307419967344
+    ],
+    "mean": 0.27156043272606367
+   },
+   "unary": {
+    "auroc": 0.6321188784752259,
+    "ci95": [
+     0.6166953215708263,
+     0.6494154722174919
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "dropout",
+  "severity": 0.75,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.17959046717398644,
+     -0.14058830370573486
+    ],
+    "mean": -0.15945919964330146
+   },
+   "unary": {
+    "auroc": 0.6594591996433015,
+    "ci95": [
+     0.6405883037057348,
+     0.6795904671739864
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9362226042564442,
+    "ci95": [
+     0.9273917333855065,
+     0.944766947905693
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.19337488734728303,
+     0.23529735422601583
+    ],
+    "mean": 0.21500615194786965
+   },
+   "unary": {
+    "auroc": 0.7212164523085746,
+    "ci95": [
+     0.7035411659013586,
+     0.7403626600703506
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "dropout",
+  "severity": 1.0,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.28047582586222713,
+     -0.2437595072157604
+    ],
+    "mean": -0.26155983922643644
+   },
+   "unary": {
+    "auroc": 0.7615598392264364,
+    "ci95": [
+     0.7437595072157603,
+     0.7804758258622271
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9279917244206696,
+    "ci95": [
+     0.9189952814909029,
+     0.9371884937378345
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.2780701620677946,
+     0.32106542940695787
+    ],
+    "mean": 0.2997634791746441
+   },
+   "unary": {
+    "auroc": 0.6282282452460255,
+    "ci95": [
+     0.608772880751218,
+     0.6479519805182573
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "ghosting",
+  "severity": 0.25,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.1825876933113114,
+     -0.10838965345606534
+    ],
+    "mean": -0.1466507668613608
+   },
+   "unary": {
+    "auroc": 0.6466507668613608,
+    "ci95": [
+     0.6083896534560653,
+     0.6825876933113113
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9788983449838824,
+    "ci95": [
+     0.9733584326946488,
+     0.9839934380261717
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.29106485990913983,
+     0.3377024927857289
+    ],
+    "mean": 0.31437454240678786
+   },
+   "unary": {
+    "auroc": 0.6645238025770945,
+    "ci95": [
+     0.6425273463372155,
+     0.686922545741872
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "ghosting",
+  "severity": 0.5,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.22090691918330752,
+     -0.15471178548130293
+    ],
+    "mean": -0.1886311404768669
+   },
+   "unary": {
+    "auroc": 0.6886311404768669,
+    "ci95": [
+     0.6547117854813029,
+     0.7209069191833075
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9867976879448763,
+    "ci95": [
+     0.9825611292153498,
+     0.9905313414562973
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.22859470009814356,
+     0.2786856296033566
+    ],
+    "mean": 0.253589955841623
+   },
+   "unary": {
+    "auroc": 0.7332077321032533,
+    "ci95": [
+     0.7090499841401027,
+     0.7574709189855634
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "ghosting",
+  "severity": 0.75,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.29103791864167833,
+     -0.2337950723072081
+    ],
+    "mean": -0.26331272044271903
+   },
+   "unary": {
+    "auroc": 0.763312720442719,
+    "ci95": [
+     0.7337950723072081,
+     0.7910379186416783
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9901267096779348,
+    "ci95": [
+     0.9866349586994105,
+     0.9931425793095062
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.1616681458959176,
+     0.20814150811123733
+    ],
+    "mean": 0.1846352732791411
+   },
+   "unary": {
+    "auroc": 0.8054914363987937,
+    "ci95": [
+     0.7825162037244948,
+     0.8280611473569901
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "ghosting",
+  "severity": 1.0,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.3509700757734485,
+     -0.30383863655180127
+    ],
+    "mean": -0.3280410871317343
+   },
+   "unary": {
+    "auroc": 0.8280410871317343,
+    "ci95": [
+     0.8038386365518012,
+     0.8509700757734485
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9383068353203143,
+    "ci95": [
+     0.9301335193381176,
+     0.9455058378045349
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.42639903901062937,
+     0.44555297099556984
+    ],
+    "mean": 0.43610577460179867
+   },
+   "unary": {
+    "auroc": 0.5022010607185157,
+    "ci95": [
+     0.4937472577137549,
+     0.5108343054071864
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "misregistration",
+  "severity": 0.25,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.02337626729627503,
+     0.007038740439169044
+    ],
+    "mean": -0.007981572584504493
+   },
+   "unary": {
+    "auroc": 0.5079815725845045,
+    "ci95": [
+     0.492961259560831,
+     0.5233762672962751
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.968817890871878,
+    "ci95": [
+     0.9635231743527423,
+     0.9734900936058654
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.46953403982232206,
+     0.48448919179189515
+    ],
+    "mean": 0.47706890730232876
+   },
+   "unary": {
+    "auroc": 0.4917489835695492,
+    "ci95": [
+     0.48451405939535364,
+     0.4989741799917357
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "misregistration",
+  "severity": 0.5,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.0011469271307151918,
+     0.02517256375881694
+    ],
+    "mean": 0.01203619749273832
+   },
+   "unary": {
+    "auroc": 0.4879638025072617,
+    "ci95": [
+     0.47482743624118307,
+     0.5011469271307152
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9802188816671468,
+    "ci95": [
+     0.9764052490927962,
+     0.983615939218154
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.4906028092232792,
+     0.5042918665675593
+    ],
+    "mean": 0.4975114784823838
+   },
+   "unary": {
+    "auroc": 0.48270740318476296,
+    "ci95": [
+     0.47625031420569336,
+     0.4892448834658533
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "misregistration",
+  "severity": 0.75,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.020885052587059093,
+     0.04501790411340008
+    ],
+    "mean": 0.03300150968351706
+   },
+   "unary": {
+    "auroc": 0.46699849031648294,
+    "ci95": [
+     0.45498209588659994,
+     0.4791149474129409
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.986371203597307,
+    "ci95": [
+     0.9834526364226199,
+     0.9889737758571289
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.4996321642637334,
+     0.5128821417581281
+    ],
+    "mean": 0.506369335819036
+   },
+   "unary": {
+    "auroc": 0.48000186777827103,
+    "ci95": [
+     0.4738911492684044,
+     0.4863820948143148
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "misregistration",
+  "severity": 1.0,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.03267551037227719,
+     0.05666486216594351
+    ],
+    "mean": 0.044714524182859816
+   },
+   "unary": {
+    "auroc": 0.4552854758171402,
+    "ci95": [
+     0.4433351378340565,
+     0.4673244896277228
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9851451779900424,
+    "ci95": [
+     0.9803002836953186,
+     0.9894830883152393
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.04197911897472072,
+     0.0743906950105078
+    ],
+    "mean": 0.05766840178029575
+   },
+   "unary": {
+    "auroc": 0.9274767762097467,
+    "ci95": [
+     0.9115833859503296,
+     0.9422740499517335
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "motion",
+  "severity": 0.25,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.4608868171886494,
+     -0.43810641074364903
+    ],
+    "mean": -0.4499471585831031
+   },
+   "unary": {
+    "auroc": 0.9499471585831031,
+    "ci95": [
+     0.938106410743649,
+     0.9608868171886494
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9985685561899518,
+    "ci95": [
+     0.9978286625785054,
+     0.9991928249136232
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.06399593780048213,
+     0.09540176574244452
+    ],
+    "mean": 0.07925305452814746
+   },
+   "unary": {
+    "auroc": 0.9193155016618043,
+    "ci95": [
+     0.9031881668766466,
+     0.9346019871140854
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "motion",
+  "severity": 0.5,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.454931562697008,
+     -0.4314044735533611
+    ],
+    "mean": -0.44352651497015705
+   },
+   "unary": {
+    "auroc": 0.943526514970157,
+    "ci95": [
+     0.9314044735533611,
+     0.954931562697008
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9995332424630534,
+    "ci95": [
+     0.9992135459682934,
+     0.999786664312618
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.07040885251457962,
+     0.10256968196897688
+    ],
+    "mean": 0.0860983122167106
+   },
+   "unary": {
+    "auroc": 0.9134349302463428,
+    "ci95": [
+     0.8969144190985308,
+     0.9291382798348375
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "motion",
+  "severity": 0.75,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.4507905982426565,
+     -0.426378717726586
+    ],
+    "mean": -0.4389190376727652
+   },
+   "unary": {
+    "auroc": 0.9389190376727652,
+    "ci95": [
+     0.926378717726586,
+     0.9507905982426565
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9807386302427478,
+    "ci95": [
+     0.9769523129902624,
+     0.9840916397721526
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.027706756538209882,
+     0.054159522227802924
+    ],
+    "mean": 0.04046828991309681
+   },
+   "unary": {
+    "auroc": 0.940270340329651,
+    "ci95": [
+     0.9258773087260513,
+     0.9535819690011273
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "motion",
+  "severity": 1.0,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.4691247557424941,
+     -0.4493919964080832
+    ],
+    "mean": -0.4597062376312693
+   },
+   "unary": {
+    "auroc": 0.9597062376312693,
+    "ci95": [
+     0.9493919964080831,
+     0.9691247557424941
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9961252952535993,
+    "ci95": [
+     0.9941055090855319,
+     0.9978419664463241
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.005757371926262894,
+     0.014826276204993383
+    ],
+    "mean": 0.010136468756981709
+   },
+   "unary": {
+    "auroc": 0.9859888264966176,
+    "ci95": [
+     0.9817470652939488,
+     0.9896567282597207
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "noise",
+  "severity": 0.25,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.49173119728327985,
+     -0.4854718599505477
+    ],
+    "mean": -0.4888175193111821
+   },
+   "unary": {
+    "auroc": 0.9888175193111821,
+    "ci95": [
+     0.9854718599505478,
+     0.9917311972832799
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.999996571168087,
+    "ci95": [
+     0.999987904016146,
+     1.0000000000000009
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -4.987391941879693e-07,
+     0.00013029561267911827
+    ],
+    "mean": 5.654455536407976e-05
+   },
+   "unary": {
+    "auroc": 0.999940026612723,
+    "ci95": [
+     0.9998617214432034,
+     1.000000000000012
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "noise",
+  "severity": 0.5,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.5000000000000071,
+     -0.49993086072160264
+    ],
+    "mean": -0.4999700133063615
+   },
+   "unary": {
+    "auroc": 0.9999700133063615,
+    "ci95": [
+     0.9999308607216026,
+     1.000000000000007
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mean": 0.0
+   },
+   "unary": {
+    "auroc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "noise",
+  "severity": 0.75,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.5,
+     -0.5
+    ],
+    "mean": -0.5
+   },
+   "unary": {
+    "auroc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "mean": 0.0
+   },
+   "unary": {
+    "auroc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "noise",
+  "severity": 1.0,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.5,
+     -0.5
+    ],
+    "mean": -0.5
+   },
+   "unary": {
+    "auroc": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.7380913550544375,
+    "ci95": [
+     0.7322074452035312,
+     0.7443647131925528
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.09558246440498909,
+     -0.03148420714309811
+    ],
+    "mean": -0.06419920441123628
+   },
+   "unary": {
+    "auroc": 0.8022905594656737,
+    "ci95": [
+     0.7687694952472749,
+     0.8340878852012222
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "resolution",
+  "severity": 0.25,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.3740475484225929,
+     -0.3100602676434018
+    ],
+    "mean": -0.34366459091416524
+   },
+   "unary": {
+    "auroc": 0.8436645909141652,
+    "ci95": [
+     0.8100602676434018,
+     0.8740475484225929
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.8538878714609561,
+    "ci95": [
+     0.8436662476634145,
+     0.8642356560116095
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.067968791301845,
+     -0.02078375476172033
+    ],
+    "mean": -0.04529801786084098
+   },
+   "unary": {
+    "auroc": 0.8991858893217971,
+    "ci95": [
+     0.8732489617808812,
+     0.9230598040341625
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "resolution",
+  "severity": 0.5,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.44622870258986175,
+     -0.40631781606100487
+    ],
+    "mean": -0.42755701087650255
+   },
+   "unary": {
+    "auroc": 0.9275570108765026,
+    "ci95": [
+     0.9063178160610048,
+     0.9462287025898617
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9063526779301985,
+    "ci95": [
+     0.8965691357248952,
+     0.9154610457264031
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.05277002082486177,
+     -0.016101867915420287
+    ],
+    "mean": -0.035164385682989296
+   },
+   "unary": {
+    "auroc": 0.9415170636131878,
+    "ci95": [
+     0.921664949757027,
+     0.9589194438334979
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "resolution",
+  "severity": 0.75,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.4723066431810535,
+     -0.44471710827528915
+    ],
+    "mean": -0.45956372290848646
+   },
+   "unary": {
+    "auroc": 0.9595637229084865,
+    "ci95": [
+     0.9447171082752892,
+     0.9723066431810535
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9303410977050062,
+    "ci95": [
+     0.9214017697635427,
+     0.9382954048415661
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.053475513900868486,
+     -0.027282306111410314
+    ],
+    "mean": -0.04086725009176484
+   },
+   "unary": {
+    "auroc": 0.971208347796771,
+    "ci95": [
+     0.957664135222421,
+     0.9825873667930097
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "resolution",
+  "severity": 1.0,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.4888234511903983,
+     -0.47119993469011434
+    ],
+    "mean": -0.48093793889048486
+   },
+   "unary": {
+    "auroc": 0.9809379388904849,
+    "ci95": [
+     0.9711999346901143,
+     0.9888234511903983
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.761599800703834,
+    "ci95": [
+     0.7490353230782641,
+     0.7750497289726628
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.22239446257984855,
+     0.26391565325980854
+    ],
+    "mean": 0.24332185111039528
+   },
+   "unary": {
+    "auroc": 0.5182779495934388,
+    "ci95": [
+     0.5031683069263445,
+     0.5342794867699515
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "swap",
+  "severity": 0.25,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.049422132723477806,
+     -0.001590725520884298
+    ],
+    "mean": -0.02491663574483438
+   },
+   "unary": {
+    "auroc": 0.5249166357448344,
+    "ci95": [
+     0.5015907255208844,
+     0.5494221327234778
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.8823442462454989,
+    "ci95": [
+     0.871669371391627,
+     0.8934650952392362
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.30018242476768703,
+     0.3406856677257365
+    ],
+    "mean": 0.3211241668561864
+   },
+   "unary": {
+    "auroc": 0.5612200793893125,
+    "ci95": [
+     0.5442450898191933,
+     0.5801694854470463
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "swap",
+  "severity": 0.5,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.1250535864085607,
+     -0.07608354205568428
+    ],
+    "mean": -0.0996729019039776
+   },
+   "unary": {
+    "auroc": 0.5996729019039776,
+    "ci95": [
+     0.5760835420556842,
+     0.6250535864085607
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9399362162453357,
+    "ci95": [
+     0.9314423278576817,
+     0.9481415715446342
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.394933864222498,
+     0.42912992829127916
+    ],
+    "mean": 0.41241320067867715
+   },
+   "unary": {
+    "auroc": 0.5275230155666586,
+    "ci95": [
+     0.5117740936849198,
+     0.5445604020847857
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "swap",
+  "severity": 0.75,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.05672830958337473,
+     -0.005345658051447283
+    ],
+    "mean": -0.03043381331992434
+   },
+   "unary": {
+    "auroc": 0.5304338133199243,
+    "ci95": [
+     0.5053456580514473,
+     0.5567283095833747
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ },
+ {
+  "case_detection": {
+   "relational": {
+    "auroc": 0.9640589838887317,
+    "ci95": [
+     0.9578850073264785,
+     0.9698503573590943
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     0.41647663768492815,
+     0.4478918208830553
+    ],
+    "mean": 0.43290003496160756
+   },
+   "unary": {
+    "auroc": 0.5311589489271241,
+    "ci95": [
+     0.516527251140372,
+     0.5472589037101765
+    ],
+    "patients": 118,
+    "rows": 8496,
+    "valid_bootstrap_draws": 10000
+   }
+  },
+  "family": "swap",
+  "severity": 1.0,
+  "source_attribution": {
+   "relational": {
+    "auroc": 0.5,
+    "ci95": [
+     0.5,
+     0.5
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   },
+   "relational_minus_unary": {
+    "ci95": [
+     -0.03017545083528929,
+     0.01266999836912137
+    ],
+    "mean": -0.008663224368798739
+   },
+   "unary": {
+    "auroc": 0.5086632243687987,
+    "ci95": [
+     0.48733000163087864,
+     0.5301754508352893
+    ],
+    "patients": 118,
+    "rows": 11328,
+    "valid_bootstrap_draws": 10000
+   }
+  }
+ }
+]

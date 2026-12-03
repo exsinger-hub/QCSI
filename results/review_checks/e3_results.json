@@ -1,0 +1,270 @@
+{
+ "status": "COMPLETE",
+ "variant": "cloud-free-optical-pseudotarget LSO; standard arbitrary-role LSO is undefined",
+ "n_roi": 13,
+ "n_patches": 3431,
+ "protocol_sha256": "9d2e2b2e633f3153a5fd9682667b15f6cf48e98f02536391b6b23fb0ab2e8c9a",
+ "threshold_record_sha256": "0e11bbea70d9cedbb123ea0141d36bb557efa99db4e1a51dbfb347c88ee2e188",
+ "threshold": {
+  "status": "LOCKED_ON_VALIDATION_ONLY",
+  "utc": "2026-10-26T15:24:02.178502+00:00",
+  "threshold": 0.28,
+  "validation_training_gain": 0.0001536401009471,
+  "n_roi": 5,
+  "n_patches": 1405,
+  "rois": [
+   "ROIs1868/127",
+   "ROIs1868/17",
+   "ROIs1970/65",
+   "ROIs2017/117",
+   "ROIs2017/22"
+  ],
+  "validation_scores_sha256": "e70b241e287de22fc0e79a780ac9e0d2f9ebdec9c1a34e0bff796de466076d4a",
+  "protocol_sha256": "9d2e2b2e633f3153a5fd9682667b15f6cf48e98f02536391b6b23fb0ab2e8c9a",
+  "test_outcomes_loaded": false
+ },
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2027,
+  "unit": "ROI"
+ },
+ "coverage": {
+  "finite_all_sources": 8838,
+  "all_sources": 13724,
+  "finite_optical_sources": 6215,
+  "optical_sources": 10293,
+  "patches_with_no_valid_candidate": 808,
+  "rate_all_sources": {
+   "mean": 0.6565129951092631,
+   "ci95": [
+    0.5331106174633783,
+    0.7770493852275662
+   ],
+   "n_rows": 13724,
+   "n_roi": 13
+  },
+  "rate_optical_sources": {
+   "mean": 0.6165789877504408,
+   "ci95": [
+    0.4925188047298843,
+    0.7407035857400404
+   ],
+   "n_rows": 10293,
+   "n_roi": 13
+  }
+ },
+ "benefit_auroc": {
+  "restricted_LSO_optical_matched": {
+   "n_rows": 6215,
+   "n_positive": 2474,
+   "n_negative": 3741,
+   "auc": 0.48689341620103826,
+   "ci95": [
+    0.4221707335604206,
+    0.5635325714455053
+   ],
+   "valid_draws": 10000,
+   "n_roi": 13
+  },
+  "N1_combined_optical_matched": {
+   "n_rows": 6215,
+   "n_positive": 2474,
+   "n_negative": 3741,
+   "auc": 0.5840150556971331,
+   "ci95": [
+    0.5144486685662492,
+    0.6489484109259926
+   ],
+   "valid_draws": 10000,
+   "n_roi": 13
+  },
+  "N1_combined_full_optical": {
+   "n_rows": 10293,
+   "n_positive": 3424,
+   "n_negative": 6869,
+   "auc": 0.6049042758471964,
+   "ci95": [
+    0.5612837251432753,
+    0.6571937865900439
+   ],
+   "valid_draws": 10000,
+   "n_roi": 13
+  },
+  "restricted_LSO_all_four_defined": {
+   "n_rows": 8838,
+   "n_positive": 3127,
+   "n_negative": 5711,
+   "auc": 0.4944086213819828,
+   "ci95": [
+    0.42573425517741575,
+    0.5730784013265663
+   ],
+   "valid_draws": 10000,
+   "n_roi": 13
+  }
+ },
+ "policies": {
+  "restricted_LSO": {
+   "gain": {
+    "mean": 1.873692036554089e-06,
+    "ci95": [
+     -8.016830009350031e-05,
+     7.375154970946227e-05
+    ],
+    "n_rows": 3431,
+    "n_roi": 13
+   },
+   "harm_rate": {
+    "mean": 0.0006081064904594317,
+    "ci95": [
+     0.0,
+     0.0015011132658191483
+    ],
+    "n_rows": 3431,
+    "n_roi": 13
+   },
+   "deletion_rate": {
+    "mean": 0.0036821566233330933,
+    "ci95": [
+     0.0004884004884004884,
+     0.008537432066843832
+    ],
+    "n_rows": 3431,
+    "n_roi": 13
+   },
+   "harm_conditional_on_acting": {
+    "mean": 0.16514954486345906,
+    "ci95": [
+     0.0,
+     0.7000000000000001
+    ],
+    "n_roi": 13,
+    "n_rows": 3431,
+    "n_acted": 12,
+    "n_harmful_actions": 2,
+    "valid_draws": 9921
+   }
+  },
+  "keep_all": {
+   "gain": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n_rows": 3431,
+    "n_roi": 13
+   },
+   "harm_rate": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n_rows": 3431,
+    "n_roi": 13
+   },
+   "deletion_rate": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n_rows": 3431,
+    "n_roi": 13
+   },
+   "harm_conditional_on_acting": {
+    "mean": null,
+    "ci95": null,
+    "n_roi": 13,
+    "n_rows": 3431,
+    "n_acted": 0,
+    "n_harmful_actions": 0,
+    "valid_draws": 0
+   }
+  },
+  "single_deletion_oracle": {
+   "gain": {
+    "mean": 0.011803365362522142,
+    "ci95": [
+     0.00875738001427063,
+     0.015025694817246171
+    ],
+    "n_rows": 3431,
+    "n_roi": 13
+   },
+   "harm_rate": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n_rows": 3431,
+    "n_roi": 13
+   },
+   "deletion_rate": {
+    "mean": 0.8854887223023157,
+    "ci95": [
+     0.8426614259887456,
+     0.927523172450124
+    ],
+    "n_rows": 3431,
+    "n_roi": 13
+   },
+   "harm_conditional_on_acting": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "n_roi": 13,
+    "n_rows": 3431,
+    "n_acted": 3045,
+    "n_harmful_actions": 0,
+    "valid_draws": 10000
+   }
+  }
+ },
+ "LSO_minus_oracle_gain": {
+  "mean": -0.011801491670485588,
+  "ci95": [
+   -0.01500088190656856,
+   -0.00877368740967342
+  ],
+  "n_rows": 3431,
+  "n_roi": 13
+ },
+ "LSO_minus_keep_all_gain": {
+  "mean": 1.873692036554089e-06,
+  "ci95": [
+   -8.016830009350031e-05,
+   7.375154970946227e-05
+  ],
+  "n_rows": 3431,
+  "n_roi": 13
+ },
+ "combined_fit": {
+  "coef": [
+   [
+    0.06782757233457751,
+    -0.006656734846818028
+   ]
+  ],
+  "intercept": [
+   -1.18046728756847
+  ],
+  "mean": [
+   0.5253754111030895,
+   0.09117174589981643
+  ],
+  "scale": [
+   0.380070094522143,
+   0.06996283298179652
+  ],
+  "split": "validation only"
+ },
+ "limitations": "Cloud-free support, stationary surface and sign transport are assumptions; temporal dates differ. Undefined scores are not imputed. Matched optical AUROC may have narrower coverage than the original 0.605 cohort.",
+ "sources_sha256": {
+  "<server_path>": "ead7e3b149780c430ba70ac1591b834b32052eeb664b17fc97ea05c3a9d7e9d1"
+ }
+}

@@ -1,0 +1,43 @@
+# Paths are relative to the working directory (run from the repository root).
+data_root: data/brats2023_slices
+data_split: train
+out: experiments/codebrain/outputs/full
+codebrain_root: external/CodeBrain/CodeBrain/code
+checkpoint: checkpoints/codebrain_brats_grad_best.pth
+checkpoint_sha256: ed648ab877ed89f28b71012f18a1dad0c27c8fe29518155e77a2212c2655404f
+cohort_file: experiments/codebrain/configs/cohort224.json
+reference_roles: experiments/codebrain/configs/slice_roles.json
+expected_patients: {train: 77, validation: 10, evaluation: 224}
+device: cuda
+seed: 20260726
+threads: 4
+image_size: [256, 256]
+border: 16
+architecture:
+  naf_dim: 32
+  naf_depth: 6
+  fsq_levels: [8, 8, 8, 5, 5, 5]
+positions: [0, 1]
+families:
+  motion: [0.25, 0.5, 0.75, 1.0]
+  noise: [0.25, 0.5, 0.75, 1.0]
+  bias: [0.25, 0.5, 0.75, 1.0]
+  ghost: [0.5, 1.0]
+  resolution: [0.5, 1.0]
+lattice_severities: [1.0]
+indifference_margin: 0.002
+bootstrap: {draws: 10000, seed: 2027}
+files:
+  manifest: manifests/evaluation.jsonl
+  calibration_manifest: manifests/calibration.jsonl
+  slice_roles: manifests/slice_roles.json
+  calibration: calibration.json
+  interventions: interventions.jsonl
+  clean: clean.jsonl
+  decomposition: codebrain_decomposition_rows.jsonl
+  lso_position0: codebrain_lso_position0.jsonl
+  lso_position1: codebrain_lso_position1.jsonl
+  clean_lso: codebrain_clean_lso.jsonl
+  source_rows: codebrain_source_rows.jsonl
+  endpoints: endpoints.json
+  position0_summary: e4_codebrain_position0.json

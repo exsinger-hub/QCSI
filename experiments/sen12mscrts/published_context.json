@@ -1,0 +1,66 @@
+{
+  "status": "published_reference_not_N1_results",
+  "title": "UnCRtainTS: Uncertainty Quantification for Cloud Removal in Optical Satellite Time Series",
+  "source": "https://openaccess.thecvf.com/content/CVPR2023W/EarthVision/papers/Ebel_UnCRtainTS_Uncertainty_Quantification_for_Cloud_Removal_in_Optical_Satellite_Time_CVPRW_2023_paper.pdf",
+  "alternate_source": "https://arxiv.org/pdf/2304.05464",
+  "verified_date": "2026-10-23",
+  "table": 1,
+  "printed_page": 2090,
+  "correction_to_task_reference": "In both the published CVPRW PDF and arXiv version, the T=3 benchmark is Table 1; Table 3 is the attention-head-count ablation.",
+  "T": 3,
+  "optical_bands": 13,
+  "published_SAR_acquisitions": 3,
+  "N1_SAR_acquisitions": 1,
+  "comparison": "Context only: deterministic date sampling, one SAR acquisition, and nine training ROIs; not a matched reproduction.",
+  "rows": [
+    {
+      "method": "least cloudy",
+      "rmse": 0.079,
+      "psnr": null,
+      "ssim": 0.815,
+      "sam_deg": 12.204
+    },
+    {
+      "method": "DSen2-CR",
+      "rmse": 0.06,
+      "psnr": 26.04,
+      "ssim": 0.81,
+      "sam_deg": 12.147
+    },
+    {
+      "method": "STGAN",
+      "rmse": 0.057,
+      "psnr": 25.42,
+      "ssim": 0.818,
+      "sam_deg": 12.548
+    },
+    {
+      "method": "CR-TS Net",
+      "rmse": 0.051,
+      "psnr": 26.68,
+      "ssim": 0.836,
+      "sam_deg": 10.657
+    },
+    {
+      "method": "U-TAE",
+      "rmse": 0.051,
+      "psnr": 27.05,
+      "ssim": 0.849,
+      "sam_deg": 11.649
+    },
+    {
+      "method": "UnCRtainTS without uncertainty",
+      "rmse": 0.049,
+      "psnr": 27.23,
+      "ssim": 0.859,
+      "sam_deg": 10.168
+    },
+    {
+      "method": "UnCRtainTS",
+      "rmse": 0.051,
+      "psnr": 27.84,
+      "ssim": 0.866,
+      "sam_deg": 10.16
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+ "status": "RUNNING",
+ "rows": [
+  {
+   "seed": 21,
+   "endpoint": "74000",
+   "reproduction": "PASS",
+   "U_sigma_005": null,
+   "paired": null
+  },
+  {
+   "seed": 21,
+   "endpoint": "secondary",
+   "reproduction": "PASS",
+   "U_sigma_005": null,
+   "paired": null
+  },
+  {
+   "seed": 22,
+   "endpoint": "74000",
+   "reproduction": "PASS",
+   "U_sigma_005": null,
+   "paired": null
+  },
+  {
+   "seed": 22,
+   "endpoint": "secondary",
+   "reproduction": "PASS",
+   "U_sigma_005": null,
+   "paired": null
+  },
+  {
+   "seed": 23,
+   "endpoint": "74000",
+   "reproduction": "PASS",
+   "U_sigma_005": null,
+   "paired": null
+  },
+  {
+   "seed": 23,
+   "endpoint": "secondary",
+   "reproduction": "PASS",
+   "U_sigma_005": null,
+   "paired": null
+  }
+ ],
+ "verdict": "inconclusive_pending_or_failed"
+}

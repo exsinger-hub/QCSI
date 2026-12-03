@@ -1,0 +1,67 @@
+{
+ "bootstrap_draws": 10000,
+ "bootstrap_seed": 2027,
+ "input_sha256": "ead7e3b149780c430ba70ac1591b834b32052eeb664b17fc97ea05c3a9d7e9d1",
+ "metrics": {
+  "ssim": {
+   "mean": 0.8525479910490777,
+   "ci95": [
+    0.8114315473869211,
+    0.8864816159072181
+   ],
+   "n_roi": 13,
+   "n_patches": 3431,
+   "original_float32_patch_mean": 0.8525479435920715,
+   "source": "remote/runs/full/eval_test.npz#ssim[:,14]",
+   "estimator": "patch-weighted mean, whole-ROI bootstrap; not ROI-macro CI"
+  },
+  "psnr": {
+   "mean": 27.166092862613137,
+   "ci95": [
+    25.618915084373068,
+    28.737392203509373
+   ],
+   "n_roi": 13,
+   "n_patches": 3431,
+   "original_float32_patch_mean": 27.166091918945312,
+   "source": "remote/runs/full/eval_test.npz#psnr[:,14]",
+   "estimator": "patch-weighted mean, whole-ROI bootstrap; not ROI-macro CI"
+  },
+  "sam": {
+   "mean": 11.740152105372003,
+   "ci95": [
+    8.63851394110853,
+    16.053742591062026
+   ],
+   "n_roi": 13,
+   "n_patches": 3431,
+   "original_float32_patch_mean": 11.740151405334473,
+   "source": "remote/runs/full/eval_test.npz#sam[:,14]",
+   "estimator": "patch-weighted mean, whole-ROI bootstrap; not ROI-macro CI"
+  },
+  "mae": {
+   "mean": 0.036918483626209274,
+   "ci95": [
+    0.030563422782692536,
+    0.04374425402319263
+   ],
+   "n_roi": 13,
+   "n_patches": 3431,
+   "original_float32_patch_mean": 0.036918483674526215,
+   "source": "remote/runs/full/eval_test.npz#mae[:,14]",
+   "estimator": "patch-weighted mean, whole-ROI bootstrap; not ROI-macro CI"
+  },
+  "rmse": {
+   "mean": 0.05116281368366883,
+   "ci95": [
+    0.04254415907986495,
+    0.06030388428472471
+   ],
+   "n_roi": 13,
+   "n_patches": 3431,
+   "original_float32_patch_mean": 0.05116281285881996,
+   "source": "remote/runs/full/eval_test.npz#rmse[:,14]",
+   "estimator": "patch-weighted mean, whole-ROI bootstrap; not ROI-macro CI"
+  }
+ }
+}

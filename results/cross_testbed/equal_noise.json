@@ -1,0 +1,60 @@
+{
+ "nominal_sigma": 0.05,
+ "brats_severity": 1.0,
+ "ixi_severity": 0.25,
+ "sigma_definition_sources": [
+  "paper_cvpr/supp/corruption_table.tex: Noise s=0.05 at severity 1",
+  "paper_cvpr/supp/ixi.tex: Gaussian standard deviation 0.20*s"
+ ],
+ "remaining_differences": [
+  "anatomy",
+  "normalization",
+  "training",
+  "source sets"
+ ],
+ "mria": {
+  "mean": -0.01359781965942301,
+  "source": {
+   "record": "N3_brats_large/mria/endpoints.json",
+   "field": "/table1/noise/ssim_brain/mean"
+  },
+  "ci95": [
+   -0.014842391947248897,
+   -0.012281029621075952
+  ],
+  "ci_source": {
+   "record": "N3_brats_large/mria/endpoints.json",
+   "field": "/table1/noise/ssim_brain/ci95"
+  }
+ },
+ "codebrain_position0": {
+  "mean": -0.018512189640756332,
+  "source": {
+   "record": "N3_brats_large/codebrain/endpoints.json",
+   "field": "/cells/noise_position0_severity1.0/metrics/masked_ssim/mean"
+  },
+  "ci95": [
+   -0.021670871956454153,
+   -0.015387209952306736
+  ],
+  "ci_source": {
+   "record": "N3_brats_large/codebrain/endpoints.json",
+   "field": "/cells/noise_position0_severity1.0/metrics/masked_ssim/patient_bootstrap_95_ci"
+  }
+ },
+ "ixi": {
+  "mean": 0.23754755853176693,
+  "source": {
+   "record": "N2_ixi/analysis/interventions.json",
+   "field": "/20/remove/ssim_brain/mean"
+  },
+  "ci95": [
+   0.2290282569768099,
+   0.2457977613372959
+  ],
+  "ci_source": {
+   "record": "N2_ixi/analysis/interventions.json",
+   "field": "/20/remove/ssim_brain/ci95"
+  }
+ }
+}

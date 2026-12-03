@@ -1,0 +1,1906 @@
+{
+ "analysis_source_sha256": "7b6fde5472585ae8064a762ffec7d53ffa3ed9268602e3d133c24bba6d6ae97f",
+ "bootstrap": {
+  "draws": 10000,
+  "interval": "percentile 95%",
+  "seed": 2027,
+  "unit": "patient"
+ },
+ "cases_per_cell": 1792,
+ "cells": {
+  "bias_position0_severity0.25": {
+   "corruption_position": 0,
+   "corruption_severity": 0.25,
+   "family": "bias",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.930729698333725,
+     "mean": -0.6108601082320898,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.6776696745590721,
+      -0.5464764207196383
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.6211778080243019,
+     "mean": -0.040875295523649054,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.04402774927372528,
+      -0.03780785853734985
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 24.49593430431497,
+     "mean": -0.6124733328383203,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.6795663483872337,
+      -0.5475507520638235
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.9098408448049681,
+     "mean": -0.009517121968780792,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.010246734637210769,
+      -0.008800156312001836
+     ]
+    }
+   }
+  },
+  "bias_position0_severity0.5": {
+   "corruption_position": 0,
+   "corruption_severity": 0.5,
+   "family": "bias",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.78603641473097,
+     "mean": -0.46616682462933223,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.5308469435676669,
+      -0.403317302721889
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.6172583841549157,
+     "mean": -0.03695587165426294,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.04002575452465527,
+      -0.03393063582384324
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 24.35179808820082,
+     "mean": -0.46833711672417133,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.5325096898837569,
+      -0.40601927005761473
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.9089268148686079,
+     "mean": -0.008603092032420562,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.009315915404857825,
+      -0.007900054260443585
+     ]
+    }
+   }
+  },
+  "bias_position0_severity0.75": {
+   "corruption_position": 0,
+   "corruption_severity": 0.75,
+   "family": "bias",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.574875040429383,
+     "mean": -0.25500545032774863,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.3223602935534702,
+      -0.18755599380553384
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.6116277179728967,
+     "mean": -0.03132520547224392,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.034345564723526595,
+      -0.02838856380612965
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 24.141541805178868,
+     "mean": -0.2580808337022146,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.3253318152322436,
+      -0.190824322345763
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.9075621526093081,
+     "mean": -0.007238429773120855,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.007920495248095757,
+      -0.006572152059746254
+     ]
+    }
+   }
+  },
+  "bias_position0_severity1.0": {
+   "corruption_position": 0,
+   "corruption_severity": 1.0,
+   "family": "bias",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.416792653664256,
+     "mean": -0.09692306356262269,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.16712498085701086,
+      -0.027924313093044748
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.6054021388582355,
+     "mean": -0.02509962635758255,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.0280693277875535,
+      -0.022185813290882667
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 23.984933629188937,
+     "mean": -0.1014726577122845,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.17169192405723893,
+      -0.03252225407942269
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.9061171589121096,
+     "mean": -0.005793436075922394,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.006473120583102133,
+      -0.005134001981455538
+     ]
+    }
+   }
+  },
+  "bias_position1_severity0.25": {
+   "corruption_position": 1,
+   "corruption_severity": 0.25,
+   "family": "bias",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.974192280202637,
+     "mean": -0.3808805036780965,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.4196108007590283,
+      -0.3417157612591425
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.6218854336988444,
+     "mean": -0.025255873655693883,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.026925283876061468,
+      -0.023508407051503748
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.538960386057134,
+     "mean": -0.3813166165963027,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.4206251231315819,
+      -0.3419819643268754
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.9099939274781982,
+     "mean": -0.006019588677900237,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.006439159849059793,
+      -0.005578224264105545
+     ]
+    }
+   }
+  },
+  "bias_position1_severity0.5": {
+   "corruption_position": 1,
+   "corruption_severity": 0.5,
+   "family": "bias",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.92399000184467,
+     "mean": -0.3306782253201281,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.37005534788108424,
+      -0.29118386958903764
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.6202273749958828,
+     "mean": -0.023597814952732245,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.025263763502599724,
+      -0.021855076276122456
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.488787730807097,
+     "mean": -0.3311439613462648,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.3708960854004042,
+      -0.29173992422501754
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.9096197990584011,
+     "mean": -0.005645460258103256,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.006068062493744995,
+      -0.005199058924403015
+     ]
+    }
+   }
+  },
+  "bias_position1_severity0.75": {
+   "corruption_position": 1,
+   "corruption_severity": 0.75,
+   "family": "bias",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.859851512155846,
+     "mean": -0.2665397356313037,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.30667586333571145,
+      -0.22516634607857763
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.6174652709140374,
+     "mean": -0.020835710870886797,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.022491204932899356,
+      -0.01913753866359519
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.42520359070348,
+     "mean": -0.2675598212426461,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.30774316510948985,
+      -0.22595419686932522
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.9089547241036569,
+     "mean": -0.004980385303359001,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.005403089920781772,
+      -0.004556001025869165
+     ]
+    }
+   }
+  },
+  "bias_position1_severity1.0": {
+   "corruption_position": 1,
+   "corruption_severity": 1.0,
+   "family": "bias",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.79524099962061,
+     "mean": -0.20192922309606928,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.24506207879000938,
+      -0.1579063000217872
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.6144246054893442,
+     "mean": -0.01779504544619361,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.019467729586790238,
+      -0.01602303410106943
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.360000824178794,
+     "mean": -0.20235705471796125,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.24514365230136909,
+      -0.15857828750325526
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.9081913349409982,
+     "mean": -0.004216996140700335,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.004638071016825908,
+      -0.0037843184201083475
+     ]
+    }
+   }
+  },
+  "ghost_position0_severity0.5": {
+   "corruption_position": 0,
+   "corruption_severity": 0.5,
+   "family": "ghost",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.141459833451496,
+     "mean": 0.1784097566501397,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.10844114279785813,
+      0.250245988183556
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.5676150007725702,
+     "mean": 0.01268751172808256,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.010135748563446047,
+      0.015168987526064825
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 21.795476050286847,
+     "mean": 2.087984921189804,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      1.966592350572812,
+      2.206078461857895
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.8699288135433605,
+     "mean": 0.030394909292826778,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.02952559700975342,
+      0.031242683087802387
+     ]
+    }
+   }
+  },
+  "ghost_position0_severity1.0": {
+   "corruption_position": 0,
+   "corruption_severity": 1.0,
+   "family": "ghost",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 16.798894166153026,
+     "mean": 0.5209754239486081,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.43710172852576096,
+      0.6080774312682858
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.5568456896559016,
+     "mean": 0.02345682284475118,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.020546633716417056,
+      0.026347926548149422
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 20.216222232829406,
+     "mean": 3.667238738647249,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      3.5218414646665406,
+      3.8112282119924172
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.8389334287782192,
+     "mean": 0.061390294057968045,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.06029051284033416,
+      0.06245674516040757
+     ]
+    }
+   }
+  },
+  "ghost_position1_severity0.5": {
+   "corruption_position": 1,
+   "corruption_severity": 0.5,
+   "family": "ghost",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.438244592990554,
+     "mean": 0.15506718353398755,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.1062087722271702,
+      0.20462033598434962
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.5847405024986213,
+     "mean": 0.011889057544529156,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.00992375173077277,
+      0.013854704611758245
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 22.43911626913485,
+     "mean": 1.7185275003259812,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      1.593094354045973,
+      1.842175883019291
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.8764511728392798,
+     "mean": 0.027523165961018097,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.02670935091134085,
+      0.02832002167072264
+     ]
+    }
+   }
+  },
+  "ghost_position1_severity1.0": {
+   "corruption_position": 1,
+   "corruption_severity": 1.0,
+   "family": "ghost",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.24033552657137,
+     "mean": 0.35297624995316873,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.29628857774686473,
+      0.4115153149859878
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.5752366213625616,
+     "mean": 0.021392938680588978,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.019234290250057483,
+      0.023643941453732546
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 21.125919075400702,
+     "mean": 3.031724694060135,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      2.8815855835297803,
+      3.179936156206608
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.8478988931608556,
+     "mean": 0.0560754456394421,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.05515203390701599,
+      0.05699939903704942
+     ]
+    }
+   }
+  },
+  "motion_position0_severity0.25": {
+   "corruption_position": 0,
+   "corruption_severity": 0.25,
+   "family": "motion",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.935101445717297,
+     "mean": -0.6152318556156599,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.6792422968843906,
+      -0.5529233987318939
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.6168239543240753,
+     "mean": -0.03652144182342245,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.03937245420746556,
+      -0.03368656156924954
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 24.382885594307787,
+     "mean": -0.4994246228311342,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.5612677758096641,
+      -0.43839735384341794
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.9072596909035358,
+     "mean": -0.006935968067348449,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.007598437812236964,
+      -0.006251459514426423
+     ]
+    }
+   }
+  },
+  "motion_position0_severity0.5": {
+   "corruption_position": 0,
+   "corruption_severity": 0.5,
+   "family": "motion",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.820857565148774,
+     "mean": -0.5009879750471371,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.5593094862525056,
+      -0.44385308304450505
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.6044475949031286,
+     "mean": -0.024145082402475777,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.026551375476777026,
+      -0.021753102324013677
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 24.09979960843546,
+     "mean": -0.21633863695880473,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.2761468970530701,
+      -0.1576812309125343
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.9016666100894224,
+     "mean": -0.0013428872532351495,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.001985881256814256,
+      -0.0006897609490277095
+     ]
+    }
+   }
+  },
+  "motion_position0_severity0.75": {
+   "corruption_position": 0,
+   "corruption_severity": 0.75,
+   "family": "motion",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.667841600597068,
+     "mean": -0.3479720104954343,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.4043146307674345,
+      -0.29233838537433454
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.5887010866491714,
+     "mean": -0.008398574148518582,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.010507030023730822,
+      -0.006285690876686443
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 23.76306628554838,
+     "mean": 0.12039468592827053,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.0562139073421728,
+      0.1826815967734615
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.8949460536170533,
+     "mean": 0.005377669219133971,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.004678342202929921,
+      0.006066787838455888
+     ]
+    }
+   }
+  },
+  "motion_position0_severity1.0": {
+   "corruption_position": 0,
+   "corruption_severity": 1.0,
+   "family": "motion",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.34922052619419,
+     "mean": -0.029350936092557723,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.08844906184253692,
+      0.02972954063776623
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.55641195366527,
+     "mean": 0.023890558835382856,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.021298789182170014,
+      0.02642561753265595
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 23.11113646968165,
+     "mean": 0.7723245017950012,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.6861879792205304,
+      0.8574839893628335
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.8817953309548423,
+     "mean": 0.018528391881345037,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.017595686992267285,
+      0.01941758280309275
+     ]
+    }
+   }
+  },
+  "motion_position1_severity0.25": {
+   "corruption_position": 1,
+   "corruption_severity": 0.25,
+   "family": "motion",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.94857378924976,
+     "mean": -0.3552620127252184,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.3931651162955334,
+      -0.31687614229965744
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.6182171768942313,
+     "mean": -0.021587616851080745,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.0231700320275016,
+      -0.019955472038223666
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.42801518619429,
+     "mean": -0.2703714167334575,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.3104579570918807,
+      -0.22931085102395607
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.9079538543936243,
+     "mean": -0.003979515593326608,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.004429549479628466,
+      -0.0035213737888450474
+     ]
+    }
+   }
+  },
+  "motion_position1_severity0.5": {
+   "corruption_position": 1,
+   "corruption_severity": 0.5,
+   "family": "motion",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.851543202672456,
+     "mean": -0.25823142614791833,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.2991487455505724,
+      -0.21567967871728522
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.6084344403432657,
+     "mean": -0.01180488030011508,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.013562006185945642,
+      -0.010067268384280015
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.19432072339212,
+     "mean": -0.036676953931290016,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.08786020147853257,
+      0.015441851579756841
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.903347377322944,
+     "mean": 0.0006269614773537969,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      4.824757444155157e-05,
+      0.0012125227695865897
+     ]
+    }
+   }
+  },
+  "motion_position1_severity0.75": {
+   "corruption_position": 1,
+   "corruption_severity": 0.75,
+   "family": "motion",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.738039384387285,
+     "mean": -0.1447276078627447,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.19142196132165365,
+      -0.09674631684626743
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.5978504394353195,
+     "mean": -0.0012208793921690345,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.0032761818876274286,
+      0.00083811647686723
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 23.927764551789803,
+     "mean": 0.22987921767103078,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.1623662164518526,
+      0.2970717320299651
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.8982951842098689,
+     "mean": 0.0056791545904289545,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.004930856526815569,
+      0.006424027830862184
+     ]
+    }
+   }
+  },
+  "motion_position1_severity1.0": {
+   "corruption_position": 1,
+   "corruption_severity": 1.0,
+   "family": "motion",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.509717077203682,
+     "mean": 0.08359469932085775,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.022860851025190237,
+      0.14423466030867338
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.5773212900007519,
+     "mean": 0.019308270042398514,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.016672809606118083,
+      0.021928500582763792
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 23.414866953960832,
+     "mean": 0.7427768155,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.6452968628113845,
+      0.8397122556024195
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.8883622705390997,
+     "mean": 0.01561206826119802,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.014620854961520156,
+      0.01658055099074936
+     ]
+    }
+   }
+  },
+  "noise_position0_severity0.25": {
+   "corruption_position": 0,
+   "corruption_severity": 0.25,
+   "family": "noise",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.984858817798255,
+     "mean": -0.6649892276966188,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.7336781465713759,
+      -0.5982501752175582
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.6187627291375486,
+     "mean": -0.03846021663689579,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.041625059253495696,
+      -0.03534786318760755
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 24.544420530677172,
+     "mean": -0.6609595592005196,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.7299685714511822,
+      -0.5942389748278939
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.9025361145336254,
+     "mean": -0.002212391697438097,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.003168203029622982,
+      -0.0012527304810857761
+     ]
+    }
+   }
+  },
+  "noise_position0_severity0.5": {
+   "corruption_position": 0,
+   "corruption_severity": 0.5,
+   "family": "noise",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.97394929994531,
+     "mean": -0.6540797098436736,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.7229789914468486,
+      -0.5877429407555902
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.6139987118763476,
+     "mean": -0.03369619937569469,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.0368698720338929,
+      -0.03056654864935321
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 24.51002913310432,
+     "mean": -0.6265681616276717,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.6958106100318838,
+      -0.5600079537295851
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.8644581767304876,
+     "mean": 0.03586554610569971,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.032481868382439175,
+      0.03919934086515198
+     ]
+    }
+   }
+  },
+  "noise_position0_severity0.75": {
+   "corruption_position": 0,
+   "corruption_severity": 0.75,
+   "family": "noise",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.95139464689651,
+     "mean": -0.631525056794875,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.7008728943585963,
+      -0.5644803095397763
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.6072903944716102,
+     "mean": -0.02698788197095737,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.030144147166403554,
+      -0.02384146308472484
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 24.397951953406192,
+     "mean": -0.5144909819295377,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.5840992744774398,
+      -0.4472015882603374
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.7771663402995939,
+     "mean": 0.12315738253659334,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.11588806305258877,
+      0.13039769029631107
+     ]
+    }
+   }
+  },
+  "noise_position0_severity1.0": {
+   "corruption_position": 0,
+   "corruption_severity": 1.0,
+   "family": "noise",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.913810315507835,
+     "mean": -0.5939407254061989,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.6648485534622707,
+      -0.5261144800789372
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.5988147021414092,
+     "mean": -0.018512189640756332,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.021670871956454153,
+      -0.015387209952306736
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 24.13923037179412,
+     "mean": -0.25576940031746725,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.3298438619645122,
+      -0.18343266538183517
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.6518879018477445,
+     "mean": 0.2484358209884427,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.23763249337504375,
+      0.2593784406461943
+     ]
+    }
+   }
+  },
+  "noise_position1_severity0.25": {
+   "corruption_position": 1,
+   "corruption_severity": 0.25,
+   "family": "noise",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.991739644234315,
+     "mean": -0.39842786770977284,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.4370799168515447,
+      -0.3593278649815737
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.6206636545774428,
+     "mean": -0.0240340945342924,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.025669838128143167,
+      -0.022317871890373653
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.551254587914823,
+     "mean": -0.39361081845398915,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.43213361106963927,
+      -0.35420784818331924
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.9026952213390608,
+     "mean": 0.0012791174612370008,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.0004854568807657695,
+      0.002095845494347194
+     ]
+    }
+   }
+  },
+  "noise_position1_severity0.5": {
+   "corruption_position": 1,
+   "corruption_severity": 0.5,
+   "family": "noise",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.985554203219785,
+     "mean": -0.39224242669524684,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.4305896255303427,
+      -0.35380627525389374
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.617772046471792,
+     "mean": -0.021142486428641454,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.02277116203403815,
+      -0.019445412600855666
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.51850239851692,
+     "mean": -0.3608586290560897,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.39944142731916493,
+      -0.32207163068843975
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.8601226155374445,
+     "mean": 0.04385172326285326,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.040047552317173454,
+      0.04777097209930202
+     ]
+    }
+   }
+  },
+  "noise_position1_severity0.75": {
+   "corruption_position": 1,
+   "corruption_severity": 0.75,
+   "family": "noise",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.971955626144986,
+     "mean": -0.37864384962044595,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.41682516725694013,
+      -0.3401863485067227
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.6134598934477137,
+     "mean": -0.016830333404563094,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.018445264040945233,
+      -0.01515615926909634
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.397463438858477,
+     "mean": -0.23981966939764968,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.28100041652589475,
+      -0.19730363675215826
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.7689775345965985,
+     "mean": 0.13499680420369936,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.12691296744695824,
+      0.143164575232044
+     ]
+    }
+   }
+  },
+  "noise_position1_severity1.0": {
+   "corruption_position": 1,
+   "corruption_severity": 1.0,
+   "family": "noise",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.947122949256016,
+     "mean": -0.35381117273147594,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.3932111178472649,
+      -0.3138265188681482
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.6079750427288767,
+     "mean": -0.011345482685726176,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.012997821271708147,
+      -0.009639288414360153
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.119135537932323,
+     "mean": 0.03850823152850932,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.01804131699920431,
+      0.09786576763451421
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.6514550569153632,
+     "mean": 0.2525192818849346,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.24116545651664736,
+      0.26409176589404343
+     ]
+    }
+   }
+  },
+  "resolution_position0_severity0.5": {
+   "corruption_position": 0,
+   "corruption_severity": 0.5,
+   "family": "resolution",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 17.716417378455873,
+     "mean": -0.3965477883542365,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.4543589743954441,
+      -0.34027220610068487
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.600652173551085,
+     "mean": -0.020349661050432222,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.022843514119191645,
+      -0.017857818664563502
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 24.0288699895366,
+     "mean": -0.14540901805994808,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.20251616384728965,
+      -0.08893878859985602
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.9016314594223677,
+     "mean": -0.001307736586180307,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.001922394009270897,
+      -0.0006811275643385004
+     ]
+    }
+   }
+  },
+  "resolution_position0_severity1.0": {
+   "corruption_position": 0,
+   "corruption_severity": 1.0,
+   "family": "resolution",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.319869590101636,
+     "keep_patient_mean": 16.881915095035435,
+     "mean": 0.4379544950662013,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.3767099437855671,
+      0.4993999605985057
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5803025125006529,
+     "keep_patient_mean": 0.5255432053983504,
+     "mean": 0.0547593071023024,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.05125935475885934,
+      0.0581831518124764
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 23.88346097147666,
+     "keep_patient_mean": 22.71159623945698,
+     "mean": 1.1718647320196742,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      1.0846553685778468,
+      1.2597850249359763
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9003237228361873,
+     "keep_patient_mean": 0.877173962656378,
+     "mean": 0.023149760179809138,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.02215580471452391,
+      0.02411995687454374
+     ]
+    }
+   }
+  },
+  "resolution_position1_severity0.5": {
+   "corruption_position": 1,
+   "corruption_severity": 0.5,
+   "family": "resolution",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.810765164641435,
+     "mean": -0.21745338811689655,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.2595723889094058,
+      -0.17367648862789814
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.6072431625358365,
+     "mean": -0.010613602492686012,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.0123700594832237,
+      -0.008814535121982936
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 24.232869534054604,
+     "mean": -0.07522576459377184,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.12226737435117761,
+      -0.026777148138473816
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.9046253078903214,
+     "mean": -0.0006509690900234312,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      -0.0011454955512909194,
+      -0.00015175334133956596
+     ]
+    }
+   }
+  },
+  "resolution_position1_severity1.0": {
+   "corruption_position": 1,
+   "corruption_severity": 1.0,
+   "family": "resolution",
+   "metrics": {
+    "masked_psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 17.593311776524537,
+     "keep_patient_mean": 17.247823424591623,
+     "mean": 0.3454883519329159,
+     "metric": "masked_psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.27911205324167637,
+      0.41255647536948536
+     ]
+    },
+    "masked_ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.5966295600431505,
+     "keep_patient_mean": 0.5591224832384254,
+     "mean": 0.037507076804725106,
+     "metric": "masked_ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.0347312484407911,
+      0.04023425965639634
+     ]
+    },
+    "psnr": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 24.157643769460833,
+     "keep_patient_mean": 23.342802417674047,
+     "mean": 0.8148413517867865,
+     "metric": "psnr",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.7263206795150293,
+      0.905778119803734
+     ]
+    },
+    "ssim": {
+     "delta_definition": "known_corruption_drop_minus_corrupted_keep",
+     "drop_patient_mean": 0.9039743388002979,
+     "keep_patient_mean": 0.8878670686545688,
+     "mean": 0.016107270145729043,
+     "metric": "ssim",
+     "n_cases": 1792,
+     "n_patients": 224,
+     "patient_bootstrap_95_ci": [
+      0.015269056641181009,
+      0.016920162819149286
+     ]
+    }
+   }
+  }
+ },
+ "n_cells": 32,
+ "n_patients": 224,
+ "raw_sha256": "160c22c6773da74602ee004b77d190ff4005117c36f33eb2d2ada2e304d924bd",
+ "schema": "n3-codebrain-sweep-v1",
+ "table1_cell_rule": "severity=1, position=0",
+ "target_access": false
+}

@@ -1,0 +1,9 @@
+# Core library + CPU reproduction of the paper's tables
+numpy>=1.23
+scipy>=1.9
+scikit-learn>=1.1
+matplotlib>=3.6
+pandas>=1.5
+pytest>=7
+# Full experiment pipelines (GPU) additionally need:
+#   pip install -e ".[experiments]"   (torch>=2.0, pyyaml, nibabel, tifffile, rasterio, tqdm)

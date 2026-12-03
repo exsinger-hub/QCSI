@@ -1,0 +1,99 @@
+{
+ "status": "COMPLETE",
+ "model": "mria",
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2027,
+  "unit": "patient"
+ },
+ "sources_sha256": {
+  "<server_path>": "1dd306116086fcff668cacf5c004b44d7e7532590f430e35a164e120b9e0d9dc"
+ },
+ "groups": {
+  "full_matched_grid": {
+   "n_patients": 224,
+   "n_cases": 153216,
+   "benefit_auroc": {
+    "LSO": {
+     "n_patients": 224,
+     "n_rows": 153216,
+     "n_positive": 79499,
+     "n_negative": 73717,
+     "auc": 0.8310190612923043,
+     "ci95": [
+      0.8186211681867176,
+      0.8424433436046509
+     ],
+     "valid_draws": 10000
+    },
+    "H": {
+     "n_patients": 224,
+     "n_rows": 153216,
+     "n_positive": 79499,
+     "n_negative": 73717,
+     "auc": 0.8065074542357857,
+     "ci95": [
+      0.795044541111243,
+      0.8174034788998109
+     ],
+     "valid_draws": 10000
+    },
+    "minus_V": {
+     "n_patients": 224,
+     "n_rows": 153216,
+     "n_positive": 79499,
+     "n_negative": 73717,
+     "auc": 0.7605394301469204,
+     "ci95": [
+      0.752812348359452,
+      0.7683043129622669
+     ],
+     "valid_draws": 10000
+    }
+   }
+  },
+  "original_base_severity1": {
+   "n_patients": 224,
+   "n_cases": 80640,
+   "benefit_auroc": {
+    "LSO": {
+     "n_patients": 224,
+     "n_rows": 80640,
+     "n_positive": 59065,
+     "n_negative": 21575,
+     "auc": 0.862642383398536,
+     "ci95": [
+      0.8518995107596011,
+      0.8725258913162907
+     ],
+     "valid_draws": 10000
+    },
+    "H": {
+     "n_patients": 224,
+     "n_rows": 80640,
+     "n_positive": 59065,
+     "n_negative": 21575,
+     "auc": 0.8630504967375436,
+     "ci95": [
+      0.8522520446179763,
+      0.8734184078105464
+     ],
+     "valid_draws": 10000
+    },
+    "minus_V": {
+     "n_patients": 224,
+     "n_rows": 80640,
+     "n_positive": 59065,
+     "n_negative": 21575,
+     "auc": 0.7024725545898283,
+     "ci95": [
+      0.6946716815671048,
+      0.7102987288652723
+     ],
+     "valid_draws": 10000
+    }
+   }
+  }
+ },
+ "population_note": "Full matched severity grid is primary. MRI-A original H 0.863 / -V 0.702 used the severity=1 base mixture; that exact subset is separately supplied. Do not compare different populations as a paired difference."
+}

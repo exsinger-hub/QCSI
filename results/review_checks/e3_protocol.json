@@ -1,0 +1,29 @@
+{
+ "status": "REGISTERED_BEFORE_NEW_INFERENCE",
+ "utc": "2026-10-26T10:47:46.627369+00:00",
+ "standard_LSO": {
+  "status": "UNDEFINED",
+  "reason": "N1 SetFuseUNet(sar,opt,mask) always emits 13-band clear optical. It has no target-role/date token or two-band SAR output, and was not trained to reproduce observed cloudy optical dates. G(X,j) for arbitrary observed role j does not exist."
+ },
+ "restricted_variant": {
+  "status": "DEFINED_CONDITIONALLY",
+  "name": "cloud-free-optical-pseudotarget LSO",
+  "formula": "For i in {SAR,opt1,opt2,opt3}, use optical j != i with nonempty cloud-free SSIM support. D_ij=SSIM_Mj(G(S minus {i,j}),x_j)-SSIM_Mj(G(S minus {j}),x_j). Uhat_i=midpoint median of defined D_ij. G always outputs its trained clear-surface optical target.",
+  "sign_transport_assumption": "On each evaluated case/candidate with true held-out-target U_i!=0, strictly more than half of admissible optical pseudo-target effects D_ij have sign(U_i). For exactly two pseudo-targets, both must share that sign; a mixed-sign pair is insufficient. Cloud masks must identify unoccluded observations, and temporal/phenological/illumination differences plus restricting spatial support must not reverse the majority of marginal removal effects. This is a substantive unverified assumption, not an unbiasedness result.",
+  "mask": "Recompute original s2cloudless masks from raw observed optical GeoTIFFs: threshold=.4, all_bands=True, average_over=4, dilation_size=2, raw max(x,0)/10000. Match stored selected-date coverage exactly. Erode clear pixels by an 11x11 window (5 pixels each side), including image boundary, so every SSIM window is cloud-free. Use no hidden-target pixels to choose support.",
+  "missing": "No valid pseudo-target support => score is null, excluded from ranking and ineligible for deletion. With no finite candidates keep all. Report coverage and matched-score comparator; never substitute zeros.",
+  "candidates": "All four sources; optical-only ranking is the matched comparison to N1 combined. All-four ranking reported separately.",
+  "threshold": "Choose tau only from 5 validation ROIs, maximizing ROI-macro gain over 401 fixed points [-1,1] plus +/-infinity; ties prefer larger tau. Strict score>tau; candidate-score ties prefer larger source index. Freeze threshold before loading test utility outcomes.",
+  "outcomes": "Test 13 ROIs, 3431 patches; gain, harm U<-.002, deletion rate and conditional harm; compare keep-all and the four-source single-deletion oracle. Benefit AUROC uses U>.002. N1 combined refit on 5 validation ROIs using its exact ROI-weighted logistic recipe; compare on identical finite optical rows.",
+  "statistics": {
+   "draws": 10000,
+   "seed": 2027,
+   "unit": "ROI",
+   "interval": "percentile95"
+  }
+ },
+ "sources_sha256": {
+  "<server_path>": "c552b012bcea0c18dc5f8590901dac2b6b4f6386c047c155515f860362fee64b"
+ },
+ "checkpoint_sha256": "9d6e556662962be8847863257c0994dc218455d66a1baba193d0198f506ba64b"
+}

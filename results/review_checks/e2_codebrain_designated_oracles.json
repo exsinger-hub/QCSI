@@ -1,0 +1,57 @@
+{
+ "status": "COMPLETE",
+ "model": "codebrain",
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2027,
+  "unit": "patient"
+ },
+ "sources_sha256": {
+  "<server_path>": "12b4560facdf8c18262cb4f752b79ec559503a66a3728b350cbf5d5f6b2f0fd0"
+ },
+ "groups": {
+  "full_matched_grid": {
+   "n_patients": 224,
+   "n_cases": 14336,
+   "benefit_auroc": {
+    "LSO": {
+     "n_patients": 224,
+     "n_rows": 14336,
+     "n_positive": 5700,
+     "n_negative": 8636,
+     "auc": 0.7360526315789474,
+     "ci95": [
+      0.7092336741391496,
+      0.7610151744470403
+     ],
+     "valid_draws": 10000
+    },
+    "H": {
+     "n_patients": 224,
+     "n_rows": 14336,
+     "n_positive": 5700,
+     "n_negative": 8636,
+     "auc": 0.6933144202562915,
+     "ci95": [
+      0.6702376950671641,
+      0.7167685607691489
+     ],
+     "valid_draws": 10000
+    },
+    "minus_V": {
+     "n_patients": 224,
+     "n_rows": 14336,
+     "n_positive": 5700,
+     "n_negative": 8636,
+     "auc": 0.833424343628873,
+     "ci95": [
+      0.8175814464023817,
+      0.8483165959260044
+     ],
+     "valid_draws": 10000
+    }
+   }
+  }
+ },
+ "population_note": "Full matched severity grid is primary. MRI-A original H 0.863 / -V 0.702 used the severity=1 base mixture; that exact subset is separately supplied. Do not compare different populations as a paired difference."
+}

@@ -1,0 +1,10 @@
+{
+ "status": "COMPLETE",
+ "n_patches": 3431,
+ "n_roi": 13,
+ "elapsed_seconds": 817.7628598213196,
+ "score_sha256": "0a15db2f68f39ba9de539626835d7ca9fec55169f06adca327cf958a2adb2d71",
+ "finite_source_scores": 8838,
+ "total_source_scores": 13724,
+ "checkpoint_sha256": "9d6e556662962be8847863257c0994dc218455d66a1baba193d0198f506ba64b"
+}

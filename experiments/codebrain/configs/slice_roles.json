@@ -1,0 +1,1122 @@
+{
+  "BraTS-MEN-00004-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 39
+  },
+  "BraTS-MEN-00008-000": {
+    "foreground_q25": 53,
+    "foreground_q50": 104,
+    "foreground_q75": 73
+  },
+  "BraTS-MEN-00026-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MEN-00027-000": {
+    "adjacent": 91,
+    "brain_median": 77,
+    "tumor_max": 92
+  },
+  "BraTS-MEN-00065-000": {
+    "adjacent": 105,
+    "brain_median": 77,
+    "tumor_max": 106
+  },
+  "BraTS-MEN-00075-000": {
+    "adjacent": 65,
+    "brain_median": 77,
+    "tumor_max": 66
+  },
+  "BraTS-MEN-00076-000": {
+    "adjacent": 88,
+    "brain_median": 77,
+    "tumor_max": 89
+  },
+  "BraTS-MEN-00083-000": {
+    "adjacent": 53,
+    "brain_median": 77,
+    "tumor_max": 54
+  },
+  "BraTS-MEN-00103-000": {
+    "foreground_q25": 51,
+    "foreground_q50": 62,
+    "foreground_q75": 71
+  },
+  "BraTS-MEN-00113-000": {
+    "adjacent": 81,
+    "brain_median": 77,
+    "tumor_max": 82
+  },
+  "BraTS-MEN-00123-000": {
+    "adjacent": 99,
+    "brain_median": 77,
+    "tumor_max": 100
+  },
+  "BraTS-MEN-00138-000": {
+    "adjacent": 42,
+    "brain_median": 77,
+    "tumor_max": 43
+  },
+  "BraTS-MEN-00140-000": {
+    "adjacent": 110,
+    "brain_median": 77,
+    "tumor_max": 111
+  },
+  "BraTS-MEN-00144-000": {
+    "adjacent": 111,
+    "brain_median": 77,
+    "tumor_max": 112
+  },
+  "BraTS-MEN-00154-000": {
+    "adjacent": 49,
+    "brain_median": 77,
+    "tumor_max": 50
+  },
+  "BraTS-MEN-00170-000": {
+    "adjacent": 81,
+    "brain_median": 77,
+    "tumor_max": 82
+  },
+  "BraTS-MEN-00192-000": {
+    "adjacent": 37,
+    "brain_median": 77,
+    "tumor_max": 38
+  },
+  "BraTS-MEN-00194-000": {
+    "adjacent": 78,
+    "brain_median": 77,
+    "tumor_max": 79
+  },
+  "BraTS-MEN-00199-000": {
+    "adjacent": 82,
+    "brain_median": 77,
+    "tumor_max": 83
+  },
+  "BraTS-MEN-00202-000": {
+    "adjacent": 70,
+    "brain_median": 77,
+    "tumor_max": 71
+  },
+  "BraTS-MEN-00207-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00223-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00238-000": {
+    "adjacent": 75,
+    "brain_median": 77,
+    "tumor_max": 76
+  },
+  "BraTS-MEN-00243-000": {
+    "foreground_q25": 45,
+    "foreground_q50": 94,
+    "foreground_q75": 83
+  },
+  "BraTS-MEN-00244-000": {
+    "adjacent": 37,
+    "brain_median": 77,
+    "tumor_max": 38
+  },
+  "BraTS-MEN-00259-000": {
+    "adjacent": 78,
+    "brain_median": 77,
+    "tumor_max": 79
+  },
+  "BraTS-MEN-00278-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MEN-00286-000": {
+    "foreground_q25": 45,
+    "foreground_q50": 57,
+    "foreground_q75": 67
+  },
+  "BraTS-MEN-00290-000": {
+    "foreground_q25": 108,
+    "foreground_q50": 97,
+    "foreground_q75": 85
+  },
+  "BraTS-MEN-00293-000": {
+    "adjacent": 79,
+    "brain_median": 77,
+    "tumor_max": 80
+  },
+  "BraTS-MEN-00298-000": {
+    "adjacent": 89,
+    "brain_median": 77,
+    "tumor_max": 90
+  },
+  "BraTS-MEN-00306-000": {
+    "adjacent": 104,
+    "brain_median": 77,
+    "tumor_max": 105
+  },
+  "BraTS-MEN-00313-000": {
+    "adjacent": 96,
+    "brain_median": 77,
+    "tumor_max": 97
+  },
+  "BraTS-MEN-00319-000": {
+    "adjacent": 114,
+    "brain_median": 77,
+    "tumor_max": 115
+  },
+  "BraTS-MEN-00338-000": {
+    "adjacent": 54,
+    "brain_median": 77,
+    "tumor_max": 55
+  },
+  "BraTS-MEN-00354-000": {
+    "adjacent": 86,
+    "brain_median": 77,
+    "tumor_max": 87
+  },
+  "BraTS-MEN-00381-000": {
+    "adjacent": 43,
+    "brain_median": 77,
+    "tumor_max": 44
+  },
+  "BraTS-MEN-00398-000": {
+    "adjacent": 71,
+    "brain_median": 77,
+    "tumor_max": 72
+  },
+  "BraTS-MEN-00403-000": {
+    "foreground_q25": 53,
+    "foreground_q50": 101,
+    "foreground_q75": 89
+  },
+  "BraTS-MEN-00415-000": {
+    "adjacent": 99,
+    "brain_median": 77,
+    "tumor_max": 100
+  },
+  "BraTS-MEN-00416-000": {
+    "adjacent": 63,
+    "brain_median": 77,
+    "tumor_max": 64
+  },
+  "BraTS-MEN-00429-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MEN-00433-000": {
+    "adjacent": 114,
+    "brain_median": 77,
+    "tumor_max": 115
+  },
+  "BraTS-MEN-00444-000": {
+    "adjacent": 70,
+    "brain_median": 77,
+    "tumor_max": 71
+  },
+  "BraTS-MEN-00466-000": {
+    "adjacent": 60,
+    "brain_median": 77,
+    "tumor_max": 61
+  },
+  "BraTS-MEN-00472-000": {
+    "adjacent": 70,
+    "brain_median": 77,
+    "tumor_max": 71
+  },
+  "BraTS-MEN-00476-000": {
+    "adjacent": 110,
+    "brain_median": 77,
+    "tumor_max": 111
+  },
+  "BraTS-MEN-00487-000": {
+    "adjacent": 79,
+    "brain_median": 77,
+    "tumor_max": 80
+  },
+  "BraTS-MEN-00498-000": {
+    "adjacent": 101,
+    "brain_median": 77,
+    "tumor_max": 102
+  },
+  "BraTS-MEN-00505-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00517-000": {
+    "adjacent": 45,
+    "brain_median": 77,
+    "tumor_max": 46
+  },
+  "BraTS-MEN-00518-000": {
+    "adjacent": 68,
+    "brain_median": 77,
+    "tumor_max": 69
+  },
+  "BraTS-MEN-00521-000": {
+    "foreground_q25": 105,
+    "foreground_q50": 96,
+    "foreground_q75": 65
+  },
+  "BraTS-MEN-00534-000": {
+    "adjacent": 61,
+    "brain_median": 77,
+    "tumor_max": 62
+  },
+  "BraTS-MEN-00535-000": {
+    "adjacent": 50,
+    "brain_median": 77,
+    "tumor_max": 51
+  },
+  "BraTS-MEN-00542-000": {
+    "adjacent": 63,
+    "brain_median": 77,
+    "tumor_max": 64
+  },
+  "BraTS-MEN-00563-000": {
+    "adjacent": 114,
+    "brain_median": 77,
+    "tumor_max": 115
+  },
+  "BraTS-MEN-00571-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MEN-00575-000": {
+    "foreground_q25": 49,
+    "foreground_q50": 61,
+    "foreground_q75": 71
+  },
+  "BraTS-MEN-00576-009": {
+    "adjacent": 39,
+    "brain_median": 77,
+    "tumor_max": 40
+  },
+  "BraTS-MEN-00579-000": {
+    "adjacent": 76,
+    "brain_median": 78,
+    "tumor_max": 77
+  },
+  "BraTS-MEN-00606-000": {
+    "adjacent": 84,
+    "brain_median": 77,
+    "tumor_max": 85
+  },
+  "BraTS-MEN-00613-000": {
+    "adjacent": 109,
+    "brain_median": 77,
+    "tumor_max": 110
+  },
+  "BraTS-MEN-00615-000": {
+    "adjacent": 54,
+    "brain_median": 77,
+    "tumor_max": 55
+  },
+  "BraTS-MEN-00619-000": {
+    "adjacent": 110,
+    "brain_median": 77,
+    "tumor_max": 111
+  },
+  "BraTS-MEN-00622-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00625-000": {
+    "adjacent": 114,
+    "brain_median": 77,
+    "tumor_max": 115
+  },
+  "BraTS-MEN-00628-000": {
+    "adjacent": 40,
+    "brain_median": 77,
+    "tumor_max": 41
+  },
+  "BraTS-MEN-00632-000": {
+    "adjacent": 61,
+    "brain_median": 77,
+    "tumor_max": 62
+  },
+  "BraTS-MEN-00637-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MEN-00641-000": {
+    "adjacent": 106,
+    "brain_median": 77,
+    "tumor_max": 107
+  },
+  "BraTS-MEN-00645-000": {
+    "adjacent": 111,
+    "brain_median": 77,
+    "tumor_max": 112
+  },
+  "BraTS-MEN-00650-000": {
+    "adjacent": 88,
+    "brain_median": 77,
+    "tumor_max": 89
+  },
+  "BraTS-MEN-00663-000": {
+    "adjacent": 49,
+    "brain_median": 77,
+    "tumor_max": 50
+  },
+  "BraTS-MEN-00669-000": {
+    "adjacent": 105,
+    "brain_median": 77,
+    "tumor_max": 106
+  },
+  "BraTS-MEN-00677-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00685-000": {
+    "adjacent": 88,
+    "brain_median": 77,
+    "tumor_max": 89
+  },
+  "BraTS-MEN-00693-000": {
+    "adjacent": 46,
+    "brain_median": 77,
+    "tumor_max": 47
+  },
+  "BraTS-MEN-00697-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 39
+  },
+  "BraTS-MEN-00702-000": {
+    "adjacent": 112,
+    "brain_median": 77,
+    "tumor_max": 113
+  },
+  "BraTS-MEN-00708-000": {
+    "adjacent": 52,
+    "brain_median": 77,
+    "tumor_max": 53
+  },
+  "BraTS-MEN-00709-000": {
+    "adjacent": 88,
+    "brain_median": 77,
+    "tumor_max": 89
+  },
+  "BraTS-MEN-00719-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00725-000": {
+    "adjacent": 104,
+    "brain_median": 77,
+    "tumor_max": 105
+  },
+  "BraTS-MEN-00729-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00734-000": {
+    "adjacent": 87,
+    "brain_median": 77,
+    "tumor_max": 88
+  },
+  "BraTS-MEN-00737-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00739-000": {
+    "adjacent": 81,
+    "brain_median": 77,
+    "tumor_max": 82
+  },
+  "BraTS-MEN-00741-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00766-000": {
+    "foreground_q25": 106,
+    "foreground_q50": 57,
+    "foreground_q75": 68
+  },
+  "BraTS-MEN-00768-000": {
+    "foreground_q25": 48,
+    "foreground_q50": 58,
+    "foreground_q75": 87
+  },
+  "BraTS-MEN-00790-000": {
+    "adjacent": 55,
+    "brain_median": 77,
+    "tumor_max": 56
+  },
+  "BraTS-MEN-00792-000": {
+    "foreground_q25": 109,
+    "foreground_q50": 103,
+    "foreground_q75": 73
+  },
+  "BraTS-MEN-00794-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00798-000": {
+    "adjacent": 85,
+    "brain_median": 77,
+    "tumor_max": 86
+  },
+  "BraTS-MEN-00808-000": {
+    "adjacent": 113,
+    "brain_median": 77,
+    "tumor_max": 114
+  },
+  "BraTS-MEN-00818-000": {
+    "adjacent": 83,
+    "brain_median": 77,
+    "tumor_max": 84
+  },
+  "BraTS-MEN-00824-000": {
+    "adjacent": 100,
+    "brain_median": 77,
+    "tumor_max": 101
+  },
+  "BraTS-MEN-00826-000": {
+    "adjacent": 98,
+    "brain_median": 77,
+    "tumor_max": 99
+  },
+  "BraTS-MEN-00861-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00894-000": {
+    "adjacent": 111,
+    "brain_median": 77,
+    "tumor_max": 112
+  },
+  "BraTS-MEN-00898-000": {
+    "adjacent": 82,
+    "brain_median": 77,
+    "tumor_max": 83
+  },
+  "BraTS-MEN-00909-000": {
+    "adjacent": 89,
+    "brain_median": 77,
+    "tumor_max": 90
+  },
+  "BraTS-MEN-00911-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00916-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-00921-000": {
+    "adjacent": 75,
+    "brain_median": 77,
+    "tumor_max": 76
+  },
+  "BraTS-MEN-00945-000": {
+    "adjacent": 63,
+    "brain_median": 77,
+    "tumor_max": 64
+  },
+  "BraTS-MEN-00965-000": {
+    "adjacent": 101,
+    "brain_median": 77,
+    "tumor_max": 102
+  },
+  "BraTS-MEN-00966-000": {
+    "adjacent": 57,
+    "brain_median": 77,
+    "tumor_max": 58
+  },
+  "BraTS-MEN-00971-000": {
+    "adjacent": 100,
+    "brain_median": 77,
+    "tumor_max": 101
+  },
+  "BraTS-MEN-00977-000": {
+    "adjacent": 66,
+    "brain_median": 77,
+    "tumor_max": 67
+  },
+  "BraTS-MEN-00982-000": {
+    "adjacent": 37,
+    "brain_median": 77,
+    "tumor_max": 38
+  },
+  "BraTS-MEN-01003-007": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-01005-000": {
+    "adjacent": 112,
+    "brain_median": 77,
+    "tumor_max": 113
+  },
+  "BraTS-MEN-01012-000": {
+    "adjacent": 47,
+    "brain_median": 77,
+    "tumor_max": 48
+  },
+  "BraTS-MEN-01015-000": {
+    "adjacent": 113,
+    "brain_median": 77,
+    "tumor_max": 114
+  },
+  "BraTS-MEN-01018-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-01030-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 39
+  },
+  "BraTS-MEN-01036-000": {
+    "adjacent": 74,
+    "brain_median": 77,
+    "tumor_max": 75
+  },
+  "BraTS-MEN-01038-000": {
+    "adjacent": 57,
+    "brain_median": 77,
+    "tumor_max": 58
+  },
+  "BraTS-MEN-01039-000": {
+    "adjacent": 97,
+    "brain_median": 77,
+    "tumor_max": 98
+  },
+  "BraTS-MEN-01044-000": {
+    "adjacent": 79,
+    "brain_median": 77,
+    "tumor_max": 80
+  },
+  "BraTS-MEN-01051-000": {
+    "adjacent": 91,
+    "brain_median": 77,
+    "tumor_max": 92
+  },
+  "BraTS-MEN-01054-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-01055-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MEN-01060-000": {
+    "foreground_q25": 106,
+    "foreground_q50": 55,
+    "foreground_q75": 83
+  },
+  "BraTS-MEN-01061-000": {
+    "adjacent": 100,
+    "brain_median": 77,
+    "tumor_max": 101
+  },
+  "BraTS-MEN-01062-000": {
+    "adjacent": 85,
+    "brain_median": 77,
+    "tumor_max": 86
+  },
+  "BraTS-MEN-01066-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-01073-000": {
+    "adjacent": 59,
+    "brain_median": 77,
+    "tumor_max": 60
+  },
+  "BraTS-MEN-01076-000": {
+    "adjacent": 52,
+    "brain_median": 77,
+    "tumor_max": 53
+  },
+  "BraTS-MEN-01078-000": {
+    "adjacent": 63,
+    "brain_median": 77,
+    "tumor_max": 64
+  },
+  "BraTS-MEN-01081-000": {
+    "adjacent": 61,
+    "brain_median": 77,
+    "tumor_max": 62
+  },
+  "BraTS-MEN-01103-000": {
+    "adjacent": 39,
+    "brain_median": 77,
+    "tumor_max": 40
+  },
+  "BraTS-MEN-01108-000": {
+    "adjacent": 63,
+    "brain_median": 77,
+    "tumor_max": 64
+  },
+  "BraTS-MEN-01113-000": {
+    "adjacent": 102,
+    "brain_median": 77,
+    "tumor_max": 103
+  },
+  "BraTS-MEN-01117-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MEN-01129-000": {
+    "adjacent": 53,
+    "brain_median": 77,
+    "tumor_max": 54
+  },
+  "BraTS-MEN-01140-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MEN-01147-000": {
+    "adjacent": 83,
+    "brain_median": 77,
+    "tumor_max": 84
+  },
+  "BraTS-MEN-01165-000": {
+    "adjacent": 70,
+    "brain_median": 77,
+    "tumor_max": 71
+  },
+  "BraTS-MEN-01178-000": {
+    "adjacent": 101,
+    "brain_median": 77,
+    "tumor_max": 102
+  },
+  "BraTS-MEN-01194-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-01198-004": {
+    "adjacent": 109,
+    "brain_median": 77,
+    "tumor_max": 110
+  },
+  "BraTS-MEN-01214-000": {
+    "adjacent": 99,
+    "brain_median": 77,
+    "tumor_max": 100
+  },
+  "BraTS-MEN-01215-000": {
+    "foreground_q25": 51,
+    "foreground_q50": 63,
+    "foreground_q75": 94
+  },
+  "BraTS-MEN-01218-000": {
+    "adjacent": 94,
+    "brain_median": 77,
+    "tumor_max": 95
+  },
+  "BraTS-MEN-01226-000": {
+    "adjacent": 89,
+    "brain_median": 77,
+    "tumor_max": 90
+  },
+  "BraTS-MEN-01240-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MEN-01241-000": {
+    "adjacent": 101,
+    "brain_median": 77,
+    "tumor_max": 102
+  },
+  "BraTS-MEN-01247-000": {
+    "adjacent": 70,
+    "brain_median": 77,
+    "tumor_max": 71
+  },
+  "BraTS-MEN-01252-000": {
+    "adjacent": 91,
+    "brain_median": 77,
+    "tumor_max": 92
+  },
+  "BraTS-MEN-01257-000": {
+    "adjacent": 84,
+    "brain_median": 77,
+    "tumor_max": 85
+  },
+  "BraTS-MEN-01259-000": {
+    "adjacent": 41,
+    "brain_median": 77,
+    "tumor_max": 42
+  },
+  "BraTS-MEN-01266-000": {
+    "adjacent": 91,
+    "brain_median": 77,
+    "tumor_max": 92
+  },
+  "BraTS-MEN-01271-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-01275-000": {
+    "adjacent": 91,
+    "brain_median": 77,
+    "tumor_max": 92
+  },
+  "BraTS-MEN-01282-000": {
+    "adjacent": 65,
+    "brain_median": 77,
+    "tumor_max": 66
+  },
+  "BraTS-MEN-01298-000": {
+    "adjacent": 98,
+    "brain_median": 77,
+    "tumor_max": 99
+  },
+  "BraTS-MEN-01303-000": {
+    "adjacent": 102,
+    "brain_median": 77,
+    "tumor_max": 103
+  },
+  "BraTS-MEN-01308-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MEN-01320-000": {
+    "adjacent": 91,
+    "brain_median": 77,
+    "tumor_max": 92
+  },
+  "BraTS-MEN-01327-000": {
+    "adjacent": 85,
+    "brain_median": 77,
+    "tumor_max": 86
+  },
+  "BraTS-MEN-01330-000": {
+    "adjacent": 108,
+    "brain_median": 77,
+    "tumor_max": 109
+  },
+  "BraTS-MEN-01333-000": {
+    "adjacent": 99,
+    "brain_median": 77,
+    "tumor_max": 100
+  },
+  "BraTS-MEN-01335-000": {
+    "adjacent": 75,
+    "brain_median": 77,
+    "tumor_max": 76
+  },
+  "BraTS-MEN-01338-000": {
+    "adjacent": 94,
+    "brain_median": 77,
+    "tumor_max": 95
+  },
+  "BraTS-MEN-01363-000": {
+    "adjacent": 55,
+    "brain_median": 77,
+    "tumor_max": 56
+  },
+  "BraTS-MEN-01367-000": {
+    "adjacent": 93,
+    "brain_median": 77,
+    "tumor_max": 94
+  },
+  "BraTS-MEN-01368-000": {
+    "adjacent": 111,
+    "brain_median": 77,
+    "tumor_max": 112
+  },
+  "BraTS-MEN-01371-000": {
+    "adjacent": 94,
+    "brain_median": 77,
+    "tumor_max": 95
+  },
+  "BraTS-MEN-01375-000": {
+    "foreground_q25": 107,
+    "foreground_q50": 98,
+    "foreground_q75": 88
+  },
+  "BraTS-MEN-01382-000": {
+    "adjacent": 87,
+    "brain_median": 77,
+    "tumor_max": 88
+  },
+  "BraTS-MEN-01389-000": {
+    "adjacent": 52,
+    "brain_median": 77,
+    "tumor_max": 53
+  },
+  "BraTS-MEN-01403-000": {
+    "adjacent": 85,
+    "brain_median": 77,
+    "tumor_max": 86
+  },
+  "BraTS-MEN-01416-000": {
+    "adjacent": 113,
+    "brain_median": 77,
+    "tumor_max": 114
+  },
+  "BraTS-MET-00003-000": {
+    "adjacent": 83,
+    "brain_median": 77,
+    "tumor_max": 84
+  },
+  "BraTS-MET-00010-000": {
+    "adjacent": 97,
+    "brain_median": 77,
+    "tumor_max": 98
+  },
+  "BraTS-MET-00016-000": {
+    "adjacent": 89,
+    "brain_median": 77,
+    "tumor_max": 90
+  },
+  "BraTS-MET-00017-000": {
+    "adjacent": 72,
+    "brain_median": 77,
+    "tumor_max": 73
+  },
+  "BraTS-MET-00025-000": {
+    "adjacent": 58,
+    "brain_median": 77,
+    "tumor_max": 59
+  },
+  "BraTS-MET-00032-000": {
+    "adjacent": 54,
+    "brain_median": 77,
+    "tumor_max": 55
+  },
+  "BraTS-MET-00089-000": {
+    "adjacent": 90,
+    "brain_median": 77,
+    "tumor_max": 91
+  },
+  "BraTS-MET-00106-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MET-00108-000": {
+    "adjacent": 45,
+    "brain_median": 77,
+    "tumor_max": 46
+  },
+  "BraTS-MET-00109-000": {
+    "adjacent": 73,
+    "brain_median": 77,
+    "tumor_max": 74
+  },
+  "BraTS-MET-00115-000": {
+    "adjacent": 106,
+    "brain_median": 77,
+    "tumor_max": 107
+  },
+  "BraTS-MET-00121-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MET-00133-000": {
+    "adjacent": 39,
+    "brain_median": 77,
+    "tumor_max": 40
+  },
+  "BraTS-MET-00140-000": {
+    "adjacent": 82,
+    "brain_median": 77,
+    "tumor_max": 83
+  },
+  "BraTS-MET-00159-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MET-00164-000": {
+    "adjacent": 41,
+    "brain_median": 77,
+    "tumor_max": 42
+  },
+  "BraTS-MET-00182-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MET-00189-000": {
+    "adjacent": 80,
+    "brain_median": 77,
+    "tumor_max": 81
+  },
+  "BraTS-MET-00193-000": {
+    "adjacent": 110,
+    "brain_median": 77,
+    "tumor_max": 111
+  },
+  "BraTS-MET-00202-000": {
+    "adjacent": 60,
+    "brain_median": 77,
+    "tumor_max": 61
+  },
+  "BraTS-MET-00205-000": {
+    "adjacent": 78,
+    "brain_median": 77,
+    "tumor_max": 79
+  },
+  "BraTS-MET-00212-000": {
+    "adjacent": 66,
+    "brain_median": 77,
+    "tumor_max": 67
+  },
+  "BraTS-MET-00222-000": {
+    "adjacent": 68,
+    "brain_median": 77,
+    "tumor_max": 69
+  },
+  "BraTS-MET-00227-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MET-00237-000": {
+    "adjacent": 68,
+    "brain_median": 77,
+    "tumor_max": 69
+  },
+  "BraTS-MET-00238-000": {
+    "adjacent": 62,
+    "brain_median": 77,
+    "tumor_max": 63
+  },
+  "BraTS-MET-00262-000": {
+    "adjacent": 107,
+    "brain_median": 77,
+    "tumor_max": 108
+  },
+  "BraTS-MET-00263-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 39
+  },
+  "BraTS-MET-00264-000": {
+    "adjacent": 100,
+    "brain_median": 77,
+    "tumor_max": 101
+  },
+  "BraTS-MET-00268-000": {
+    "adjacent": 37,
+    "brain_median": 77,
+    "tumor_max": 38
+  },
+  "BraTS-MET-00269-000": {
+    "foreground_q25": 107,
+    "foreground_q50": 98,
+    "foreground_q75": 66
+  },
+  "BraTS-MET-00271-000": {
+    "adjacent": 75,
+    "brain_median": 77,
+    "tumor_max": 76
+  },
+  "BraTS-MET-00283-000": {
+    "adjacent": 106,
+    "brain_median": 77,
+    "tumor_max": 107
+  },
+  "BraTS-MET-00301-000": {
+    "adjacent": 59,
+    "brain_median": 77,
+    "tumor_max": 60
+  },
+  "BraTS-MET-00304-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MET-00376-000": {
+    "adjacent": 62,
+    "brain_median": 77,
+    "tumor_max": 63
+  },
+  "BraTS-MET-00380-000": {
+    "adjacent": 94,
+    "brain_median": 77,
+    "tumor_max": 95
+  },
+  "BraTS-MET-00404-000": {
+    "adjacent": 81,
+    "brain_median": 77,
+    "tumor_max": 82
+  },
+  "BraTS-MET-00413-000": {
+    "adjacent": 82,
+    "brain_median": 77,
+    "tumor_max": 83
+  },
+  "BraTS-MET-00546-000": {
+    "adjacent": 98,
+    "brain_median": 77,
+    "tumor_max": 99
+  },
+  "BraTS-MET-00547-000": {
+    "adjacent": 56,
+    "brain_median": 77,
+    "tumor_max": 57
+  },
+  "BraTS-MET-00788-000": {
+    "adjacent": 97,
+    "brain_median": 77,
+    "tumor_max": 98
+  },
+  "BraTS-MET-00791-000": {
+    "adjacent": 52,
+    "brain_median": 77,
+    "tumor_max": 53
+  },
+  "BraTS-MET-00793-000": {
+    "adjacent": 91,
+    "brain_median": 77,
+    "tumor_max": 92
+  },
+  "BraTS-MET-00797-000": {
+    "adjacent": 115,
+    "brain_median": 77,
+    "tumor_max": 116
+  },
+  "BraTS-MET-00803-000": {
+    "adjacent": 71,
+    "brain_median": 77,
+    "tumor_max": 72
+  },
+  "BraTS-MET-00805-000": {
+    "adjacent": 38,
+    "brain_median": 77,
+    "tumor_max": 37
+  },
+  "BraTS-MET-00808-000": {
+    "adjacent": 109,
+    "brain_median": 77,
+    "tumor_max": 110
+  }
+}

@@ -1,0 +1,3935 @@
+{
+ "benefit_event": "brain SSIM U > 0.002",
+ "bootstrap": {
+  "draws": 10000,
+  "interval": "percentile95",
+  "patient_mean_estimand": true,
+  "seed": 2027,
+  "unit": "patient"
+ },
+ "completed_utc": "2026-10-26T03:11:13.829560+00:00",
+ "correlation_estimand": "case-level; all repeated slices/seeds retained",
+ "counts": {
+  "additional_severity_rows": 72576,
+  "base_rows": 80640,
+  "family_counts": {
+   "bias": 8064,
+   "misregistration": 24192,
+   "motion": 8064,
+   "noise": 8064,
+   "regional_dropout": 8064,
+   "subject_swap": 24192
+  },
+  "missing_cases": 0,
+  "whole_psnr": "not stored; not imputed"
+ },
+ "derived_rows_sha256": "1c954d12efdd2a60616f149649f191640f980b23056d8a1e29d835ae21cca4a0",
+ "elapsed_seconds": 45.19113543536514,
+ "groups": {
+  "bias": {
+   "benefit_auc": {
+    "H": {
+     "auc": 0.5253280028657668,
+     "ci95": [
+      0.5043311306003883,
+      0.5465556190737245
+     ],
+     "n_negative": 5667,
+     "n_patients": 224,
+     "n_positive": 2397,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "V_raw": {
+     "auc": 0.05769608340052735,
+     "ci95": [
+      0.04946699658917704,
+      0.06649880330853633
+     ],
+     "n_negative": 5667,
+     "n_patients": 224,
+     "n_positive": 2397,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "minus_V": {
+     "auc": 0.9423039165994727,
+     "ci95": [
+      0.9335011966914637,
+      0.950533003410823
+     ],
+     "n_negative": 5667,
+     "n_patients": 224,
+     "n_positive": 2397,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.44074135667054554,
+     "ci95": [
+      0.42193115850553176,
+      0.4601767106044593
+     ],
+     "n_negative": 5667,
+     "n_patients": 224,
+     "n_positive": 2397,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.49019276566150605,
+     "ci95": [
+      0.4704730408563306,
+      0.5095397714521386
+     ],
+     "n_negative": 5667,
+     "n_patients": 224,
+     "n_positive": 2397,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    }
+   },
+   "metrics": {
+    "psnr_brain": {
+     "H": {
+      "ci95": [
+       0.12877077373481072,
+       0.15635949387447612
+      ],
+      "mean": 0.14222152241685185,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.3715277777777778,
+       0.39831659226190474
+      ],
+      "mean": 0.38492063492063494,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       -0.21068029686996062,
+       -0.17162212030840138
+      ],
+      "mean": -0.19134026176945657,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.3174086779741497,
+       0.3497641604031131
+      ],
+      "mean": 0.3335617841863084,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       -0.04461741397147641,
+       -0.015929772840920488
+      ],
+      "mean": -0.029693869382169957,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       -0.24747200237356085,
+       -0.17931124964275774
+      ],
+      "mean": -0.2098418055331696,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.14786907201418095
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.05244927690119025
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.15706330448583872
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.07946967426464108
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.01614155660216359
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.02551385316199079
+       }
+      }
+     }
+    },
+    "ssim_brain": {
+     "H": {
+      "ci95": [
+       0.0073751175054048825,
+       0.008626386953446818
+      ],
+      "mean": 0.00799181210397146,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.31101190476190477,
+       0.3390376984126985
+      ],
+      "mean": 0.3251488095238096,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       -0.016470373900653618,
+       -0.014458170970475444
+      ],
+      "mean": -0.01547137683211838,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.02252490751084347,
+       0.024426874156988354
+      ],
+      "mean": 0.02346318893608984,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.0006025324119373939,
+       0.0018818707424309948
+      ],
+      "mean": 0.0012407381928267562,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       -0.008378102953319519,
+       -0.005648915955355472
+      ],
+      "mean": -0.006968779016228219,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.218818553290404
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.2288561817972678
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.30997089226532454
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.012422952061484607
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.014172036751558892
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.007931781812021617
+       }
+      }
+     }
+    },
+    "ssim_whole": {
+     "H": {
+      "ci95": [
+       0.0015734063738421444,
+       0.002062396495002069
+      ],
+      "mean": 0.001816825593963198,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.31411210317460314,
+       0.34325396825396826
+      ],
+      "mean": 0.32874503968253965,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       -0.004182808980523592,
+       -0.0034128505924069024
+      ],
+      "mean": -0.003796380074238328,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.0053020457788832895,
+       0.005926352205787064
+      ],
+      "mean": 0.005613205668201525,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       -0.0007922837638526959,
+       -0.0004306148686225777
+      ],
+      "mean": -0.0006110110200648134,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       -0.003686388605545382,
+       -0.0029755670418247513
+      ],
+      "mean": -0.0033280715382743345,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.21398880887194843
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.2121925591903227
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.30808998258752623
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.0402098752763853
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.06493606616320423
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.07091049408939297
+       }
+      }
+     }
+    }
+   },
+   "n_patients": 224,
+   "n_rows": 8064
+  },
+  "misregistration": {
+   "benefit_auc": {
+    "H": {
+     "auc": 0.84718245157744,
+     "ci95": [
+      0.8267271492131075,
+      0.866097180899738
+     ],
+     "n_negative": 1907,
+     "n_patients": 224,
+     "n_positive": 22285,
+     "n_rows": 24192,
+     "valid_draws": 10000
+    },
+    "V_raw": {
+     "auc": 0.31145591051896115,
+     "ci95": [
+      0.2901333470688159,
+      0.33287004945643456
+     ],
+     "n_negative": 1907,
+     "n_patients": 224,
+     "n_positive": 22285,
+     "n_rows": 24192,
+     "valid_draws": 10000
+    },
+    "minus_V": {
+     "auc": 0.6885440894810388,
+     "ci95": [
+      0.6671299505435655,
+      0.7098666529311841
+     ],
+     "n_negative": 1907,
+     "n_patients": 224,
+     "n_positive": 22285,
+     "n_rows": 24192,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.5671972665683,
+     "ci95": [
+      0.5380432926091427,
+      0.5974404131245744
+     ],
+     "n_negative": 1907,
+     "n_patients": 224,
+     "n_positive": 22285,
+     "n_rows": 24192,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.3974130828181755,
+     "ci95": [
+      0.36833131604868824,
+      0.42920448521936716
+     ],
+     "n_negative": 1907,
+     "n_patients": 224,
+     "n_positive": 22285,
+     "n_rows": 24192,
+     "valid_draws": 10000
+    }
+   },
+   "metrics": {
+    "psnr_brain": {
+     "H": {
+      "ci95": [
+       1.4590056766747306,
+       1.6067880946780408
+      ],
+      "mean": 1.5316941788404161,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.7984447337962962,
+       0.8337053571428571
+      ],
+      "mean": 0.8161375661375663,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "U": {
+      "ci95": [
+       1.1235697232831625,
+       1.2796065441736983
+      ],
+      "mean": 1.199839084779303,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "V": {
+      "ci95": [
+       0.31722858711596136,
+       0.34618479926035645
+      ],
+      "mean": 0.331855094061113,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.21663710481627202,
+       0.2485777470935238
+      ],
+      "mean": 0.23282121061991784,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.16452327162922784,
+       0.2169500499266655
+      ],
+      "mean": 0.19302147361767333,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.09534678457373817
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.0708602937089327
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.03375113612522424
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.2182862562401362
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.25485921982376536
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.06958063360681287
+       }
+      }
+     }
+    },
+    "ssim_brain": {
+     "H": {
+      "ci95": [
+       0.08619671282198252,
+       0.09229374078160749
+      ],
+      "mean": 0.0892440590106667,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.9160455935846559,
+       0.94088955026455
+      ],
+      "mean": 0.9286954365079365,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "U": {
+      "ci95": [
+       0.06247626264970267,
+       0.06917192564878161
+      ],
+      "mean": 0.06580382210870576,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "V": {
+      "ci95": [
+       0.02256312256172429,
+       0.02433364433181204
+      ],
+      "mean": 0.02344023690196093,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.02117567387897824,
+       0.022956077093405948
+      ],
+      "mean": 0.022055916837285416,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "identity_max_abs_error": 2.7755575615628914e-17,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.020450133708533227,
+       0.02233971872228641
+      ],
+      "mean": 0.021391503843917466,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.2823401785821264
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.2021737357117583
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.15140231880738902
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.1405983859786736
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.06627415122292037
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.2901322565626775
+       }
+      }
+     }
+    },
+    "ssim_whole": {
+     "H": {
+      "ci95": [
+       0.02706072208291792,
+       0.029109795260740198
+      ],
+      "mean": 0.028088974874796686,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.9130704365079364,
+       0.9388640873015871
+      ],
+      "mean": 0.9263806216931216,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "U": {
+      "ci95": [
+       0.02099719758862752,
+       0.02323415270050591
+      ],
+      "mean": 0.022119301063359798,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "V": {
+      "ci95": [
+       0.005688600228599095,
+       0.006253124304174504
+      ],
+      "mean": 0.005969673811436883,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.004970166383956388,
+       0.005504833979746555
+      ],
+      "mean": 0.005232741064615893,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.004588986364797811,
+       0.005169613568655216
+      ],
+      "mean": 0.004872389220434497,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.3229214273666342
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.19152083309204337
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.18233946639560739
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.08472495389192794
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.22432364126665713
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.2207953800847024
+       }
+      }
+     }
+    }
+   },
+   "n_patients": 224,
+   "n_rows": 24192
+  },
+  "motion": {
+   "benefit_auc": {
+    "H": {
+     "auc": 0.5957734394521873,
+     "ci95": [
+      0.5704344535520579,
+      0.6193924000916728
+     ],
+     "n_negative": 3917,
+     "n_patients": 224,
+     "n_positive": 4147,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "V_raw": {
+     "auc": 0.17695817339281286,
+     "ci95": [
+      0.1647616314958213,
+      0.18899494625180535
+     ],
+     "n_negative": 3917,
+     "n_patients": 224,
+     "n_positive": 4147,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "minus_V": {
+     "auc": 0.8230418266071872,
+     "ci95": [
+      0.8110050537481946,
+      0.8352383685041788
+     ],
+     "n_negative": 3917,
+     "n_patients": 224,
+     "n_positive": 4147,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.4844351373714979,
+     "ci95": [
+      0.45921673279414055,
+      0.5106117624784617
+     ],
+     "n_negative": 3917,
+     "n_patients": 224,
+     "n_positive": 4147,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.5337182822811338,
+     "ci95": [
+      0.5086789031691078,
+      0.5582580309170001
+     ],
+     "n_negative": 3917,
+     "n_patients": 224,
+     "n_positive": 4147,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    }
+   },
+   "metrics": {
+    "psnr_brain": {
+     "H": {
+      "ci95": [
+       0.1152012381614116,
+       0.1517728743978505
+      ],
+      "mean": 0.133651660254636,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.38045634920634924,
+       0.4110863095238095
+      ],
+      "mean": 0.3955853174603175,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       -0.22221117494468773,
+       -0.1778860691195255
+      ],
+      "mean": -0.19991012393167237,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.3174086779741497,
+       0.3497641604031131
+      ],
+      "mean": 0.3335617841863084,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       -0.06194167073584238,
+       -0.02588805215565048
+      ],
+      "mean": -0.043473442570988875,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       -0.24342421826765945,
+       -0.1655480782143686
+      ],
+      "mean": -0.20146330928315062,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.006887938983838265
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.02876806725030231
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.02798579779339259
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.0907825372266095
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.06710361324324049
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.021441045191342992
+       }
+      }
+     }
+    },
+    "ssim_brain": {
+     "H": {
+      "ci95": [
+       0.024753084466508445,
+       0.027685392233748187
+      ],
+      "mean": 0.026210339112082006,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.5176091269841269,
+       0.5704365079365078
+      ],
+      "mean": 0.5437748015873016,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       0.0007501390429643869,
+       0.0047330038560862
+      ],
+      "mean": 0.0027471501759921643,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.02252490751084347,
+       0.024426874156988354
+      ],
+      "mean": 0.02346318893608984,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.011845646033994127,
+       0.013434920124055803
+      ],
+      "mean": 0.012662280461443548,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.006809084531543036,
+       0.00957012722257956
+      ],
+      "mean": 0.00824343399915536,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.01728356401274747
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.05434237068993026
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.05611823042098372
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.0419873133675787
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.0727894847846119
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.08811384887529292
+       }
+      }
+     }
+    },
+    "ssim_whole": {
+     "H": {
+      "ci95": [
+       0.00739646778832481,
+       0.009229167337356996
+      ],
+      "mean": 0.008304922312415603,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.6009393601190476,
+       0.6568700396825397
+      ],
+      "mean": 0.6285962301587301,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       0.001633693910773903,
+       0.0037557195997553585
+      ],
+      "mean": 0.0026917166442140777,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.0053020457788832895,
+       0.005926352205787064
+      ],
+      "mean": 0.005613205668201525,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.0004909358692727943,
+       0.0012811848354261823
+      ],
+      "mean": 0.000882077292289248,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       -0.001171707253624318,
+       -5.4439567481825737e-05
+      ],
+      "mean": -0.000612778478423625,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.003807578949602659
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.12975119995661655
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.15204824602661943
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.1530882234208543
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.000497474377412732
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.12734518731437436
+       }
+      }
+     }
+    }
+   },
+   "n_patients": 224,
+   "n_rows": 8064
+  },
+  "noise": {
+   "benefit_auc": {
+    "H": {
+     "auc": 0.6214510539414815,
+     "ci95": [
+      0.5960215623786879,
+      0.6458865529198555
+     ],
+     "n_negative": 5347,
+     "n_patients": 224,
+     "n_positive": 2717,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "V_raw": {
+     "auc": 0.10474780109499036,
+     "ci95": [
+      0.0942947206484894,
+      0.11554235684778297
+     ],
+     "n_negative": 5347,
+     "n_patients": 224,
+     "n_positive": 2717,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "minus_V": {
+     "auc": 0.8952521989050096,
+     "ci95": [
+      0.8844576431522171,
+      0.9057052793515106
+     ],
+     "n_negative": 5347,
+     "n_patients": 224,
+     "n_positive": 2717,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.49899203588926305,
+     "ci95": [
+      0.48141170339554407,
+      0.5163518436661475
+     ],
+     "n_negative": 5347,
+     "n_patients": 224,
+     "n_positive": 2717,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.3126148014575367,
+     "ci95": [
+      0.29311868726930035,
+      0.33266097991053406
+     ],
+     "n_negative": 5347,
+     "n_patients": 224,
+     "n_positive": 2717,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    }
+   },
+   "metrics": {
+    "psnr_brain": {
+     "H": {
+      "ci95": [
+       0.026631185752598863,
+       0.04893799718174965
+      ],
+      "mean": 0.037502304218198716,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.2982390873015874,
+       0.3272569444444445
+      ],
+      "mean": 0.31274801587301587,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       -0.31540860827285355,
+       -0.2760160360879635
+      ],
+      "mean": -0.2960594799681097,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.3174086779741497,
+       0.3497641604031131
+      ],
+      "mean": 0.3335617841863084,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       -0.10352941229132774,
+       -0.07701089588407234
+      ],
+      "mean": -0.08933627150764223,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       -0.34404117490460123,
+       -0.27204327438327547
+      ],
+      "mean": -0.30451088016553973,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.058104155124723215
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.10359997834214507
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.0675486017675459
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.026428378605310353
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.08298763474827708
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.06932260017718465
+       }
+      }
+     }
+    },
+    "ssim_brain": {
+     "H": {
+      "ci95": [
+       0.00922573865338498,
+       0.01052976279168336
+      ],
+      "mean": 0.009865369276666829,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.349702380952381,
+       0.3836805555555555
+      ],
+      "mean": 0.36656746031746035,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       -0.014867069868224812,
+       -0.01228707111050603
+      ],
+      "mean": -0.013597819659423012,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.02252490751084347,
+       0.024426874156988354
+      ],
+      "mean": 0.02346318893608984,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.0005405977042445476,
+       0.0017034233442601487
+      ],
+      "mean": 0.001139627504180688,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       -0.007686002335028516,
+       -0.004931697564292419
+      ],
+      "mean": -0.006243388469488119,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.08804964958113215
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.03030377698120877
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.07247721171792856
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.07215913894152971
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.43734672455137313
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.38877674144591784
+       }
+      }
+     }
+    },
+    "ssim_whole": {
+     "H": {
+      "ci95": [
+       0.0022652121985849375,
+       0.003084668271114036
+      ],
+      "mean": 0.0026846688046588993,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.36755642361111107,
+       0.4036458333333333
+      ],
+      "mean": 0.3852926587301587,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       -0.0034519425163970067,
+       -0.0024037086453942633
+      ],
+      "mean": -0.0029285368635426257,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.0053020457788832895,
+       0.005926352205787064
+      ],
+      "mean": 0.005613205668201525,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       -0.0007789613940856346,
+       -0.0002464007315469301
+      ],
+      "mean": -0.0004903914444079281,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       -0.003245634211487484,
+       -0.002403584118750667
+      ],
+      "mean": -0.0028064233308185186,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.13446926730193276
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.017555803233605265
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.10554354099892187
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.054038933604314054
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": -0.3539524737031401
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.3252840377009426
+       }
+      }
+     }
+    }
+   },
+   "n_patients": 224,
+   "n_rows": 8064
+  },
+  "overall": {
+   "benefit_auc": {
+    "H": {
+     "auc": 0.8630504967375436,
+     "ci95": [
+      0.8522520446179763,
+      0.8734184078105464
+     ],
+     "n_negative": 21575,
+     "n_patients": 224,
+     "n_positive": 59065,
+     "n_rows": 80640,
+     "valid_draws": 10000
+    },
+    "V_raw": {
+     "auc": 0.2975274454101718,
+     "ci95": [
+      0.2897012711347277,
+      0.30532831843289526
+     ],
+     "n_negative": 21575,
+     "n_patients": 224,
+     "n_positive": 59065,
+     "n_rows": 80640,
+     "valid_draws": 10000
+    },
+    "minus_V": {
+     "auc": 0.7024725545898283,
+     "ci95": [
+      0.6946716815671048,
+      0.7102987288652723
+     ],
+     "n_negative": 21575,
+     "n_patients": 224,
+     "n_positive": 59065,
+     "n_rows": 80640,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.7103795506237163,
+     "ci95": [
+      0.6955603313856671,
+      0.7256107508462804
+     ],
+     "n_negative": 21575,
+     "n_patients": 224,
+     "n_positive": 59065,
+     "n_rows": 80640,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.35139387004065575,
+     "ci95": [
+      0.3407649236590479,
+      0.3621797739204462
+     ],
+     "n_negative": 21575,
+     "n_patients": 224,
+     "n_positive": 59065,
+     "n_rows": 80640,
+     "valid_draws": 10000
+    }
+   },
+   "metrics": {
+    "psnr_brain": {
+     "H": {
+      "ci95": [
+       1.2186296975601378,
+       1.3504713069177314
+      ],
+      "mean": 1.2837660986358108,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.6622392733134921,
+       0.6886904761904761
+      ],
+      "mean": 0.6754588293650795,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "U": {
+      "ci95": [
+       0.8818517554168118,
+       1.0216293458776669
+      ],
+      "mean": 0.95122832852462,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "V": {
+      "ci95": [
+       0.317632728368768,
+       0.3474452599600211
+      ],
+      "mean": 0.33253777011119123,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.13201613297033388,
+       0.15957708006125235
+      ],
+      "mean": 0.14630573985060133,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "identity_max_abs_error": 1.7763568394002505e-15,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.033601575806282445,
+       0.08657700665098557
+      ],
+      "mean": 0.06320207101254453,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.3557225699221042
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.30671604900965416
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.04338211385045545
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": -0.2512299027279426
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": -0.24504315770119023
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.02047545715185729
+       }
+      }
+     }
+    },
+    "ssim_brain": {
+     "H": {
+      "ci95": [
+       0.06303192075795543,
+       0.06774146184638079
+      ],
+      "mean": 0.06536908687204508,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.7354036458333334,
+       0.759251922123016
+      ],
+      "mean": 0.7474826388888889,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "U": {
+      "ci95": [
+       0.039340429161407495,
+       0.044594574383487136
+      ],
+      "mean": 0.04191966915643259,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "V": {
+      "ci95": [
+       0.022550766193455873,
+       0.024371908002791612
+      ],
+      "mean": 0.023449417715612493,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.015412752161565969,
+       0.01682965963913942
+      ],
+      "mean": 0.01612253245258451,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "identity_max_abs_error": 5.551115123125783e-17,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.012291971791585372,
+       0.014154692710237417
+      ],
+      "mean": 0.013256703455687987,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.49418560286032004
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.4290421123262763
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.12167455331990606
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": -0.19442670078363825
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": -0.24848329529175933
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.1036892390367687
+       }
+      }
+     }
+    },
+    "ssim_whole": {
+     "H": {
+      "ci95": [
+       0.019174542907951304,
+       0.020894850351881242
+      ],
+      "mean": 0.020030974447393046,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.7399795386904763,
+       0.7669397941468256
+      ],
+      "mean": 0.7538566468253968,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "U": {
+      "ci95": [
+       0.013257207096045566,
+       0.015149160635042699
+      ],
+      "mean": 0.014203887893250307,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "V": {
+      "ci95": [
+       0.005536050271179281,
+       0.006121363325063611
+      ],
+      "mean": 0.005827086554142741,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.0031799649786195226,
+       0.0036203639728760737
+      ],
+      "mean": 0.0033982614620478627,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.0020278590531699484,
+       0.002572102848303992
+      ],
+      "mean": 0.002302584700486713,
+      "n_patients": 224,
+      "n_rows": 80640
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.5384156550245981
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.4467776477036346
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.14840731096030113
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": -0.2834345182579799
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": -0.29654300740456824
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 80640,
+        "rho": 0.05136794626807535
+       }
+      }
+     }
+    }
+   },
+   "n_patients": 224,
+   "n_rows": 80640
+  },
+  "regional_dropout": {
+   "benefit_auc": {
+    "H": {
+     "auc": 0.8393782178314086,
+     "ci95": [
+      0.8252745265941791,
+      0.8527079781064265
+     ],
+     "n_negative": 2669,
+     "n_patients": 224,
+     "n_positive": 5395,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "V_raw": {
+     "auc": 0.24167361436407647,
+     "ci95": [
+      0.22696262815877838,
+      0.25681971221863065
+     ],
+     "n_negative": 2669,
+     "n_patients": 224,
+     "n_positive": 5395,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "minus_V": {
+     "auc": 0.7583263856359235,
+     "ci95": [
+      0.7431802877813694,
+      0.7730373718412217
+     ],
+     "n_negative": 2669,
+     "n_patients": 224,
+     "n_positive": 5395,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.5845645486519963,
+     "ci95": [
+      0.5625254274051995,
+      0.6073549704534509
+     ],
+     "n_negative": 2669,
+     "n_patients": 224,
+     "n_positive": 5395,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.5518466406768961,
+     "ci95": [
+      0.5308214234784154,
+      0.573994173111612
+     ],
+     "n_negative": 2669,
+     "n_patients": 224,
+     "n_positive": 5395,
+     "n_rows": 8064,
+     "valid_draws": 10000
+    }
+   },
+   "metrics": {
+    "psnr_brain": {
+     "H": {
+      "ci95": [
+       2.704299172109073,
+       2.9885599044294326
+      ],
+      "mean": 2.8473238609852864,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.7385912698412699,
+       0.7719494047619048
+      ],
+      "mean": 0.755704365079365,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       2.371564568969474,
+       2.655906927538072
+      ],
+      "mean": 2.5137620767989772,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.3174086779741497,
+       0.3497641604031131
+      ],
+      "mean": 0.3335617841863084,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.17578107773049118,
+       0.21409008000472815
+      ],
+      "mean": 0.19518537003383488,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 1.7763568394002505e-15,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.08964849168105517,
+       0.15209832681493266
+      ],
+      "mean": 0.12338997005167698,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.31059691505148906
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.2507317292140457
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.14017596252874567
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.21351401411382231
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.1982476711161746
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.0595613428089447
+       }
+      }
+     }
+    },
+    "ssim_brain": {
+     "H": {
+      "ci95": [
+       0.05707131233598539,
+       0.06221309622944346
+      ],
+      "mean": 0.059630466745660825,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.6684027777777778,
+       0.7007688492063492
+      ],
+      "mean": 0.6850198412698412,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       0.033443046126379834,
+       0.03893033682086024
+      ],
+      "mean": 0.03616727780957098,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.02252490751084347,
+       0.024426874156988354
+      ],
+      "mean": 0.02346318893608984,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.012864421980345478,
+       0.014671607224474989
+      ],
+      "mean": 0.01377052739273563,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 2.7755575615628914e-17,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.007840632513914472,
+       0.010508496020411892
+      ],
+      "mean": 0.009217971262172648,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.42114076209212575
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.21808952103336116
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.29237805535932476
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.3495616672122108
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.19840926917137439
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.24890284935542314
+       }
+      }
+     }
+    },
+    "ssim_whole": {
+     "H": {
+      "ci95": [
+       0.014087217509105692,
+       0.015553339415828402
+      ],
+      "mean": 0.014818986613892112,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.6742311507936508,
+       0.7053571428571429
+      ],
+      "mean": 0.6903521825396826,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "U": {
+      "ci95": [
+       0.008498309373562893,
+       0.009903091576815645
+      ],
+      "mean": 0.009205780945690587,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "V": {
+      "ci95": [
+       0.0053020457788832895,
+       0.005926352205787064
+      ],
+      "mean": 0.005613205668201525,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.0025923108400169956,
+       0.003139515172785438
+      ],
+      "mean": 0.0028671357192267236,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.0006149440339874614,
+       0.0014108793899197819
+      ],
+      "mean": 0.0010169255178299674,
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.47003865339832585
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.2706651565510701
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.28189474860919
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.29422843091353584
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.19162606180019198
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 8064,
+        "rho": 0.1603016082269166
+       }
+      }
+     }
+    }
+   },
+   "n_patients": 224,
+   "n_rows": 8064
+  },
+  "subject_swap": {
+   "benefit_auc": {
+    "H": {
+     "auc": 0.8541553375785575,
+     "ci95": [
+      0.8308459139433054,
+      0.876083864178255
+     ],
+     "n_negative": 2068,
+     "n_patients": 224,
+     "n_positive": 22124,
+     "n_rows": 24192,
+     "valid_draws": 10000
+    },
+    "V_raw": {
+     "auc": 0.3362981010495792,
+     "ci95": [
+      0.3170500286608543,
+      0.35512935149235264
+     ],
+     "n_negative": 2068,
+     "n_patients": 224,
+     "n_positive": 22124,
+     "n_rows": 24192,
+     "valid_draws": 10000
+    },
+    "minus_V": {
+     "auc": 0.6637018989504209,
+     "ci95": [
+      0.6448706485076473,
+      0.6829499713391457
+     ],
+     "n_negative": 2068,
+     "n_patients": 224,
+     "n_positive": 22124,
+     "n_rows": 24192,
+     "valid_draws": 10000
+    },
+    "relational": {
+     "auc": 0.6982387296920085,
+     "ci95": [
+      0.6663024508687296,
+      0.7279660450214473
+     ],
+     "n_negative": 2068,
+     "n_patients": 224,
+     "n_positive": 22124,
+     "n_rows": 24192,
+     "valid_draws": 10000
+    },
+    "unary": {
+     "auc": 0.4330371661991651,
+     "ci95": [
+      0.38645313790182795,
+      0.4811729225740589
+     ],
+     "n_negative": 2068,
+     "n_patients": 224,
+     "n_positive": 22124,
+     "n_rows": 24192,
+     "valid_draws": 10000
+    }
+   },
+   "metrics": {
+    "psnr_brain": {
+     "H": {
+      "ci95": [
+       1.5670752769048761,
+       1.8286768650058605
+      ],
+      "mean": 1.6939597006539633,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.7978257275132277,
+       0.8400297619047619
+      ],
+      "mean": 0.8190724206349207,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "U": {
+      "ci95": [
+       1.23185066066397,
+       1.499394293001418
+      ],
+      "mean": 1.3621046065928506,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "V": {
+      "ci95": [
+       0.31722858711596136,
+       0.34618479926035645
+      ],
+      "mean": 0.331855094061113,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.2272027415800386,
+       0.26015278518089213
+      ],
+      "mean": 0.2439706600244087,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.18765729157643407,
+       0.23794874762225424
+      ],
+      "mean": 0.21512743806753612,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.2632492329825383
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.2619490952582937
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.0036622355943949623
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.09007528130163509
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.08406113888887562
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.013144931029524711
+       }
+      }
+     }
+    },
+    "ssim_brain": {
+     "H": {
+      "ci95": [
+       0.08992824049043369,
+       0.09822342046693207
+      ],
+      "mean": 0.09408690148335655,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.9070756861772485,
+       0.9373770254629629
+      ],
+      "mean": 0.9227430555555555,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "U": {
+      "ci95": [
+       0.06634686879595442,
+       0.07495958520857074
+      ],
+      "mean": 0.07064666458139564,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "V": {
+      "ci95": [
+       0.02256312256172429,
+       0.02433364433181204
+      ],
+      "mean": 0.02344023690196093,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.02116941308759708,
+       0.02299763717974073
+      ],
+      "mean": 0.022081466820934075,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "identity_max_abs_error": 5.551115123125783e-17,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.02037406133925438,
+       0.022381791324187696
+      ],
+      "mean": 0.021381095083171934,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.33511854969225774
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.3394655390894172
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.06613637454294288
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.09689018415110778
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.0728134197260729
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.06882662670592334
+       }
+      }
+     }
+    },
+    "ssim_whole": {
+     "H": {
+      "ci95": [
+       0.0279517144636295,
+       0.031012300105716296
+      ],
+      "mean": 0.0294724721748702,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "H_gt_V": {
+      "ci95": [
+       0.8912450396825395,
+       0.9250165343915343
+      ],
+      "mean": 0.9088128306878307,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "U": {
+      "ci95": [
+       0.021915089233733955,
+       0.025109821560011115
+      ],
+      "mean": 0.023502798363433323,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "V": {
+      "ci95": [
+       0.005688600228599095,
+       0.006253124304174504
+      ],
+      "mean": 0.005969673811436883,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "headroom_only_repair_can_reach": {
+      "ci95": [
+       0.004941958470540622,
+       0.005487574201912585
+      ],
+      "mean": 0.005212193626529238,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "identity_max_abs_error": 0.0,
+     "repair_minus_any_single_deletion_oracle": {
+      "ci95": [
+       0.004397972786852588,
+       0.005027424642538218
+      ],
+      "mean": 0.004713009057750047,
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "spearman": {
+      "relational": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.4457854819197917
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.40660489792036725
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": 0.09829129472150012
+       }
+      },
+      "unary": {
+       "H": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.20928592911240257
+       },
+       "U": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.1600148925765735
+       },
+       "V": {
+        "ci_status": "point_only; means and AUROCs have patient-bootstrap CIs",
+        "n_patients": 224,
+        "n_rows": 24192,
+        "rho": -0.10207136827998926
+       }
+      }
+     }
+    }
+   },
+   "n_patients": 224,
+   "n_rows": 24192
+  }
+ },
+ "identity_max_abs_error": 1.7763568394002505e-15,
+ "model": "mria",
+ "severity": {
+  "bias_0.25": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      0.007647588701712353,
+      0.013528397595194414
+     ],
+     "mean": 0.010568365724044614,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.33898470694356875,
+      -0.3068577470883938
+     ],
+     "mean": -0.3229934184622638,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.0005265765004350657,
+      0.0007681355139487424
+     ],
+     "mean": 0.0006469251721444204,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.0237653420166848,
+      -0.02188078166458581
+     ],
+     "mean": -0.022816263763945417,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.00010700353305530651,
+      0.00017574563775435108
+     ],
+     "mean": 0.00014129475623927683,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.005782029505515585,
+      -0.005160845846099115
+     ],
+     "mean": -0.005471910911962248,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "bias_0.5": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      0.032585658073464856,
+      0.04440446443360844
+     ],
+     "mean": 0.038376945058871854,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.3113846512262748,
+      -0.27872383074563406
+     ],
+     "mean": -0.2951848391274365,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.0020553601478614345,
+      0.0025789302994202352
+     ],
+     "mean": 0.0023132318067895404,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.022105732182847834,
+      -0.020206037047230424
+     ],
+     "mean": -0.021149957129300297,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.0004269269787188109,
+      0.0005858138706735207
+     ],
+     "mean": 0.0005068368859706114,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.005423863517966905,
+      -0.004793855321451968
+     ],
+     "mean": -0.005106368782230913,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "bias_0.75": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      0.07128655934380314,
+      0.08953032619140512
+     ],
+     "mean": 0.08016344951695954,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.27038673857321394,
+      -0.23594184943046945
+     ],
+     "mean": -0.25339833466934886,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.0043268635591855896,
+      0.005165021143419952
+     ],
+     "mean": 0.004742545802658512,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.01966978122217736,
+      -0.017766784293348922
+     ],
+     "mean": -0.018720643133431327,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.0009115664935935935,
+      0.0011919041971848647
+     ],
+     "mean": 0.0010515844079988267,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.0048995716334227345,
+      -0.0042300113432844665
+     ],
+     "mean": -0.004561621260202699,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "bias_1.0": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      0.12877077373481072,
+      0.15635949387447612
+     ],
+     "mean": 0.14222152241685185,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.21068029686996062,
+      -0.17162212030840138
+     ],
+     "mean": -0.19134026176945657,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.0073751175054048825,
+      0.008626386953446818
+     ],
+     "mean": 0.00799181210397146,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.016470373900653618,
+      -0.014458170970475444
+     ],
+     "mean": -0.01547137683211838,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.0015734063738421444,
+      0.002062396495002069
+     ],
+     "mean": 0.001816825593963198,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.004182808980523592,
+      -0.0034128505924069024
+     ],
+     "mean": -0.003796380074238328,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "misregistration_1.0": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      1.4590056766747306,
+      1.6067880946780408
+     ],
+     "mean": 1.5316941788404161,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "U": {
+     "ci95": [
+      1.1235697232831625,
+      1.2796065441736983
+     ],
+     "mean": 1.199839084779303,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "V": {
+     "ci95": [
+      0.31722858711596136,
+      0.34618479926035645
+     ],
+     "mean": 0.331855094061113,
+     "n_patients": 224,
+     "n_rows": 24192
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.08619671282198252,
+      0.09229374078160749
+     ],
+     "mean": 0.0892440590106667,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "U": {
+     "ci95": [
+      0.06247626264970267,
+      0.06917192564878161
+     ],
+     "mean": 0.06580382210870576,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "V": {
+     "ci95": [
+      0.02256312256172429,
+      0.02433364433181204
+     ],
+     "mean": 0.02344023690196093,
+     "n_patients": 224,
+     "n_rows": 24192
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.02706072208291792,
+      0.029109795260740198
+     ],
+     "mean": 0.028088974874796686,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "U": {
+     "ci95": [
+      0.02099719758862752,
+      0.02323415270050591
+     ],
+     "mean": 0.022119301063359798,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "V": {
+     "ci95": [
+      0.005688600228599095,
+      0.006253124304174504
+     ],
+     "mean": 0.005969673811436883,
+     "n_patients": 224,
+     "n_rows": 24192
+    }
+   }
+  },
+  "motion_0.25": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      -0.03383789081235552,
+      -0.01844745818234691
+     ],
+     "mean": -0.026052186081865564,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.3753824399198734,
+      -0.3438580006265289
+     ],
+     "mean": -0.35961397026817404,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.002235850392100581,
+      0.0027210030630679294
+     ],
+     "mean": 0.0024782815987057644,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.022078672596123554,
+      -0.019908898237979717
+     ],
+     "mean": -0.02098490733738408,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.0006080779561708083,
+      0.0007907695041885669
+     ],
+     "mean": 0.0006986557946206129,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.005281004770374826,
+      -0.004548923942723932
+     ],
+     "mean": -0.004914549873580912,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "motion_0.5": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      -0.01940485606897071,
+      0.005394578358322184
+     ],
+     "mean": -0.006876696399361232,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.35781923405632854,
+      -0.3231017630695457
+     ],
+     "mean": -0.34043848058566967,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.0073899964620342306,
+      0.00858438036529185
+     ],
+     "mean": 0.007981347785269058,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.016813421738228987,
+      -0.014165896529073647
+     ],
+     "mean": -0.015481841150820781,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.002298039185936593,
+      0.0028513505963596165
+     ],
+     "mean": 0.002571621917771863,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.0035439811309102886,
+      -0.0025401660591478784
+     ],
+     "mean": -0.0030415837504296625,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "motion_0.75": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      0.021777085203328602,
+      0.0513077675986331
+     ],
+     "mean": 0.03678475018852736,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.31579905580690537,
+      -0.27818973404390773
+     ],
+     "mean": -0.2967770339977811,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.013642101346144853,
+      0.015538193037114862
+     ],
+     "mean": 0.014581961750669324,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.010497468609726356,
+      -0.007320141084331275
+     ],
+     "mean": -0.008881227185420512,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.004273026568969484,
+      0.005285740695975488
+     ],
+     "mean": 0.0047737927258569455,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.001532922130462686,
+      -0.00014701906264190406
+     ],
+     "mean": -0.00083941294234458,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "motion_1.0": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      0.1152012381614116,
+      0.1517728743978505
+     ],
+     "mean": 0.133651660254636,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.22221117494468773,
+      -0.1778860691195255
+     ],
+     "mean": -0.19991012393167237,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.024753084466508445,
+      0.027685392233748187
+     ],
+     "mean": 0.026210339112082006,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      0.0007501390429643869,
+      0.0047330038560862
+     ],
+     "mean": 0.0027471501759921643,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.00739646778832481,
+      0.009229167337356996
+     ],
+     "mean": 0.008304922312415603,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      0.001633693910773903,
+      0.0037557195997553585
+     ],
+     "mean": 0.0026917166442140777,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "noise_0.25": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      0.0013166755929171008,
+      0.008329269791094695
+     ],
+     "mean": 0.004692504205705168,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.3461080196147401,
+      -0.31175073595674857
+     ],
+     "mean": -0.3288692799806032,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.001614654736522402,
+      0.0020874792475564347
+     ],
+     "mean": 0.0018449638706097024,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.022695180220206636,
+      -0.020549726027568174
+     ],
+     "mean": -0.021618225065480137,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.0002739097526057556,
+      0.0004476063621473512
+     ],
+     "mean": 0.000365020426818774,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.005568943071631173,
+      -0.004927206647544426
+     ],
+     "mean": -0.005248185241382751,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "noise_0.5": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      0.005970433129026343,
+      0.017479906989932674
+     ],
+     "mean": 0.01147803596061851,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.3399893155055696,
+      -0.30418529382201537
+     ],
+     "mean": -0.3220837482256899,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.003578445081532523,
+      0.004344250156706693
+     ],
+     "mean": 0.003950601125282355,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.020656203022963043,
+      -0.018372538456264104
+     ],
+     "mean": -0.019512587810807485,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.0007461647670562393,
+      0.0011080562896451454
+     ],
+     "mean": 0.0009339858298031003,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.005037289971499161,
+      -0.004315708010551137
+     ],
+     "mean": -0.0046792198383984246,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "noise_0.75": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      0.014436009938056691,
+      0.031148230576934565
+     ],
+     "mean": 0.022442975151131892,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.32963287389712126,
+      -0.2923479691712513
+     ],
+     "mean": -0.3111188090351765,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.0061814935593479305,
+      0.007231906900659565
+     ],
+     "mean": 0.006695550245739245,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.017988992311594003,
+      -0.015538469906681573
+     ],
+     "mean": -0.016767638690350594,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.001440004933082161,
+      0.0020266147976200377
+     ],
+     "mean": 0.0017429948474917962,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.004295938902390531,
+      -0.0034357626712947825
+     ],
+     "mean": -0.003870210820709729,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "noise_1.0": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      0.026631185752598863,
+      0.04893799718174965
+     ],
+     "mean": 0.037502304218198716,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.31540860827285355,
+      -0.2760160360879635
+     ],
+     "mean": -0.2960594799681097,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.00922573865338498,
+      0.01052976279168336
+     ],
+     "mean": 0.009865369276666829,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.014867069868224812,
+      -0.01228707111050603
+     ],
+     "mean": -0.013597819659423012,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.0022652121985849375,
+      0.003084668271114036
+     ],
+     "mean": 0.0026846688046588993,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      -0.0034519425163970067,
+      -0.0024037086453942633
+     ],
+     "mean": -0.0029285368635426257,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "regional_dropout_1.0": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      2.704299172109073,
+      2.9885599044294326
+     ],
+     "mean": 2.8473238609852864,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      2.371564568969474,
+      2.655906927538072
+     ],
+     "mean": 2.5137620767989772,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.3174086779741497,
+      0.3497641604031131
+     ],
+     "mean": 0.3335617841863084,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.05707131233598539,
+      0.06221309622944346
+     ],
+     "mean": 0.059630466745660825,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      0.033443046126379834,
+      0.03893033682086024
+     ],
+     "mean": 0.03616727780957098,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.02252490751084347,
+      0.024426874156988354
+     ],
+     "mean": 0.02346318893608984,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.014087217509105692,
+      0.015553339415828402
+     ],
+     "mean": 0.014818986613892112,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "U": {
+     "ci95": [
+      0.008498309373562893,
+      0.009903091576815645
+     ],
+     "mean": 0.009205780945690587,
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "V": {
+     "ci95": [
+      0.0053020457788832895,
+      0.005926352205787064
+     ],
+     "mean": 0.005613205668201525,
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   }
+  },
+  "subject_swap_1.0": {
+   "psnr_brain": {
+    "H": {
+     "ci95": [
+      1.5670752769048761,
+      1.8286768650058605
+     ],
+     "mean": 1.6939597006539633,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "U": {
+     "ci95": [
+      1.23185066066397,
+      1.499394293001418
+     ],
+     "mean": 1.3621046065928506,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "V": {
+     "ci95": [
+      0.31722858711596136,
+      0.34618479926035645
+     ],
+     "mean": 0.331855094061113,
+     "n_patients": 224,
+     "n_rows": 24192
+    }
+   },
+   "ssim_brain": {
+    "H": {
+     "ci95": [
+      0.08992824049043369,
+      0.09822342046693207
+     ],
+     "mean": 0.09408690148335655,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "U": {
+     "ci95": [
+      0.06634686879595442,
+      0.07495958520857074
+     ],
+     "mean": 0.07064666458139564,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "V": {
+     "ci95": [
+      0.02256312256172429,
+      0.02433364433181204
+     ],
+     "mean": 0.02344023690196093,
+     "n_patients": 224,
+     "n_rows": 24192
+    }
+   },
+   "ssim_whole": {
+    "H": {
+     "ci95": [
+      0.0279517144636295,
+      0.031012300105716296
+     ],
+     "mean": 0.0294724721748702,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "U": {
+     "ci95": [
+      0.021915089233733955,
+      0.025109821560011115
+     ],
+     "mean": 0.023502798363433323,
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "V": {
+     "ci95": [
+      0.005688600228599095,
+      0.006253124304174504
+     ],
+     "mean": 0.005969673811436883,
+     "n_patients": 224,
+     "n_rows": 24192
+    }
+   }
+  }
+ },
+ "sources_sha256": {
+  "<server_path>": "8915c51a28ed77063ff22a9497fd179412a101fc5cbfef61b9cbd6e80bbf4cee"
+ },
+ "statistics_self_test": {
+  "auc_matches_sklearn": true,
+  "bootstrap_draws": 10000,
+  "patient_mean_matches_balanced_mean": true,
+  "seed": 2027
+ },
+ "status": "COMPLETE",
+ "updated_utc": "2026-10-26T03:11:10.529497+00:00"
+}

@@ -1,0 +1,10 @@
+torch>=2.0
+numpy>=1.24
+scipy>=1.10
+PyYAML>=6
+scikit-learn>=1.6.1
+rasterio==1.4.3
+affine==2.4.0
+s2cloudless==1.7.3
+lightgbm==3.3.5
+pytest>=7

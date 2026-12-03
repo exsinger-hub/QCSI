@@ -1,0 +1,2440 @@
+{
+ "classification": {
+  "bias": {
+   "both": {
+    "auc": 0.519410728680749,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.469647306420141,
+     0.5688071389227114
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   },
+   "c": {
+    "auc": 0.5192273454901106,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.46912238642985016,
+     0.5685819665146536
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   },
+   "u": {
+    "auc": 0.450455592614242,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.39208302185408495,
+     0.5130386656371754
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   }
+  },
+  "misregistration": {
+   "both": {
+    "auc": 0.7972113461315162,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.7592138982778356,
+     0.840027794295023
+    ],
+    "n_cases": 2592,
+    "n_patients": 24,
+    "n_source_rows": 7776
+   },
+   "c": {
+    "auc": 0.7774760298987108,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.7381917054072688,
+     0.8227349078194243
+    ],
+    "n_cases": 2592,
+    "n_patients": 24,
+    "n_source_rows": 7776
+   },
+   "u": {
+    "auc": 0.6146403059480715,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.6007453029715031,
+     0.6334815901258436
+    ],
+    "n_cases": 2592,
+    "n_patients": 24,
+    "n_source_rows": 7776
+   }
+  },
+  "motion": {
+   "both": {
+    "auc": 0.623617457473727,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.5805030570628839,
+     0.6646055965823986
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   },
+   "c": {
+    "auc": 0.623607853277432,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.5805367788344052,
+     0.6645797701153827
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   },
+   "u": {
+    "auc": 0.49181833293315846,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.44696306398100955,
+     0.5433462593960466
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   }
+  },
+  "noise": {
+   "both": {
+    "auc": 0.5208951931852753,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.46271648658845677,
+     0.5769055316493695
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   },
+   "c": {
+    "auc": 0.5271303620322483,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.4692242245675109,
+     0.5825366050610971
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   },
+   "u": {
+    "auc": 0.47502547916032856,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.4252251429786323,
+     0.530270708293992
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   }
+  },
+  "overall": {
+   "both": {
+    "auc": 0.6927451202846353,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.672737853105887,
+     0.7129204275242345
+    ],
+    "n_cases": 8640,
+    "n_patients": 24,
+    "n_source_rows": 25920
+   },
+   "c": {
+    "auc": 0.6886469139776498,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.6678927352064842,
+     0.7098134906161467
+    ],
+    "n_cases": 8640,
+    "n_patients": 24,
+    "n_source_rows": 25920
+   },
+   "u": {
+    "auc": 0.529936634724621,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.507081221295048,
+     0.5524504853865998
+    ],
+    "n_cases": 8640,
+    "n_patients": 24,
+    "n_source_rows": 25920
+   }
+  },
+  "regional_dropout": {
+   "both": {
+    "auc": 0.60217049631756,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.5754197235316318,
+     0.6314645476529545
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   },
+   "c": {
+    "auc": 0.5981899541481029,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.5718715565616688,
+     0.6267651043738801
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   },
+   "u": {
+    "auc": 0.5566004650135736,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.5264477411471398,
+     0.5949702175896915
+    ],
+    "n_cases": 864,
+    "n_patients": 24,
+    "n_source_rows": 2592
+   }
+  },
+  "subject_swap": {
+   "both": {
+    "auc": 0.824008983814108,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.778692043993324,
+     0.8703750479555099
+    ],
+    "n_cases": 2592,
+    "n_patients": 24,
+    "n_source_rows": 7776
+   },
+   "c": {
+    "auc": 0.8244945933729911,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.7791230434272466,
+     0.8708522596804417
+    ],
+    "n_cases": 2592,
+    "n_patients": 24,
+    "n_source_rows": 7776
+   },
+   "u": {
+    "auc": 0.48889232422350176,
+    "bootstrap_valid": 2000,
+    "ci": [
+     0.46925560816223694,
+     0.5017948998801622
+    ],
+    "n_cases": 2592,
+    "n_patients": 24,
+    "n_source_rows": 7776
+   }
+  }
+ },
+ "metadata": {
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 2027,
+  "cases": 8640,
+  "clean_source_rows": 17280,
+  "cv": "5-fold patient-grouped outer OOF; seeds pooled within patient; threshold selected in nested 5-fold inner CV",
+  "delta": 0.002,
+  "designated_source_rows": 8640,
+  "family_case_counts": {
+   "bias": 864,
+   "misregistration": 2592,
+   "motion": 864,
+   "noise": 864,
+   "regional_dropout": 864,
+   "subject_swap": 2592
+  },
+  "family_source_counts": {
+   "bias": 2592,
+   "misregistration": 7776,
+   "motion": 2592,
+   "noise": 2592,
+   "regional_dropout": 2592,
+   "subject_swap": 7776
+  },
+  "fold_patients": {
+   "0": [
+    "BraTS-MEN-00512-000",
+    "BraTS-MEN-00835-000",
+    "BraTS-MEN-00985-000",
+    "BraTS-MEN-01034-000",
+    "BraTS-MET-00004-000"
+   ],
+   "1": [
+    "BraTS-MEN-00200-000",
+    "BraTS-MEN-00616-000",
+    "BraTS-MET-00151-000",
+    "BraTS-MET-00303-000",
+    "BraTS-MET-00348-000"
+   ],
+   "2": [
+    "BraTS-MEN-00025-000",
+    "BraTS-MEN-00705-000",
+    "BraTS-MET-00021-000",
+    "BraTS-MET-00540-000",
+    "BraTS-MET-00799-000"
+   ],
+   "3": [
+    "BraTS-MEN-00590-000",
+    "BraTS-MEN-01031-000",
+    "BraTS-MEN-01365-000",
+    "BraTS-MET-00215-000",
+    "BraTS-MET-00539-000"
+   ],
+   "4": [
+    "BraTS-MEN-00989-000",
+    "BraTS-MET-00173-000",
+    "BraTS-MET-00296-000",
+    "BraTS-MET-00551-000"
+   ]
+  },
+  "fold_sizes": {
+   "0": 5,
+   "1": 5,
+   "2": 5,
+   "3": 5,
+   "4": 4
+  },
+  "full_lattice_oracle_definition": "keep unless one of all seven nonempty retained subsets has gain > 0.002; otherwise choose the highest-gain subset",
+  "full_lattice_subsets_per_case": {
+   "7": 8640
+  },
+  "harmful_definition": "selected action gain < -0.002 versus keep-all",
+  "input_sha256": {
+   "<server_path>": "162a70d6a9e8c8e4d411a92e13981937ba04f6c4761ca0e7faf6567703ff1925"
+  },
+  "join": {
+   "expected_case_source_pairs": 25920,
+   "joined_case_rows": 8640,
+   "joined_case_source_pairs": 25920,
+   "k3_source_evidence_rows": 25920,
+   "lattice_case_rows": 8640,
+   "one_to_one": true,
+   "source_files": {
+    "<server_path>": {
+     "all_rows": 12096,
+     "k3_rows": 5184
+    }
+   },
+   "source_rows_per_case": {
+    "3": 8640
+   }
+  },
+  "label_definition": "y=1 iff brain SSIM(S\\{i}) - brain SSIM(S) > 0.002",
+  "patient_ids": [
+   "BraTS-MEN-00025-000",
+   "BraTS-MEN-00200-000",
+   "BraTS-MEN-00512-000",
+   "BraTS-MEN-00590-000",
+   "BraTS-MEN-00616-000",
+   "BraTS-MEN-00705-000",
+   "BraTS-MEN-00835-000",
+   "BraTS-MEN-00985-000",
+   "BraTS-MEN-00989-000",
+   "BraTS-MEN-01031-000",
+   "BraTS-MEN-01034-000",
+   "BraTS-MEN-01365-000",
+   "BraTS-MET-00004-000",
+   "BraTS-MET-00021-000",
+   "BraTS-MET-00151-000",
+   "BraTS-MET-00173-000",
+   "BraTS-MET-00215-000",
+   "BraTS-MET-00296-000",
+   "BraTS-MET-00303-000",
+   "BraTS-MET-00348-000",
+   "BraTS-MET-00539-000",
+   "BraTS-MET-00540-000",
+   "BraTS-MET-00551-000",
+   "BraTS-MET-00799-000"
+  ],
+  "patients": 24,
+  "policy_metric_definition": "mean selected brain-SSIM gain over keep-all; recovered is total selected gain divided by total single-deletion-oracle gain; all actions have 100% outcome coverage",
+  "positive_label_rate": 0.31589506172839504,
+  "positive_label_rows": 8188,
+  "resource_constraints": {
+   "cuda_visible_devices": "",
+   "max_processes": 8,
+   "nice": 10,
+   "python": "<server_path>",
+   "threads_per_process": 1
+  },
+  "role_case_counts": {
+   "continuity": 3456,
+   "core": 5184
+  },
+  "schema": "mria-predict-full-v1",
+  "seed_case_counts": {
+   "21": 2880,
+   "22": 2880,
+   "23": 2880
+  },
+  "single_oracle_definition": "keep unless a single deletion has gain > 0.002; otherwise choose the highest-gain single deletion",
+  "source_rows": 25920
+ },
+ "model_specs": {
+  "both": [
+   "unary",
+   "relational"
+  ],
+  "c": [
+   "relational"
+  ],
+  "u": [
+   "unary"
+  ]
+ },
+ "policies": {
+  "bias": {
+   "argmax-c": {
+    "action_counts": {
+     "drop:t1c": 86,
+     "drop:t1n": 38,
+     "drop:t2f": 231,
+     "drop:t2w": 509
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.6608796296296297,
+    "harmful_rate_ci": [
+     0.6099537037037037,
+     0.7141203703703703
+    ],
+    "mean_gain": -0.028753243155486056,
+    "mean_gain_ci": [
+     -0.03530489531950906,
+     -0.02274545218245982
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.014749618391068031,
+    "recovered": -1.9494228523836412,
+    "recovered_ci": [
+     -2.7214912767685346,
+     -1.3685567761718094
+    ]
+   },
+   "argmax-u": {
+    "action_counts": {
+     "drop:t1c": 342,
+     "drop:t1n": 225,
+     "drop:t2f": 180,
+     "drop:t2w": 117
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.6342592592592593,
+    "harmful_rate_ci": [
+     0.5555266203703704,
+     0.7106481481481481
+    ],
+    "mean_gain": -0.016759005382666652,
+    "mean_gain_ci": [
+     -0.022465963636530677,
+     -0.010997760540092105
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.014749618391068031,
+    "recovered": -1.1362331511448087,
+    "recovered_ci": [
+     -1.687629173380612,
+     -0.7200264160422256
+    ]
+   },
+   "benefit-both": {
+    "action_counts": {
+     "drop:t1c": 34,
+     "drop:t1n": 29,
+     "drop:t2f": 141,
+     "drop:t2w": 318,
+     "keep-all": 342
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.4201388888888889,
+    "harmful_rate_ci": [
+     0.32523148148148145,
+     0.5185185185185185
+    ],
+    "mean_gain": -0.02048397108526537,
+    "mean_gain_ci": [
+     -0.02878649492540623,
+     -0.013539376354319059
+    ],
+    "n_cases": 864,
+    "n_drop_one": 522,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.014749618391068031,
+    "recovered": -1.3887797326112457,
+    "recovered_ci": [
+     -2.0237590484182917,
+     -0.885468510249946
+    ]
+   },
+   "benefit-c": {
+    "action_counts": {
+     "drop:t1c": 33,
+     "drop:t1n": 29,
+     "drop:t2f": 139,
+     "drop:t2w": 317,
+     "keep-all": 346
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.41782407407407407,
+    "harmful_rate_ci": [
+     0.32404513888888886,
+     0.5162037037037037
+    ],
+    "mean_gain": -0.0202900304771856,
+    "mean_gain_ci": [
+     -0.02866499009950495,
+     -0.013233978584973787
+    ],
+    "n_cases": 864,
+    "n_drop_one": 518,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.014749618391068031,
+    "recovered": -1.37563087662476,
+    "recovered_ci": [
+     -2.0057739218041086,
+     -0.8776889262739354
+    ]
+   },
+   "benefit-u": {
+    "action_counts": {
+     "keep-all": 864
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0,
+    "mean_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "n_cases": 864,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.014749618391068031,
+    "recovered": 0.0,
+    "recovered_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "keep": {
+    "action_counts": {
+     "keep-all": 864
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0,
+    "mean_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "n_cases": 864,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.014749618391068031,
+    "recovered": 0.0,
+    "recovered_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "label-drop": {
+    "action_counts": {
+     "drop:t1c": 216,
+     "drop:t1n": 216,
+     "drop:t2f": 216,
+     "drop:t2w": 216
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.6261574074074074,
+    "harmful_rate_ci": [
+     0.5763888888888888,
+     0.6759259259259259
+    ],
+    "mean_gain": -0.015395775562440116,
+    "mean_gain_ci": [
+     -0.018724373339100632,
+     -0.012281781617715953
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.014749618391068031,
+    "recovered": -1.0438083992575278,
+    "recovered_ci": [
+     -1.4871729935414482,
+     -0.7531650037486706
+    ]
+   },
+   "lattice-oracle": {
+    "action_counts": {
+     "keep-all": 258,
+     "retain:t1c": 23,
+     "retain:t1c+t1n": 95,
+     "retain:t1c+t2f": 31,
+     "retain:t1c+t2w": 64,
+     "retain:t1n": 90,
+     "retain:t1n+t2f": 38,
+     "retain:t1n+t2w": 144,
+     "retain:t2f": 40,
+     "retain:t2f+t2w": 46,
+     "retain:t2w": 35
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.019184600984086173,
+    "mean_gain_ci": [
+     0.013728352619142275,
+     0.02657570225812958
+    ],
+    "n_cases": 864,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.014749618391068031,
+    "recovered": 1.30068456521586,
+    "recovered_ci": [
+     1.1182148087144046,
+     1.529486268208876
+    ]
+   },
+   "single-oracle": {
+    "action_counts": {
+     "drop:t1c": 166,
+     "drop:t1n": 66,
+     "drop:t2f": 233,
+     "drop:t2w": 106,
+     "keep-all": 293
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.014749618391068031,
+    "mean_gain_ci": [
+     0.011279641086931073,
+     0.01890587891950186
+    ],
+    "n_cases": 864,
+    "n_drop_one": 571,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.014749618391068031,
+    "recovered": 1.0,
+    "recovered_ci": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "misregistration": {
+   "argmax-c": {
+    "action_counts": {
+     "drop:t1c": 655,
+     "drop:t1n": 625,
+     "drop:t2f": 647,
+     "drop:t2w": 665
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.06944444444444445,
+    "harmful_rate_ci": [
+     0.034326774691358024,
+     0.11149691358024691
+    ],
+    "mean_gain": 0.0650454171354834,
+    "mean_gain_ci": [
+     0.054013937016305746,
+     0.07495676327530884
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2592,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.06869951033204512,
+    "recovered": 0.9468104913863229,
+    "recovered_ci": [
+     0.8890053710043906,
+     0.984976337114757
+    ]
+   },
+   "argmax-u": {
+    "action_counts": {
+     "drop:t1c": 972,
+     "drop:t1n": 477,
+     "drop:t2f": 375,
+     "drop:t2w": 768
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.4591049382716049,
+    "harmful_rate_ci": [
+     0.42862654320987653,
+     0.49189814814814814
+    ],
+    "mean_gain": 0.001593736747439326,
+    "mean_gain_ci": [
+     -0.004886780609121881,
+     0.008098033234347574
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2592,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.06869951033204512,
+    "recovered": 0.02319866240292432,
+    "recovered_ci": [
+     -0.07370392461320666,
+     0.1168257471296649
+    ]
+   },
+   "benefit-both": {
+    "action_counts": {
+     "drop:t1c": 644,
+     "drop:t1n": 625,
+     "drop:t2f": 645,
+     "drop:t2w": 666,
+     "keep-all": 12
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.06944444444444445,
+    "harmful_rate_ci": [
+     0.034326774691358024,
+     0.11149691358024691
+    ],
+    "mean_gain": 0.06483693003673333,
+    "mean_gain_ci": [
+     0.053859975515092896,
+     0.07476637464253667
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2580,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.06869951033204512,
+    "recovered": 0.9437757230489301,
+    "recovered_ci": [
+     0.8880115402099905,
+     0.98057998021473
+    ]
+   },
+   "benefit-c": {
+    "action_counts": {
+     "drop:t1c": 641,
+     "drop:t1n": 625,
+     "drop:t2f": 641,
+     "drop:t2w": 660,
+     "keep-all": 25
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.06944444444444445,
+    "harmful_rate_ci": [
+     0.034326774691358024,
+     0.11149691358024691
+    ],
+    "mean_gain": 0.06455239118161743,
+    "mean_gain_ci": [
+     0.05348397869469773,
+     0.07451349555798326
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2567,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.06869951033204512,
+    "recovered": 0.9396339343558138,
+    "recovered_ci": [
+     0.8824025047968693,
+     0.9779219301304416
+    ]
+   },
+   "benefit-u": {
+    "action_counts": {
+     "drop:t2w": 648,
+     "keep-all": 1944
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.019290123456790122,
+    "harmful_rate_ci": [
+     0.009645061728395061,
+     0.03087384259259254
+    ],
+    "mean_gain": 0.017245952483106036,
+    "mean_gain_ci": [
+     0.014305193996731441,
+     0.020255427537076702
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 648,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.06869951033204512,
+    "recovered": 0.2510345765166481,
+    "recovered_ci": [
+     0.2245430870180464,
+     0.27920655512616765
+    ]
+   },
+   "keep": {
+    "action_counts": {
+     "keep-all": 2592
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0,
+    "mean_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.06869951033204512,
+    "recovered": 0.0,
+    "recovered_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "label-drop": {
+    "action_counts": {
+     "drop:t1c": 648,
+     "drop:t1n": 648,
+     "drop:t2f": 648,
+     "drop:t2w": 648
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.05941358024691358,
+    "harmful_rate_ci": [
+     0.03201195987654321,
+     0.09259259259259259
+    ],
+    "mean_gain": 0.06675454408749366,
+    "mean_gain_ci": [
+     0.05679789499361317,
+     0.07577410843937346
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2592,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.06869951033204512,
+    "recovered": 0.9716887902817523,
+    "recovered_ci": [
+     0.9420791479959697,
+     0.9895248898738637
+    ]
+   },
+   "lattice-oracle": {
+    "action_counts": {
+     "keep-all": 109,
+     "retain:t1c": 269,
+     "retain:t1c+t1n": 193,
+     "retain:t1c+t2f": 206,
+     "retain:t1c+t2w": 295,
+     "retain:t1n": 532,
+     "retain:t1n+t2f": 113,
+     "retain:t1n+t2w": 289,
+     "retain:t2f": 116,
+     "retain:t2f+t2w": 265,
+     "retain:t2w": 205
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.08158240743308537,
+    "mean_gain_ci": [
+     0.07396610116191654,
+     0.08956142853752797
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.06869951033204512,
+    "recovered": 1.1875253118802942,
+    "recovered_ci": [
+     1.1327868295454109,
+     1.257179482835971
+    ]
+   },
+   "single-oracle": {
+    "action_counts": {
+     "drop:t1c": 613,
+     "drop:t1n": 605,
+     "drop:t2f": 603,
+     "drop:t2w": 627,
+     "keep-all": 144
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.06869951033204512,
+    "mean_gain_ci": [
+     0.059979700588179995,
+     0.07697663938890356
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2448,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.06869951033204512,
+    "recovered": 1.0,
+    "recovered_ci": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "motion": {
+   "argmax-c": {
+    "action_counts": {
+     "drop:t1c": 195,
+     "drop:t1n": 165,
+     "drop:t2f": 209,
+     "drop:t2w": 295
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.4201388888888889,
+    "harmful_rate_ci": [
+     0.33101851851851855,
+     0.5162326388888887
+    ],
+    "mean_gain": -0.0049236677464767325,
+    "mean_gain_ci": [
+     -0.014555711614016947,
+     0.003862714200224413
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.018288747991166105,
+    "recovered": -0.26921841499784344,
+    "recovered_ci": [
+     -0.8766565355721759,
+     0.19014124902200388
+    ]
+   },
+   "argmax-u": {
+    "action_counts": {
+     "drop:t1c": 354,
+     "drop:t1n": 264,
+     "drop:t2f": 162,
+     "drop:t2w": 84
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.5381944444444444,
+    "harmful_rate_ci": [
+     0.45598958333333334,
+     0.625028935185185
+    ],
+    "mean_gain": -0.009849161760070347,
+    "mean_gain_ci": [
+     -0.01592702690156635,
+     -0.0037937716675725376
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.018288747991166105,
+    "recovered": -0.5385366874117202,
+    "recovered_ci": [
+     -0.9096762418326487,
+     -0.20676099858229716
+    ]
+   },
+   "benefit-both": {
+    "action_counts": {
+     "drop:t1c": 168,
+     "drop:t1n": 135,
+     "drop:t2f": 177,
+     "drop:t2w": 255,
+     "keep-all": 129
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.37037037037037035,
+    "harmful_rate_ci": [
+     0.26967592592592593,
+     0.48032407407407407
+    ],
+    "mean_gain": -0.0054066656335868225,
+    "mean_gain_ci": [
+     -0.014669740317615643,
+     0.002835524730969006
+    ],
+    "n_cases": 864,
+    "n_drop_one": 735,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.018288747991166105,
+    "recovered": -0.2956279804499668,
+    "recovered_ci": [
+     -0.8833175895674418,
+     0.14394730431300365
+    ]
+   },
+   "benefit-c": {
+    "action_counts": {
+     "drop:t1c": 164,
+     "drop:t1n": 132,
+     "drop:t2f": 176,
+     "drop:t2w": 255,
+     "keep-all": 137
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.36689814814814814,
+    "harmful_rate_ci": [
+     0.26501736111111107,
+     0.47685185185185186
+    ],
+    "mean_gain": -0.0054916084334764486,
+    "mean_gain_ci": [
+     -0.014701971054862978,
+     0.0027202216147415564
+    ],
+    "n_cases": 864,
+    "n_drop_one": 727,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.018288747991166105,
+    "recovered": -0.30027251926315707,
+    "recovered_ci": [
+     -0.8838421996248064,
+     0.13630934407058246
+    ]
+   },
+   "benefit-u": {
+    "action_counts": {
+     "keep-all": 864
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0,
+    "mean_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "n_cases": 864,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.018288747991166105,
+    "recovered": 0.0,
+    "recovered_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "keep": {
+    "action_counts": {
+     "keep-all": 864
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0,
+    "mean_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "n_cases": 864,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.018288747991166105,
+    "recovered": 0.0,
+    "recovered_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "label-drop": {
+    "action_counts": {
+     "drop:t1c": 216,
+     "drop:t1n": 216,
+     "drop:t2f": 216,
+     "drop:t2w": 216
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.3900462962962963,
+    "harmful_rate_ci": [
+     0.3090277777777778,
+     0.47685185185185186
+    ],
+    "mean_gain": 0.0031769926326591113,
+    "mean_gain_ci": [
+     -0.002710867842658964,
+     0.008961664598939482
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.018288747991166105,
+    "recovered": 0.1737129646159307,
+    "recovered_ci": [
+     -0.17317614485937638,
+     0.4385938001250659
+    ]
+   },
+   "lattice-oracle": {
+    "action_counts": {
+     "keep-all": 218,
+     "retain:t1c": 51,
+     "retain:t1c+t1n": 50,
+     "retain:t1c+t2f": 55,
+     "retain:t1c+t2w": 72,
+     "retain:t1n": 145,
+     "retain:t1n+t2f": 33,
+     "retain:t1n+t2w": 101,
+     "retain:t2f": 43,
+     "retain:t2f+t2w": 51,
+     "retain:t2w": 45
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.025635283362311533,
+    "mean_gain_ci": [
+     0.02023049995299663,
+     0.031819817570619455
+    ],
+    "n_cases": 864,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.018288747991166105,
+    "recovered": 1.4016970092591345,
+    "recovered_ci": [
+     1.2760040858591257,
+     1.546638564205684
+    ]
+   },
+   "single-oracle": {
+    "action_counts": {
+     "drop:t1c": 139,
+     "drop:t1n": 115,
+     "drop:t2f": 228,
+     "drop:t2w": 123,
+     "keep-all": 259
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.018288747991166105,
+    "mean_gain_ci": [
+     0.014672491620430645,
+     0.02208213080309608
+    ],
+    "n_cases": 864,
+    "n_drop_one": 605,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.018288747991166105,
+    "recovered": 1.0,
+    "recovered_ci": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "noise": {
+   "argmax-c": {
+    "action_counts": {
+     "drop:t1c": 149,
+     "drop:t1n": 105,
+     "drop:t2f": 213,
+     "drop:t2w": 397
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.6446759259259259,
+    "harmful_rate_ci": [
+     0.5833333333333334,
+     0.7083333333333334
+    ],
+    "mean_gain": -0.027724225995606852,
+    "mean_gain_ci": [
+     -0.0368204870731242,
+     -0.01965650743924488
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.015663671552101185,
+    "recovered": -1.769969824979369,
+    "recovered_ci": [
+     -2.603182881233663,
+     -1.1229197848263721
+    ]
+   },
+   "argmax-u": {
+    "action_counts": {
+     "drop:t1c": 216,
+     "drop:t1n": 216,
+     "drop:t2f": 216,
+     "drop:t2w": 216
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.5810185185185185,
+    "harmful_rate_ci": [
+     0.5323784722222222,
+     0.6354456018518516
+    ],
+    "mean_gain": -0.013637301384434884,
+    "mean_gain_ci": [
+     -0.0171658979029002,
+     -0.010390491678744047
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.015663671552101185,
+    "recovered": -0.8706324911802383,
+    "recovered_ci": [
+     -1.2967543152245136,
+     -0.5998446852613754
+    ]
+   },
+   "benefit-both": {
+    "action_counts": {
+     "drop:t1c": 112,
+     "drop:t1n": 78,
+     "drop:t2f": 155,
+     "drop:t2w": 306,
+     "keep-all": 213
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.5092592592592593,
+    "harmful_rate_ci": [
+     0.4270833333333333,
+     0.5983796296296297
+    ],
+    "mean_gain": -0.02364866442349979,
+    "mean_gain_ci": [
+     -0.032100215613492925,
+     -0.01611311546455551
+    ],
+    "n_cases": 864,
+    "n_drop_one": 651,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.015663671552101185,
+    "recovered": -1.5097778541154017,
+    "recovered_ci": [
+     -2.248489563941216,
+     -0.9780903548862815
+    ]
+   },
+   "benefit-c": {
+    "action_counts": {
+     "drop:t1c": 114,
+     "drop:t1n": 79,
+     "drop:t2f": 158,
+     "drop:t2w": 244,
+     "keep-all": 269
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.46296296296296297,
+    "harmful_rate_ci": [
+     0.36226851851851855,
+     0.5694733796296294
+    ],
+    "mean_gain": -0.021766842823421714,
+    "mean_gain_ci": [
+     -0.031725357364779626,
+     -0.013210869066498628
+    ],
+    "n_cases": 864,
+    "n_drop_one": 595,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.015663671552101185,
+    "recovered": -1.389638613847328,
+    "recovered_ci": [
+     -2.140896030726125,
+     -0.8051304387471322
+    ]
+   },
+   "benefit-u": {
+    "action_counts": {
+     "drop:t2w": 144,
+     "keep-all": 720
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.12268518518518519,
+    "harmful_rate_ci": [
+     0.08333333333333333,
+     0.16206597222222205
+    ],
+    "mean_gain": -0.006005040163586691,
+    "mean_gain_ci": [
+     -0.008549044334280246,
+     -0.0036293247762510515
+    ],
+    "n_cases": 864,
+    "n_drop_one": 144,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.015663671552101185,
+    "recovered": -0.3833737284143418,
+    "recovered_ci": [
+     -0.5743416737065864,
+     -0.2299397308909474
+    ]
+   },
+   "keep": {
+    "action_counts": {
+     "keep-all": 864
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0,
+    "mean_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "n_cases": 864,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.015663671552101185,
+    "recovered": 0.0,
+    "recovered_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "label-drop": {
+    "action_counts": {
+     "drop:t1c": 216,
+     "drop:t1n": 216,
+     "drop:t2f": 216,
+     "drop:t2w": 216
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.5810185185185185,
+    "harmful_rate_ci": [
+     0.5323784722222222,
+     0.6354456018518516
+    ],
+    "mean_gain": -0.013637301384434884,
+    "mean_gain_ci": [
+     -0.0171658979029002,
+     -0.010390491678744047
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.015663671552101185,
+    "recovered": -0.8706324911802383,
+    "recovered_ci": [
+     -1.2967543152245136,
+     -0.5998446852613754
+    ]
+   },
+   "lattice-oracle": {
+    "action_counts": {
+     "keep-all": 262,
+     "retain:t1c": 20,
+     "retain:t1c+t1n": 74,
+     "retain:t1c+t2f": 30,
+     "retain:t1c+t2w": 89,
+     "retain:t1n": 82,
+     "retain:t1n+t2f": 37,
+     "retain:t1n+t2w": 149,
+     "retain:t2f": 38,
+     "retain:t2f+t2w": 48,
+     "retain:t2w": 35
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.020046714878223494,
+    "mean_gain_ci": [
+     0.014373087092415499,
+     0.02716383054435926
+    ],
+    "n_cases": 864,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.015663671552101185,
+    "recovered": 1.279822218663309,
+    "recovered_ci": [
+     1.1147320855705631,
+     1.4877594529801001
+    ]
+   },
+   "single-oracle": {
+    "action_counts": {
+     "drop:t1c": 167,
+     "drop:t1n": 84,
+     "drop:t2f": 231,
+     "drop:t2w": 90,
+     "keep-all": 292
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.015663671552101185,
+    "mean_gain_ci": [
+     0.012022691609438557,
+     0.01980704618603347
+    ],
+    "n_cases": 864,
+    "n_drop_one": 572,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.015663671552101185,
+    "recovered": 1.0,
+    "recovered_ci": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "overall": {
+   "argmax-c": {
+    "action_counts": {
+     "drop:t1c": 1868,
+     "drop:t1n": 1626,
+     "drop:t2f": 2193,
+     "drop:t2w": 2953
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.25636574074074076,
+    "harmful_rate_ci": [
+     0.2173582175925926,
+     0.3037065972222222
+    ],
+    "mean_gain": 0.036981097626927466,
+    "mean_gain_ci": [
+     0.027093950046863897,
+     0.045773386509323805
+    ],
+    "n_cases": 8640,
+    "n_drop_one": 8640,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053511664783122276,
+    "recovered": 0.6910847901445107,
+    "recovered_ci": [
+     0.5533266096470799,
+     0.7807400846094239
+    ]
+   },
+   "argmax-u": {
+    "action_counts": {
+     "drop:t1c": 3426,
+     "drop:t1n": 1926,
+     "drop:t2f": 1623,
+     "drop:t2w": 1665
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.5762731481481481,
+    "harmful_rate_ci": [
+     0.5490711805555555,
+     0.6028964120370369
+    ],
+    "mean_gain": -0.011808593546076291,
+    "mean_gain_ci": [
+     -0.016704646196925067,
+     -0.006910525742250678
+    ],
+    "n_cases": 8640,
+    "n_drop_one": 8640,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053511664783122276,
+    "recovered": -0.22067326056730632,
+    "recovered_ci": [
+     -0.3212344590601137,
+     -0.1254087806625041
+    ]
+   },
+   "benefit-both": {
+    "action_counts": {
+     "drop:t1c": 1685,
+     "drop:t1n": 1539,
+     "drop:t2f": 1931,
+     "drop:t2w": 2536,
+     "keep-all": 949
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.2011574074074074,
+    "harmful_rate_ci": [
+     0.1506886574074074,
+     0.2614670138888889
+    ],
+    "mean_gain": 0.03780930491731561,
+    "mean_gain_ci": [
+     0.027785918917443194,
+     0.04668447667807951
+    ],
+    "n_cases": 8640,
+    "n_drop_one": 7691,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053511664783122276,
+    "recovered": 0.7065619257138261,
+    "recovered_ci": [
+     0.570718130600372,
+     0.795600408885844
+    ]
+   },
+   "benefit-c": {
+    "action_counts": {
+     "drop:t1c": 1676,
+     "drop:t1n": 1537,
+     "drop:t2f": 1928,
+     "drop:t2w": 2441,
+     "keep-all": 1058
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.19444444444444445,
+    "harmful_rate_ci": [
+     0.14120081018518518,
+     0.25752604166666665
+    ],
+    "mean_gain": 0.037869555860402,
+    "mean_gain_ci": [
+     0.02770845167959222,
+     0.046839879393817736
+    ],
+    "n_cases": 8640,
+    "n_drop_one": 7582,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053511664783122276,
+    "recovered": 0.7076878660733829,
+    "recovered_ci": [
+     0.5683255441857693,
+     0.7984664440467113
+    ]
+   },
+   "benefit-u": {
+    "action_counts": {
+     "drop:t2w": 1008,
+     "keep-all": 7632
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.025694444444444443,
+    "harmful_rate_ci": [
+     0.020717592592592593,
+     0.03090277777777778
+    ],
+    "mean_gain": 0.0060265873979271885,
+    "mean_gain_ci": [
+     0.005150546364089852,
+     0.006938760136401214
+    ],
+    "n_cases": 8640,
+    "n_drop_one": 1008,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053511664783122276,
+    "recovered": 0.11262193808307737,
+    "recovered_ci": [
+     0.10230163816728013,
+     0.1221474756329861
+    ]
+   },
+   "keep": {
+    "action_counts": {
+     "keep-all": 8640
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0,
+    "mean_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "n_cases": 8640,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053511664783122276,
+    "recovered": 0.0,
+    "recovered_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "label-drop": {
+    "action_counts": {
+     "drop:t1c": 2160,
+     "drop:t1n": 2160,
+     "drop:t2f": 2160,
+     "drop:t2w": 2160
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.22453703703703703,
+    "harmful_rate_ci": [
+     0.19444155092592594,
+     0.25891782407407404
+    ],
+    "mean_gain": 0.04350325746578442,
+    "mean_gain_ci": [
+     0.03621494992232407,
+     0.05072253507099566
+    ],
+    "n_cases": 8640,
+    "n_drop_one": 8640,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053511664783122276,
+    "recovered": 0.8129677452962643,
+    "recovered_ci": [
+     0.746136748532365,
+     0.8620053188793741
+    ]
+   },
+   "lattice-oracle": {
+    "action_counts": {
+     "keep-all": 1040,
+     "retain:t1c": 695,
+     "retain:t1c+t1n": 689,
+     "retain:t1c+t2f": 600,
+     "retain:t1c+t2w": 889,
+     "retain:t1n": 1531,
+     "retain:t1n+t2f": 372,
+     "retain:t1n+t2w": 1092,
+     "retain:t2f": 396,
+     "retain:t2f+t2w": 749,
+     "retain:t2w": 587
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0636695263795109,
+    "mean_gain_ci": [
+     0.05816936377996697,
+     0.0692270369367096
+    ],
+    "n_cases": 8640,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053511664783122276,
+    "recovered": 1.1898251836783154,
+    "recovered_ci": [
+     1.1344448696197462,
+     1.2561300472313257
+    ]
+   },
+   "single-oracle": {
+    "action_counts": {
+     "drop:t1c": 1881,
+     "drop:t1n": 1612,
+     "drop:t2f": 2127,
+     "drop:t2w": 1787,
+     "keep-all": 1233
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.053511664783122276,
+    "mean_gain_ci": [
+     0.047784462867616805,
+     0.05931737914703192
+    ],
+    "n_cases": 8640,
+    "n_drop_one": 7407,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053511664783122276,
+    "recovered": 1.0,
+    "recovered_ci": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "regional_dropout": {
+   "argmax-c": {
+    "action_counts": {
+     "drop:t1c": 133,
+     "drop:t1n": 83,
+     "drop:t2f": 248,
+     "drop:t2w": 400
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.3923611111111111,
+    "harmful_rate_ci": [
+     0.3448784722222222,
+     0.4467881944444443
+    ],
+    "mean_gain": 0.023147749055222027,
+    "mean_gain_ci": [
+     0.012346350629677504,
+     0.03259387325585756
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053816356465483856,
+    "recovered": 0.4301247905935117,
+    "recovered_ci": [
+     0.24857981236535134,
+     0.5633255519117765
+    ]
+   },
+   "argmax-u": {
+    "action_counts": {
+     "drop:t1c": 294,
+     "drop:t1n": 162,
+     "drop:t2f": 165,
+     "drop:t2w": 243
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.4085648148148148,
+    "harmful_rate_ci": [
+     0.3414351851851852,
+     0.4734085648148147
+    ],
+    "mean_gain": 0.029095426132093084,
+    "mean_gain_ci": [
+     0.019016415127570054,
+     0.03915097128663065
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053816356465483856,
+    "recovered": 0.5406428090454988,
+    "recovered_ci": [
+     0.3816959106768782,
+     0.6741904667915909
+    ]
+   },
+   "benefit-both": {
+    "action_counts": {
+     "drop:t1c": 82,
+     "drop:t1n": 62,
+     "drop:t2f": 168,
+     "drop:t2w": 304,
+     "keep-all": 248
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.2662037037037037,
+    "harmful_rate_ci": [
+     0.1990451388888889,
+     0.3414351851851852
+    ],
+    "mean_gain": 0.02050870434184847,
+    "mean_gain_ci": [
+     0.010374702402586323,
+     0.02924841321585347
+    ],
+    "n_cases": 864,
+    "n_drop_one": 616,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053816356465483856,
+    "recovered": 0.38108682357569335,
+    "recovered_ci": [
+     0.20177078018377648,
+     0.5145270563552641
+    ]
+   },
+   "benefit-c": {
+    "action_counts": {
+     "drop:t1c": 81,
+     "drop:t1n": 62,
+     "drop:t2f": 169,
+     "drop:t2w": 278,
+     "keep-all": 274
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.2511574074074074,
+    "harmful_rate_ci": [
+     0.17936921296296296,
+     0.33101851851851855
+    ],
+    "mean_gain": 0.02004914763362349,
+    "mean_gain_ci": [
+     0.009917736087136147,
+     0.028933251751028757
+    ],
+    "n_cases": 864,
+    "n_drop_one": 590,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053816356465483856,
+    "recovered": 0.3725474734894472,
+    "recovered_ci": [
+     0.19207412080385508,
+     0.509759062549375
+    ]
+   },
+   "benefit-u": {
+    "action_counts": {
+     "drop:t2w": 216,
+     "keep-all": 648
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0763888888888889,
+    "harmful_rate_ci": [
+     0.05555555555555555,
+     0.09722222222222222
+    ],
+    "mean_gain": 0.014533056693540457,
+    "mean_gain_ci": [
+     0.010327610182766017,
+     0.01894939520206211
+    ],
+    "n_cases": 864,
+    "n_drop_one": 216,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053816356465483856,
+    "recovered": 0.27004906403987994,
+    "recovered_ci": [
+     0.1997409243688761,
+     0.33305852849847883
+    ]
+   },
+   "keep": {
+    "action_counts": {
+     "keep-all": 864
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0,
+    "mean_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "n_cases": 864,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053816356465483856,
+    "recovered": 0.0,
+    "recovered_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "label-drop": {
+    "action_counts": {
+     "drop:t1c": 216,
+     "drop:t1n": 216,
+     "drop:t2f": 216,
+     "drop:t2w": 216
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.27314814814814814,
+    "harmful_rate_ci": [
+     0.22800925925925927,
+     0.31712962962962965
+    ],
+    "mean_gain": 0.04055696945584365,
+    "mean_gain_ci": [
+     0.03374011237193965,
+     0.04763792349062249
+    ],
+    "n_cases": 864,
+    "n_drop_one": 864,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053816356465483856,
+    "recovered": 0.7536178983401753,
+    "recovered_ci": [
+     0.6727059072886223,
+     0.819747843090615
+    ]
+   },
+   "lattice-oracle": {
+    "action_counts": {
+     "keep-all": 99,
+     "retain:t1c": 62,
+     "retain:t1c+t1n": 67,
+     "retain:t1c+t2f": 61,
+     "retain:t1c+t2w": 88,
+     "retain:t1n": 149,
+     "retain:t1n+t2f": 33,
+     "retain:t1n+t2w": 122,
+     "retain:t2f": 46,
+     "retain:t2f+t2w": 74,
+     "retain:t2w": 63
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.06269879668484399,
+    "mean_gain_ci": [
+     0.055333686537148166,
+     0.07058008559530894
+    ],
+    "n_cases": 864,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053816356465483856,
+    "recovered": 1.1650509399508873,
+    "recovered_ci": [
+     1.1075233438607206,
+     1.2418914670859784
+    ]
+   },
+   "single-oracle": {
+    "action_counts": {
+     "drop:t1c": 187,
+     "drop:t1n": 149,
+     "drop:t2f": 235,
+     "drop:t2w": 177,
+     "keep-all": 116
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.053816356465483856,
+    "mean_gain_ci": [
+     0.048147218896936954,
+     0.059710284768555284
+    ],
+    "n_cases": 864,
+    "n_drop_one": 748,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.053816356465483856,
+    "recovered": 1.0,
+    "recovered_ci": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "subject_swap": {
+   "argmax-c": {
+    "action_counts": {
+     "drop:t1c": 650,
+     "drop:t1n": 610,
+     "drop:t2f": 645,
+     "drop:t2w": 687
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.07908950617283951,
+    "harmful_rate_ci": [
+     0.033179012345679014,
+     0.13889853395061724
+    ],
+    "mean_gain": 0.07097603756839069,
+    "mean_gain_ci": [
+     0.05735208202645227,
+     0.08437158441110959
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2592,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.07549990747842276,
+    "recovered": 0.9400811198169353,
+    "recovered_ci": [
+     0.8630972490178359,
+     0.9851373779317619
+    ]
+   },
+   "argmax-u": {
+    "action_counts": {
+     "drop:t1c": 1248,
+     "drop:t1n": 582,
+     "drop:t2f": 525,
+     "drop:t2w": 237
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.7411265432098766,
+    "harmful_rate_ci": [
+     0.696363811728395,
+     0.7831886574074073
+    ],
+    "mean_gain": -0.0372390344360007,
+    "mean_gain_ci": [
+     -0.04576309442732389,
+     -0.028846020317691488
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2592,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.07549990747842276,
+    "recovered": -0.4932328486183019,
+    "recovered_ci": [
+     -0.6123871445862896,
+     -0.38113021881973336
+    ]
+   },
+   "benefit-both": {
+    "action_counts": {
+     "drop:t1c": 645,
+     "drop:t1n": 610,
+     "drop:t2f": 645,
+     "drop:t2w": 687,
+     "keep-all": 5
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.07908950617283951,
+    "harmful_rate_ci": [
+     0.033179012345679014,
+     0.13889853395061724
+    ],
+    "mean_gain": 0.07087095195448655,
+    "mean_gain_ci": [
+     0.05728167670613893,
+     0.08421223973929218
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2587,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.07549990747842276,
+    "recovered": 0.9386892556754571,
+    "recovered_ci": [
+     0.8613460255588365,
+     0.9835628285838879
+    ]
+   },
+   "benefit-c": {
+    "action_counts": {
+     "drop:t1c": 643,
+     "drop:t1n": 610,
+     "drop:t2f": 645,
+     "drop:t2w": 687,
+     "keep-all": 7
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.07908950617283951,
+    "harmful_rate_ci": [
+     0.033179012345679014,
+     0.13889853395061724
+    ],
+    "mean_gain": 0.07084590638654265,
+    "mean_gain_ci": [
+     0.057257257277393635,
+     0.08418782031054686
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2585,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.07549990747842276,
+    "recovered": 0.9383575258921979,
+    "recovered_ci": [
+     0.8613373887368856,
+     0.9832678141637935
+    ]
+   },
+   "benefit-u": {
+    "action_counts": {
+     "keep-all": 2592
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0,
+    "mean_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.07549990747842276,
+    "recovered": 0.0,
+    "recovered_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "keep": {
+    "action_counts": {
+     "keep-all": 2592
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.0,
+    "mean_gain_ci": [
+     0.0,
+     0.0
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.07549990747842276,
+    "recovered": 0.0,
+    "recovered_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "label-drop": {
+    "action_counts": {
+     "drop:t1c": 648,
+     "drop:t1n": 648,
+     "drop:t2f": 648,
+     "drop:t2w": 648
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.06558641975308642,
+    "harmful_rate_ci": [
+     0.029320987654320986,
+     0.11343557098765428
+    ],
+    "mean_gain": 0.07335601908457849,
+    "mean_gain_ci": [
+     0.06196503522260061,
+     0.08529638810361072
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2592,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.07549990747842276,
+    "recovered": 0.9716040924360472,
+    "recovered_ci": [
+     0.9351504183535037,
+     0.9928546807496286
+    ]
+   },
+   "lattice-oracle": {
+    "action_counts": {
+     "keep-all": 94,
+     "retain:t1c": 270,
+     "retain:t1c+t1n": 210,
+     "retain:t1c+t2f": 217,
+     "retain:t1c+t2w": 281,
+     "retain:t1n": 533,
+     "retain:t1n+t2f": 118,
+     "retain:t1n+t2w": 287,
+     "retain:t2f": 113,
+     "retain:t2f+t2w": 265,
+     "retain:t2w": 204
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.08812754852879591,
+    "mean_gain_ci": [
+     0.07762748656439895,
+     0.09823780784773752
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 0,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.07549990747842276,
+    "recovered": 1.1672537288073104,
+    "recovered_ci": [
+     1.118355581968044,
+     1.2294468075670162
+    ]
+   },
+   "single-oracle": {
+    "action_counts": {
+     "drop:t1c": 609,
+     "drop:t1n": 593,
+     "drop:t2f": 597,
+     "drop:t2w": 664,
+     "keep-all": 129
+    },
+    "bootstrap_valid_harmful": 2000,
+    "bootstrap_valid_mean": 2000,
+    "bootstrap_valid_recovered": 2000,
+    "coverage": 1.0,
+    "harmful_rate": 0.0,
+    "harmful_rate_ci": [
+     0.0,
+     0.0
+    ],
+    "mean_gain": 0.07549990747842276,
+    "mean_gain_ci": [
+     0.06476542753802912,
+     0.08632315224047374
+    ],
+    "n_cases": 2592,
+    "n_drop_one": 2463,
+    "n_patients": 24,
+    "oracle_mean_gain": 0.07549990747842276,
+    "recovered": 1.0,
+    "recovered_ci": [
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "policy_order": [
+  "benefit-u",
+  "benefit-c",
+  "benefit-both",
+  "argmax-u",
+  "argmax-c",
+  "keep",
+  "single-oracle",
+  "label-drop",
+  "lattice-oracle"
+ ],
+ "report_word_count": 440,
+ "thresholds": {
+  "both": {
+   "0": 0.225,
+   "1": 0.215,
+   "2": 0.23500000000000001,
+   "3": 0.225,
+   "4": 0.22
+  },
+  "c": {
+   "0": 0.225,
+   "1": 0.215,
+   "2": 0.24,
+   "3": 0.23,
+   "4": 0.22
+  },
+  "u": {
+   "0": 0.42,
+   "1": 0.41000000000000003,
+   "2": 0.465,
+   "3": 0.425,
+   "4": 0.425
+  }
+ }
+}

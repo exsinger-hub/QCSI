@@ -1,0 +1,147 @@
+{
+ "status": "COMPLETE",
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2027,
+  "unit": "ROI"
+ },
+ "models": {
+  "unet": {
+   "raw_disagreement_auroc": {
+    "n_rows": 83138,
+    "n_positive": 55530,
+    "n_negative": 27608,
+    "auc": 0.27389532276704714,
+    "ci95": [
+     0.24029572584112474,
+     0.3092102356962139
+    ],
+    "valid_draws": 10000,
+    "n_roi": 175
+   },
+   "posthoc_negative_disagreement_auroc": {
+    "n_rows": 83138,
+    "n_positive": 55530,
+    "n_negative": 27608,
+    "auc": 0.7261046772329528,
+    "ci95": [
+     0.690789764303786,
+     0.7597042741588752
+    ],
+    "valid_draws": 10000,
+    "n_roi": 175
+   },
+   "unary_auroc": {
+    "n_rows": 83138,
+    "n_positive": 55530,
+    "n_negative": 27608,
+    "auc": 0.9819828333725487,
+    "ci95": [
+     0.972236506682925,
+     0.9903074290847992
+    ],
+    "valid_draws": 10000,
+    "n_roi": 175
+   },
+   "raw_disagreement_roi_macro_means": {
+    "cloudy": {
+     "mean": 0.08111560106989499,
+     "ci95": [
+      0.07414615356183403,
+      0.08885604011818388
+     ],
+     "n_rows": 55530,
+     "n_roi": 175
+    },
+    "clear": {
+     "mean": 0.11739155761751373,
+     "ci95": [
+      0.10899735508085083,
+      0.1269906376569281
+     ],
+     "n_rows": 27608,
+     "n_roi": 171
+    }
+   },
+   "original_record": "<server_path>",
+   "original_field": "E4_detection/relational_singleton_disagreement",
+   "original_bootstrap_note": "Original SAR AUROC code used 2,000 draws. X4 recomputes 10,000 ROI draws, seed 2027; point estimates must reproduce but intervals may differ.",
+   "raw_sha256": {
+    "<server_path>": "5a85e0499088184c8ca75a7ade3afa42e4e811e2b9d282f4b508384233fd20c5"
+   },
+   "source_code_sha256": {
+    "<server_path>": "2eb02d8b1e5458e1d0a43752a8d44568f4330148116a85f258099b3494c0349e"
+   }
+  },
+  "transformer": {
+   "raw_disagreement_auroc": {
+    "n_rows": 83138,
+    "n_positive": 55530,
+    "n_negative": 27608,
+    "auc": 0.34704378966512367,
+    "ci95": [
+     0.3065896761517144,
+     0.38887248406916974
+    ],
+    "valid_draws": 10000,
+    "n_roi": 175
+   },
+   "posthoc_negative_disagreement_auroc": {
+    "n_rows": 83138,
+    "n_positive": 55530,
+    "n_negative": 27608,
+    "auc": 0.6529562103348763,
+    "ci95": [
+     0.6111275159308304,
+     0.6934103238482856
+    ],
+    "valid_draws": 10000,
+    "n_roi": 175
+   },
+   "unary_auroc": {
+    "n_rows": 83138,
+    "n_positive": 55530,
+    "n_negative": 27608,
+    "auc": 0.9819828333725487,
+    "ci95": [
+     0.972236506682925,
+     0.9903074290847992
+    ],
+    "valid_draws": 10000,
+    "n_roi": 175
+   },
+   "raw_disagreement_roi_macro_means": {
+    "cloudy": {
+     "mean": 0.1110579961201464,
+     "ci95": [
+      0.10437473870027578,
+      0.11827325621557666
+     ],
+     "n_rows": 55530,
+     "n_roi": 175
+    },
+    "clear": {
+     "mean": 0.13718583662628103,
+     "ci95": [
+      0.128777134710094,
+      0.14617543656615442
+     ],
+     "n_rows": 27608,
+     "n_roi": 171
+    }
+   },
+   "original_record": "<server_path>",
+   "original_field": "E4_detection/relational_singleton_disagreement",
+   "original_bootstrap_note": "Original SAR AUROC code used 2,000 draws. X4 recomputes 10,000 ROI draws, seed 2027; point estimates must reproduce but intervals may differ.",
+   "raw_sha256": {
+    "<server_path>": "6f4333e8abc3bca11a1e15c8205fb019db452dac54fbb01e06d46845848e83b0"
+   },
+   "source_code_sha256": {
+    "<server_path>": "2eb02d8b1e5458e1d0a43752a8d44568f4330148116a85f258099b3494c0349e"
+   }
+  }
+ },
+ "orientation": "Preserve registered raw disagreement 1-SSIM. Its negative is reported only as an explicitly post-hoc algebraic orientation diagnostic, not a newly validated detector.",
+ "label": "positive change_frac>=0.5; negative change_frac<0.1; intermediate excluded. The label uses cloudy-minus-clear reference change, not the unary cloud heuristic.",
+ "interpretation": "A below-chance raw-disagreement AUROC is empirical anti-correlation with clouds. The code explicitly stores 1-SSIM, so this is not a swapped SSIM/disagreement sign in the reported code. Negation can improve ranking algebraically, but choosing it after test outcomes is post hoc."
+}

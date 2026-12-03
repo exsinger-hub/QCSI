@@ -1,0 +1,54 @@
+{
+ "note": "exploratory; 20 official val+test ROIs",
+ "step": 97500,
+ "retrain_opt_deletion_ssim_highcloud": {
+  "mean": -0.03269448394421488,
+  "ci": [
+   -0.04946501420752611,
+   -0.018201426528976303
+  ],
+  "n_roi": 20
+ },
+ "retrain_opt_deletion_ssim_all": {
+  "mean": -0.052495417367026675,
+  "ci": [
+   -0.06989219691371545,
+   -0.03703586628922494
+  ],
+  "n_roi": 20
+ },
+ "retrain_opt_deletion_psnr_highcloud": {
+  "mean": -1.7264385282993318,
+  "ci": [
+   -2.959123857691884,
+   -0.5112040593475105
+  ],
+  "n_roi": 20
+ },
+ "retrain_opt_deletion_psnr_all": {
+  "mean": -2.818806824274361,
+  "ci": [
+   -3.969372446760535,
+   -1.69520845993422
+  ],
+  "n_roi": 20
+ },
+ "retrain_opt_deletion_sam_highcloud": {
+  "mean": -1.888373738154769,
+  "ci": [
+   -3.0343549508228898,
+   -0.6775277723092599
+  ],
+  "n_roi": 20
+ },
+ "retrain_opt_deletion_sam_all": {
+  "mean": -2.26526959836483,
+  "ci": [
+   -3.262248848974705,
+   -1.218490169160069
+  ],
+  "n_roi": 20
+ },
+ "specialist_keep_ssim_all": 0.8986334800720215,
+ "specialist_sar_ssim_all": 0.8455187678337097
+}

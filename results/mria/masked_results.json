@@ -1,0 +1,1941 @@
+{
+ "background_stats_sharedmask": {
+  "bias": {
+   "brainU_frac": 0.21674664815266928,
+   "brain_frac": 0.41080236434936523,
+   "pred_bgU_bad": 0.018300720711128222,
+   "pred_bgU_clean": 0.017973399882663516,
+   "pred_bgU_pruned": 0.017904337969927273,
+   "target_bgU": 0.019341750969616406
+  },
+  "misregistration": {
+   "brainU_frac": 0.23231675889756945,
+   "brain_frac": 0.422787348429362,
+   "pred_bgU_bad": 0.019250138204347008,
+   "pred_bgU_clean": 0.018076397952039497,
+   "pred_bgU_pruned": 0.018007902469763006,
+   "target_bgU": 0.019776378224844602
+  },
+  "motion": {
+   "brainU_frac": 0.21674664815266928,
+   "brain_frac": 0.41080236434936523,
+   "pred_bgU_bad": 0.020604502030416774,
+   "pred_bgU_clean": 0.017973399882663516,
+   "pred_bgU_pruned": 0.017904337969927273,
+   "target_bgU": 0.019341750969616406
+  },
+  "noise": {
+   "brainU_frac": 0.21674664815266928,
+   "brain_frac": 0.41080236434936523,
+   "pred_bgU_bad": 0.01845288866577275,
+   "pred_bgU_clean": 0.017973399882663516,
+   "pred_bgU_pruned": 0.017904337969927273,
+   "target_bgU": 0.019341750969616406
+  },
+  "regional_dropout": {
+   "brainU_frac": 0.21674664815266928,
+   "brain_frac": 0.41080236434936523,
+   "pred_bgU_bad": 0.018070616719520483,
+   "pred_bgU_clean": 0.017973399882663516,
+   "pred_bgU_pruned": 0.017904337969927273,
+   "target_bgU": 0.019341750969616406
+  },
+  "subject_swap": {
+   "brainU_frac": 0.23231675889756945,
+   "brain_frac": 0.422787348429362,
+   "pred_bgU_bad": 0.019139617178814548,
+   "pred_bgU_clean": 0.018076397952039497,
+   "pred_bgU_pruned": 0.018007902469763006,
+   "target_bgU": 0.019776378224844602
+  }
+ },
+ "bootstrap": {
+  "draws": 10000,
+  "interval": "two-sided percentile 95%",
+  "resampling": "within cohort (official analysis.masked._bootstrap_ci)",
+  "seed": 20260715,
+  "unit": "patient"
+ },
+ "definitions": {
+  "addition_delta": "metric(clean_full) - metric(pruned)",
+  "deletion_delta": "metric(pruned) - metric(hidden_bad); MAE sign flipped so + favours deletion",
+  "inference": "CPU re-inference of the frozen J0 checkpoints with the original eval_masked functions (load_case_arrays, apply_hidden_anomaly/apply_visible_control, make_condition_arrays, _predict_target); K=3 rows only; clean_full/pruned predictions cached per identical input set",
+  "psnr_brain_*": "10*log10(1/MSE over mask), data_range 1",
+  "ssim_brain_sharedmask": "same SSIM map averaged over (t1n>0)|(t1c>0)|(t2f>0) at the same slice = skull-stripped brain mask valid for all four targets",
+  "ssim_brain_targetgt0": "same SSIM map averaged over target>0 (as requested). NOTE: every t2w slice in this dataset has a constant non-zero background (min 0.02-0.16), so for t2w targets this mask is the whole image",
+  "whole_ssim": "ramsynth/eval/metrics.py::ssim: Gaussian sigma=1.5, 11x11 support (truncate=5/1.5), data_range=1.0, C1=(0.01)^2, C2=(0.03)^2, scipy gaussian_filter mode=reflect, no border crop, mean of full 256x256 SSIM map, prediction unclipped"
+ },
+ "inputs": [
+  {
+   "path": "<server_path>",
+   "sha256": "a07567161804e5a500a5276df94b046f7b9dba2a5340e0adae36e8411a7a2756"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "072ea68f1fe8895dc163fb8939c91b098feeda4392c79afdfea53baaeb8e52f2"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "e06673c3d12396aa4f3cb8ab93146e02f2c811efe12259f7516c47c84bff20c1"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "bb4e2e5ee25bd3ea9b1fadf794cf06607c392ddedab792210059d4afc4807082"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "2c3147261f6b2161ef10b7272534b63cedc80f73400447b64a31ccf8a9b99d89"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "162a70d6a9e8c8e4d411a92e13981937ba04f6c4761ca0e7faf6567703ff1925"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "78f2053ab62729fc876d3d869f466a13330249a7fabe7e86809b07069d2afe99"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "29cb84a53b2f968d36b6122437825a587230cc146f0ceb131d974d24bcd03633"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "e2827de25f62b7ff2f8110bdb5b2917675e26180e0f0214ba8eb5064028ea2ac"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "506133accdaee141ed554b93bd759b5929801dd0351cb2af2afe1a23ee8c35ad"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "bb83f0ba41973e6a1fe799a57d4f3504e744096bb21ace47ae986bac8d8ce3f7"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "305780092a12f35b2a61af79c160b28c0e112f101732e9c3b470dbc8a20ca71f"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "5b903d1d8894f9fef5c92129512016c60123970e10eba5795f47d3d22e9b74f2"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "7aa1098170a5b862a46669ac1dec73949dea1510d44da2f2241b8fd57a60f1c2"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "69c7b0be54607f630587353155468d05a72bbb3dd0b8615467e159fe67826e4d"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "1976362be472c789194e8b477dd16f8cdf03e69b941e7ad110bae4663c950180"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "3be513e1a3d42d3f70d631279f557a8345a6de268e6e6fb5aa8ba11e089acae2"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "5a007eb7690c02ab3c05da6a750443404e9d9a2a8ca6cd727656f320e1d14d4f"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "7b8ed6610470166658664930415d3cfd69bf843049ff5121e0ef2a6a04abcb9d"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "25d6308bb92bc5895612cb7e79e7947f82867b9b5457230770b29e3f8937ee3b"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "699f7e5c20caa2903d0bbd74036e3aab22c8d767eae8fe786e2cb772335d0a25"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "27cb861c2c426607ddecf6d8bbd234df79abe102706bdb76f0925515488a61f0"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "9e63cb0a0155163e81fe348b1c3b853761c0653c87768561dd5f1e7d402f61ad"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "96a4faea9fb95c2196a88649494529f7227066ca9419492da638339c6f1a1fd0"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "8e7db76a294289a0ebb974f7b58a1ba9258ed0b71deec7cd256c16e8bb19e0a8"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "9d61174859a08227cacbb7ef72980973a606b935ab99273eba74720d98bf5c61"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "33fee37812db6e1c53ac5d721a9bc4281c2d1bb750284908c1ea817d374e7014"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "482d228a9393f406d3b73f0f62ac5fcf1741df5b88cbc0d153c5f0a97c08b104"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "17686cda5e736224677da03edc64ec26ced641537d1122a1e3d8832095c576f4"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "17dd179fc03d1cffcf35714beaf56c07780da553aaa3d8763575999cb58d51f8"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "6aef5eb616e0a6c7616c1151711ad7efde1a43abf493d887c0d67dfffe9c599e"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "4eb2aa6242cc848cee26d6a8d8fb08ea7473c5bbd9f100797b886fd76e9b50a2"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "3919a1608ecc2a3cda6bb245e4532cda3aad6344c0e4a4590b4b54c0d6cfab0c"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "abebaaeaf1c16c6f02b41a7a0edafa68c17f20238170af0bc4a214ef7b5cb545"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "fa139e2796a46176282c4af52661052fc222134d4e9ee2bfc05b1cd3d056d9e7"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "66f50fca9232b06663cd3368c0d15ff2094c806d887720a3f184c15ee449a281"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "617e73b600fe33c40f78cef23caa5aeaa07fc745d8e0f3f75196af1f009f415d"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "08a71d85319ec6772750e57fc8d20cab55d2797b35228845f9a839933e963950"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "35f69a0f11c716a3c288c499f461442657ce616352d2c2cbf9e853764af686ef"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "dce173ed250250ecca55390c89e7c3f48fab1d4811fb7c5be3df3706f1e05d37"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "5d97abce23f719b09b27dfb34d1c8a4d0d1ac31b6805114183f31054a464ae15"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "f1be0febde2a246b4c72d3ec790caabde424c9a1080e535f12bb63bd86e6ee43"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "0c5403405408853b733f69bec77e859cd8ff6ae367418e8f59794344f7bf4d08"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "2c2e9d4ae277d440b41ee57a655fbe96cb8a36dedd5e2a5580378d81bd5d2f65"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "ac6ae098d280ac4aa317da8896ed9f2b33919647022ff2aff465bdc110ea299c"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "ff8c5b05621d36fbc0b1aab790ef560ac9322fa3aaba99af4842400d7b9cd664"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "61923a29bd7feba96d783eb37cc7b39247936804ba16cee066baeaa1aa1ba33f"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "4d6159c5bed7f4642406c86666ea7e4b37a775431d49d41d542bb850affbd854"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "51a3f1cddab3ba61b769c6b7399ce48b2b1703d18d7c100d1408eaf67d68dede"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "56cb01289c008721c1e00edc29ff6e474c329d97f582c60987ed122b40046691"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "1fa548d45c5e845d34a663c048251dc26e4ba2228a64bd69309c24119e815bd2"
+  },
+  {
+   "path": "<server_path>",
+   "sha256": "0dedb3ddd66ae93a126e688067cfaa94135d5a3bcd7891462f5b052c29f32784"
+  }
+ ],
+ "n_case_rows": {
+  "continuity": 3456,
+  "core": 5184
+ },
+ "record_reproduction_from_official_records": {
+  "clean_gain": 0.005813495662017428,
+  "clean_gain_ci": [
+   0.004998774435013262,
+   0.0066675918813770985
+  ],
+  "misregistration_rescue": 0.023692642536770652,
+  "n_core_k3_pairs": 5184,
+  "oracle_deletion_ci": [
+   0.020902270166065207,
+   0.028488166683789767
+  ],
+  "oracle_deletion_mean_rescue": 0.024726314397701038,
+  "subjects": 24
+ },
+ "reproduction_max_abs_diff_vs_records": {
+  "brain_mae": 3.2659437180393436e-05,
+  "psnr": 0.0015718047639623478,
+  "ref_vs_map": 0.0,
+  "ssim": 0.00013254127975992347
+ },
+ "results": {
+  "clean_source_addition_core_k3": {
+   "brain_mae_records_targetgt0": {
+    "ci95": [
+     0.0030062683631255746,
+     0.004004774627533698
+    ],
+    "estimate": 0.0035102076430327082,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.003937310443899351,
+     "22": 0.0036844300111633535,
+     "23": 0.0029088824740354235
+    }
+   },
+   "mae_brain_sharedmask": {
+    "ci95": [
+     0.0036943558675478338,
+     0.004856018822780484
+    ],
+    "estimate": 0.00427297461498982,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.004913898805253913,
+     "22": 0.0043108223997764235,
+     "23": 0.0035942026399391216
+    }
+   },
+   "psnr_brain_sharedmask": {
+    "ci95": [
+     0.3046610023939699,
+     0.3830222899728846
+    ],
+    "estimate": 0.3437101267324526,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.39259455291869766,
+     "22": 0.33707669019344544,
+     "23": 0.3014591370852148
+    }
+   },
+   "psnr_brain_targetgt0": {
+    "ci95": [
+     0.29418793878983257,
+     0.36548088560173025
+    ],
+    "estimate": 0.3297802097048322,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.376224856144399,
+     "22": 0.3284652410200677,
+     "23": 0.28465053195003004
+    }
+   },
+   "psnr_whole": {
+    "ci95": [
+     0.29518781066510696,
+     0.36898980067779935
+    ],
+    "estimate": 0.33189677019466873,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.37924181918732813,
+     "22": 0.33043438882514503,
+     "23": 0.28601410257153304
+    }
+   },
+   "ssim_background_sharedmask": {
+    "ci95": [
+     0.0003463917167481392,
+     0.0007839950546348247
+    ],
+    "estimate": 0.0005637293616796943,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.00046186084121515453,
+     "22": 0.00044288554482097833,
+     "23": 0.0007864416990029502
+    }
+   },
+   "ssim_background_targetle0": {
+    "ci95": [
+     0.0003476173237263561,
+     0.0006089470078274704
+    ],
+    "estimate": 0.00046638512296418266,
+    "n_pairs": 3888,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.00048591653959520633,
+     "22": 0.0004930687816562218,
+     "23": 0.0004201700476411199
+    }
+   },
+   "ssim_brain_sharedmask": {
+    "ci95": [
+     0.020551557141887885,
+     0.0256752246661333
+    ],
+    "estimate": 0.023039830254790474,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.02628618167270604,
+     "22": 0.022860567952749766,
+     "23": 0.019972741138915617
+    }
+   },
+   "ssim_brain_targetgt0": {
+    "ci95": [
+     0.016884723523695536,
+     0.021279461548192834
+    ],
+    "estimate": 0.019053573285429865,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.02176644304563256,
+     "22": 0.01883333168631061,
+     "23": 0.01656094512434642
+    }
+   },
+   "ssim_whole_recomputed": {
+    "ci95": [
+     0.00499893559746853,
+     0.006666607872334444
+    ],
+    "estimate": 0.005813169774287521,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.006500494904512217,
+     "22": 0.00567684572681731,
+     "23": 0.005262168691533038
+    }
+   },
+   "ssim_whole_records": {
+    "ci95": [
+     0.004998774435013262,
+     0.0066675918813770985
+    ],
+    "estimate": 0.005813495662017428,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "plain mean over paired cases (official a4 mean_clean_gain)",
+    "seed_means": {
+     "21": 0.006501378236542875,
+     "22": 0.005676508762011236,
+     "23": 0.005262599987498173
+    }
+   }
+  },
+  "misregistration_deletion": {
+   "brain_mae_records_targetgt0": {
+    "ci95": [
+     0.008903544602035119,
+     0.012225730794671704
+    ],
+    "estimate": 0.010557754370437274,
+    "n_pairs": 2592,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.011221426611642668,
+     "22": 0.009881312003175765,
+     "23": 0.010570524496493386
+    }
+   },
+   "mae_brain_sharedmask": {
+    "ci95": [
+     0.010708506969489833,
+     0.014521635262285596
+    ],
+    "estimate": 0.012610095053845777,
+    "n_pairs": 2592,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.01314416287454674,
+     "22": 0.012039574643080156,
+     "23": 0.012646547643910433
+    }
+   },
+   "psnr_brain_sharedmask": {
+    "ci95": [
+     1.065569958606837,
+     1.4839349550667758
+    ],
+    "estimate": 1.2735803167754076,
+    "n_pairs": 2592,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 1.351612118707899,
+     "22": 1.2166158480557543,
+     "23": 1.2525129835625697
+    }
+   },
+   "psnr_brain_targetgt0": {
+    "ci95": [
+     1.0440109530140862,
+     1.4521979583777962
+    ],
+    "estimate": 1.2468033242477299,
+    "n_pairs": 2592,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 1.3300227990157725,
+     "22": 1.1944691631561082,
+     "23": 1.2159180105713092
+    }
+   },
+   "psnr_whole": {
+    "ci95": [
+     1.1052902463814724,
+     1.5383016394355102
+    ],
+    "estimate": 1.3224344655643285,
+    "n_pairs": 2592,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 1.3868271223458617,
+     "22": 1.2704435812602368,
+     "23": 1.3100326930868869
+    }
+   },
+   "ssim_background_sharedmask": {
+    "ci95": [
+     0.008611869005054573,
+     0.012047112931878923
+    ],
+    "estimate": 0.010353789210505414,
+    "n_pairs": 2592,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.010123207881880392,
+     "22": 0.011175471452234131,
+     "23": 0.009762688297401722
+    }
+   },
+   "ssim_background_targetle0": {
+    "ci95": [
+     0.010496624212208717,
+     0.013638533010185895
+    ],
+    "estimate": 0.012120380691986956,
+    "n_pairs": 1944,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.011359649026448529,
+     "22": 0.011879018634330274,
+     "23": 0.013122474415182064
+    }
+   },
+   "ssim_brain_sharedmask": {
+    "ci95": [
+     0.05733705775156241,
+     0.07612527950930646
+    ],
+    "estimate": 0.06675478013432357,
+    "n_pairs": 2592,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.0696543153697635,
+     "22": 0.06268087469575175,
+     "23": 0.06792915033745546
+    }
+   },
+   "ssim_brain_targetgt0": {
+    "ci95": [
+     0.04550295686602782,
+     0.061159430052200196
+    ],
+    "estimate": 0.05341483444349615,
+    "n_pairs": 2592,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.05636659456729529,
+     "22": 0.0502589005228406,
+     "23": 0.05361900824035257
+    }
+   },
+   "ssim_whole_recomputed": {
+    "ci95": [
+     0.020356699132715084,
+     0.027047696790761515
+    ],
+    "estimate": 0.023692694058033408,
+    "n_pairs": 2592,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.02418807980023377,
+     "22": 0.023392303128550476,
+     "23": 0.023497699245315973
+    }
+   },
+   "ssim_whole_records": {
+    "ci95": [
+     0.020356978685860182,
+     0.027047918470115638
+    ],
+    "estimate": 0.023692642536770652,
+    "n_pairs": 2592,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.024187279029086007,
+     "22": 0.023392150043072685,
+     "23": 0.02349849853815326
+    }
+   }
+  },
+  "oracle_deletion_core_k3": {
+   "brain_mae_records_targetgt0": {
+    "ci95": [
+     0.010718280423401281,
+     0.016008766612554553
+    ],
+    "estimate": 0.013335106155097268,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.01366452545485017,
+     "22": 0.013112864093077261,
+     "23": 0.01322792891736437
+    }
+   },
+   "mae_brain_sharedmask": {
+    "ci95": [
+     0.012378670108865165,
+     0.0182891603457356
+    ],
+    "estimate": 0.01529130456593758,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.015653839989170467,
+     "22": 0.015140045750055689,
+     "23": 0.015080027958586586
+    }
+   },
+   "psnr_brain_sharedmask": {
+    "ci95": [
+     1.1473729576634726,
+     1.6933153750650223
+    ],
+    "estimate": 1.416388194045292,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 1.4664697046481638,
+     "22": 1.3962385715436358,
+     "23": 1.3864563059440762
+    }
+   },
+   "psnr_brain_targetgt0": {
+    "ci95": [
+     1.1317030836758175,
+     1.6704861191171783
+    ],
+    "estimate": 1.3982200298891898,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 1.4506502658779,
+     "22": 1.3819142429986264,
+     "23": 1.3620955807910426
+    }
+   },
+   "psnr_whole": {
+    "ci95": [
+     1.1964886296155,
+     1.7511784111073032
+    ],
+    "estimate": 1.4712085137136564,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 1.505440784786287,
+     "22": 1.4544851020731506,
+     "23": 1.4536996542815313
+    }
+   },
+   "ssim_background_sharedmask": {
+    "ci95": [
+     0.008498190877762955,
+     0.012746413502237
+    ],
+    "estimate": 0.010634812451742484,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.01013971563964026,
+     "22": 0.011215774768677701,
+     "23": 0.01054894694690949
+    }
+   },
+   "ssim_background_targetle0": {
+    "ci95": [
+     0.010001962170456624,
+     0.013877971484789477
+    ],
+    "estimate": 0.011991541296442495,
+    "n_pairs": 3888,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.010869667257450102,
+     "22": 0.011646922755404472,
+     "23": 0.01345803387647291
+    }
+   },
+   "ssim_brain_sharedmask": {
+    "ci95": [
+     0.06005270002831081,
+     0.08010780913720093
+    ],
+    "estimate": 0.07005557317830792,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.0719625754706773,
+     "22": 0.06704393655325136,
+     "23": 0.0711602075109951
+    }
+   },
+   "ssim_brain_targetgt0": {
+    "ci95": [
+     0.04970780081876365,
+     0.06667206131723949
+    ],
+    "estimate": 0.05811393099972883,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.06000752347495288,
+     "22": 0.05591764521991266,
+     "23": 0.05841662430432093
+    }
+   },
+   "ssim_whole_recomputed": {
+    "ci95": [
+     0.020902142768324302,
+     0.028488020223826016
+    ],
+    "estimate": 0.024726245889232334,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.0247757711635332,
+     "22": 0.024498498265880745,
+     "23": 0.024904468238283062
+    }
+   },
+   "ssim_whole_records": {
+    "ci95": [
+     0.020902270166065207,
+     0.028488166683789767
+    ],
+    "estimate": 0.024726314397701038,
+    "n_pairs": 5184,
+    "n_subjects": 24,
+    "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+    "seed_means": {
+     "21": 0.024774954746187766,
+     "22": 0.0244987680515088,
+     "23": 0.024905220395406547
+    }
+   }
+  },
+  "oracle_deletion_core_k3_by_target": {
+   "t1c": {
+    "ssim_brain_sharedmask": {
+     "ci95": [
+      0.04739534814561724,
+      0.06889063052158864
+     ],
+     "estimate": 0.05821167299689157,
+     "n_pairs": 1296,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.061459990020082435,
+      "22": 0.05487510628044667,
+      "23": 0.05829992269014562
+     }
+    },
+    "ssim_whole_recomputed": {
+     "ci95": [
+      0.01863593692807447,
+      0.026497471169866914
+     ],
+     "estimate": 0.022602922789820065,
+     "n_pairs": 1296,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.022451406556394538,
+      "22": 0.021770181381962277,
+      "23": 0.02358718043110337
+     }
+    }
+   },
+   "t1n": {
+    "ssim_brain_sharedmask": {
+     "ci95": [
+      0.06496367249949432,
+      0.09276794017447153
+     ],
+     "estimate": 0.07896767390529187,
+     "n_pairs": 1296,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.08111491162380513,
+      "22": 0.07426592970929657,
+      "23": 0.08152218038277394
+     }
+    },
+    "ssim_whole_recomputed": {
+     "ci95": [
+      0.02314197120588356,
+      0.032615272400927035
+     ],
+     "estimate": 0.02789054220455216,
+     "n_pairs": 1296,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.02760079436729872,
+      "22": 0.0265177677748703,
+      "23": 0.029553064471487468
+     }
+    }
+   },
+   "t2f": {
+    "ssim_brain_sharedmask": {
+     "ci95": [
+      0.06264064917043426,
+      0.08250186327023074
+     ],
+     "estimate": 0.0727209082350959,
+     "n_pairs": 1296,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.07361876360762705,
+      "22": 0.06935864453733058,
+      "23": 0.07518531656033006
+     }
+    },
+    "ssim_whole_recomputed": {
+     "ci95": [
+      0.02246619589317604,
+      0.02969555250705829
+     ],
+     "estimate": 0.026128962885635442,
+     "n_pairs": 1296,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.025380230713608374,
+      "22": 0.024995765284820323,
+      "23": 0.028010892658477633
+     }
+    }
+   },
+   "t2w": {
+    "ssim_brain_sharedmask": {
+     "ci95": [
+      0.05860205874008803,
+      0.08248575030245331
+     ],
+     "estimate": 0.0703220375759523,
+     "n_pairs": 1296,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.07165663663119456,
+      "22": 0.0696760656859316,
+      "23": 0.06963341041073075
+     }
+    },
+    "ssim_whole_recomputed": {
+     "ci95": [
+      0.018238651067434376,
+      0.026474584843269977
+     ],
+     "estimate": 0.022282555676921667,
+     "n_pairs": 1296,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.02367065301683116,
+      "22": 0.024710278621870075,
+      "23": 0.018466735392063772
+     }
+    }
+   }
+  },
+  "per_family_deletion": {
+   "bias": {
+    "brain_mae_records_targetgt0": {
+     "ci95": [
+      -0.002990244505288055,
+      -0.0014298462479791813
+     ],
+     "estimate": -0.002189910355812805,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.0025751595378104525,
+      "22": -0.002335694836728239,
+      "23": -0.001658876692899725
+     }
+    },
+    "mae_brain_sharedmask": {
+     "ci95": [
+      -0.003105321349519587,
+      -0.0015222417901142621
+     ],
+     "estimate": -0.0023057013861208352,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.0027430895802655238,
+      "22": -0.0026010269191938094,
+      "23": -0.001572987658903173
+     }
+    },
+    "psnr_brain_sharedmask": {
+     "ci95": [
+      -0.24388430553119742,
+      -0.14381306275489764
+     ],
+     "estimate": -0.1928612721756293,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.22470951140364673,
+      "22": -0.21316153672296587,
+      "23": -0.14071276840027525
+     }
+    },
+    "psnr_brain_targetgt0": {
+     "ci95": [
+      -0.24475961676422406,
+      -0.14587331976012172
+     ],
+     "estimate": -0.19440280177905564,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.22626219268404765,
+      "22": -0.20794392821684327,
+      "23": -0.14900228443627597
+     }
+    },
+    "psnr_whole": {
+     "ci95": [
+      -0.2424207016871399,
+      -0.14361348081645978
+     ],
+     "estimate": -0.19202905648260074,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.22463821524748048,
+      "22": -0.2042620905138329,
+      "23": -0.1471868636864888
+     }
+    },
+    "ssim_background_sharedmask": {
+     "ci95": [
+      -0.0018097620883489175,
+      0.00010031309139093937
+     ],
+     "estimate": -0.00083434354734586,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.0004955312612932436,
+      "22": 0.0003407826485259085,
+      "23": -0.002348282029270245
+     }
+    },
+    "ssim_background_targetle0": {
+     "ci95": [
+      -0.0002800417281634951,
+      -9.475722478417505e-06
+     ],
+     "estimate": -0.00014184577355186455,
+     "n_pairs": 648,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.00015950830656430952,
+      "22": -0.0002457471453541,
+      "23": -2.0281868737184126e-05
+     }
+    },
+    "ssim_brain_sharedmask": {
+     "ci95": [
+      -0.018528840041186413,
+      -0.012147955934846123
+     ],
+     "estimate": -0.015395786019363797,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.017466290941518196,
+      "22": -0.01657753959619866,
+      "23": -0.012143527520374538
+     }
+    },
+    "ssim_brain_targetgt0": {
+     "ci95": [
+      -0.016622795199027443,
+      -0.010538929794758978
+     ],
+     "estimate": -0.013619111900333256,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.01569835161655526,
+      "22": -0.01332179591492383,
+      "23": -0.011837188169520674
+     }
+    },
+    "ssim_whole_recomputed": {
+     "ci95": [
+      -0.004992370310935787,
+      -0.002805843421730023
+     ],
+     "estimate": -0.0039019532274464246,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.004119854821866545,
+      "22": -0.0032882069390139687,
+      "23": -0.00429779792145876
+     }
+    },
+    "ssim_whole_records": {
+     "ci95": [
+      -0.004991407721128868,
+      -0.002806224464362958
+     ],
+     "estimate": -0.0039018004947977913,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.004120093985640007,
+      "22": -0.003288312145923835,
+      "23": -0.004296995352829532
+     }
+    }
+   },
+   "misregistration": {
+    "brain_mae_records_targetgt0": {
+     "ci95": [
+      0.008903544602035119,
+      0.012225730794671704
+     ],
+     "estimate": 0.010557754370437274,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.011221426611642668,
+      "22": 0.009881312003175765,
+      "23": 0.010570524496493386
+     }
+    },
+    "mae_brain_sharedmask": {
+     "ci95": [
+      0.010708506969489833,
+      0.014521635262285596
+     ],
+     "estimate": 0.012610095053845777,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.01314416287454674,
+      "22": 0.012039574643080156,
+      "23": 0.012646547643910433
+     }
+    },
+    "psnr_brain_sharedmask": {
+     "ci95": [
+      1.065569958606837,
+      1.4839349550667758
+     ],
+     "estimate": 1.2735803167754076,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 1.351612118707899,
+      "22": 1.2166158480557543,
+      "23": 1.2525129835625697
+     }
+    },
+    "psnr_brain_targetgt0": {
+     "ci95": [
+      1.0440109530140862,
+      1.4521979583777962
+     ],
+     "estimate": 1.2468033242477299,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 1.3300227990157725,
+      "22": 1.1944691631561082,
+      "23": 1.2159180105713092
+     }
+    },
+    "psnr_whole": {
+     "ci95": [
+      1.1052902463814724,
+      1.5383016394355102
+     ],
+     "estimate": 1.3224344655643285,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 1.3868271223458617,
+      "22": 1.2704435812602368,
+      "23": 1.3100326930868869
+     }
+    },
+    "ssim_background_sharedmask": {
+     "ci95": [
+      0.008611869005054573,
+      0.012047112931878923
+     ],
+     "estimate": 0.010353789210505414,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.010123207881880392,
+      "22": 0.011175471452234131,
+      "23": 0.009762688297401722
+     }
+    },
+    "ssim_background_targetle0": {
+     "ci95": [
+      0.010496624212208717,
+      0.013638533010185895
+     ],
+     "estimate": 0.012120380691986956,
+     "n_pairs": 1944,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.011359649026448529,
+      "22": 0.011879018634330274,
+      "23": 0.013122474415182064
+     }
+    },
+    "ssim_brain_sharedmask": {
+     "ci95": [
+      0.05733705775156241,
+      0.07612527950930646
+     ],
+     "estimate": 0.06675478013432357,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.0696543153697635,
+      "22": 0.06268087469575175,
+      "23": 0.06792915033745546
+     }
+    },
+    "ssim_brain_targetgt0": {
+     "ci95": [
+      0.04550295686602782,
+      0.061159430052200196
+     ],
+     "estimate": 0.05341483444349615,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.05636659456729529,
+      "22": 0.0502589005228406,
+      "23": 0.05361900824035257
+     }
+    },
+    "ssim_whole_recomputed": {
+     "ci95": [
+      0.020356699132715084,
+      0.027047696790761515
+     ],
+     "estimate": 0.023692694058033408,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.02418807980023377,
+      "22": 0.023392303128550476,
+      "23": 0.023497699245315973
+     }
+    },
+    "ssim_whole_records": {
+     "ci95": [
+      0.020356978685860182,
+      0.027047918470115638
+     ],
+     "estimate": 0.023692642536770652,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.024187279029086007,
+      "22": 0.023392150043072685,
+      "23": 0.02349849853815326
+     }
+    }
+   },
+   "motion": {
+    "brain_mae_records_targetgt0": {
+     "ci95": [
+      -0.002565324758817046,
+      -0.0005973469070586483
+     ],
+     "estimate": -0.0015634227848185243,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.0020369602799330494,
+      "22": -0.0009038286689935473,
+      "23": -0.0017494794055289758
+     }
+    },
+    "mae_brain_sharedmask": {
+     "ci95": [
+      -0.0023756423582978184,
+      -0.0010339579867183698
+     ],
+     "estimate": -0.001706304277323151,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.0021820688155199616,
+      "22": -0.0018784174662678183,
+      "23": -0.001058426550181673
+     }
+    },
+    "psnr_brain_sharedmask": {
+     "ci95": [
+      -0.24212210242656446,
+      -0.14597614227840544
+     ],
+     "estimate": -0.19360254194770724,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.23205890246384406,
+      "22": -0.20084696119016698,
+      "23": -0.1479017621891107
+     }
+    },
+    "psnr_brain_targetgt0": {
+     "ci95": [
+      -0.22678799990465973,
+      -0.09477804962314319
+     ],
+     "estimate": -0.15934276584625315,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.1956279177598171,
+      "22": -0.1106616177757902,
+      "23": -0.17173876200315205
+     }
+    },
+    "psnr_whole": {
+     "ci95": [
+      -0.09934822563009253,
+      0.07766115320741215
+     ],
+     "estimate": -0.009942672824176461,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.09608893816142361,
+      "22": 0.10896189407975154,
+      "23": -0.042700974390857314
+     }
+    },
+    "ssim_background_sharedmask": {
+     "ci95": [
+      0.001523106749453522,
+      0.0076959586286685176
+     ],
+     "estimate": 0.004621263728484977,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.002415168970784562,
+      "22": 0.015022395465927629,
+      "23": -0.0035737732512572604
+     }
+    },
+    "ssim_background_targetle0": {
+     "ci95": [
+      0.0034031852418592618,
+      0.0050957810807905285
+     ],
+     "estimate": 0.004239660564264722,
+     "n_pairs": 648,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.001994461923203596,
+      "22": 0.0069794293350437285,
+      "23": 0.0037450904345468425
+     }
+    },
+    "ssim_brain_sharedmask": {
+     "ci95": [
+      -0.0025670831717354973,
+      0.008921759388114901
+     ],
+     "estimate": 0.003177266879041357,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.002233633634762568,
+      "22": 0.0016552262698015464,
+      "23": 0.005642940732559956
+     }
+    },
+    "ssim_brain_targetgt0": {
+     "ci95": [
+      -0.0034336539975659045,
+      0.009014249375081742
+     ],
+     "estimate": 0.0028293255080634985,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.0009985428125971602,
+      "22": 0.007938312557364895,
+      "23": -0.00044887884577155847
+     }
+    },
+    "ssim_whole_recomputed": {
+     "ci95": [
+      0.0011067978424166925,
+      0.0075584132232496375
+     ],
+     "estimate": 0.0043658080488626575,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.0023208704129395324,
+      "22": 0.012236979065300342,
+      "23": -0.001460425331651902
+     }
+    },
+    "ssim_whole_records": {
+     "ci95": [
+      0.0011079451348568155,
+      0.007558271080981588
+     ],
+     "estimate": 0.004365975898036371,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.0023206959774067174,
+      "22": 0.01223642359471847,
+      "23": -0.0014591918780160733
+     }
+    }
+   },
+   "noise": {
+    "brain_mae_records_targetgt0": {
+     "ci95": [
+      -0.003910081145104464,
+      -0.001757393649701255
+     ],
+     "estimate": -0.002834135248525658,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.003056114685549293,
+      "22": -0.0028976564679011087,
+      "23": -0.0025486345921265723
+     }
+    },
+    "mae_brain_sharedmask": {
+     "ci95": [
+      -0.005078213414855968,
+      -0.0027140608767231215
+     ],
+     "estimate": -0.003872195497062851,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.0040326837712878726,
+      "22": -0.004667390225165625,
+      "23": -0.002916512494735055
+     }
+    },
+    "psnr_brain_sharedmask": {
+     "ci95": [
+      -0.35153648265120035,
+      -0.2263780522984081
+     ],
+     "estimate": -0.2903373288861173,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.30945411256402605,
+      "22": -0.3241346825768868,
+      "23": -0.23742319151743896
+     }
+    },
+    "psnr_brain_targetgt0": {
+     "ci95": [
+      -0.3309386680258899,
+      -0.20633239434150327
+     ],
+     "estimate": -0.2697828599024252,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.29174227360342136,
+      "22": -0.28819461139358027,
+      "23": -0.22941169471027387
+     }
+    },
+    "psnr_whole": {
+     "ci95": [
+      -0.3281989513329094,
+      -0.20027701969677153
+     ],
+     "estimate": -0.26540386945878275,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.29295162711318096,
+      "22": -0.27688153993046716,
+      "23": -0.22637844133270027
+     }
+    },
+    "ssim_background_sharedmask": {
+     "ci95": [
+      0.0002843714246342874,
+      0.0025504220360019134
+     ],
+     "estimate": 0.001402110774980236,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.00040568148215565174,
+      "22": 0.004719224224963409,
+      "23": -0.0009185733821783527
+     }
+    },
+    "ssim_background_targetle0": {
+     "ci95": [
+      -0.0002635405338166248,
+      4.227324678312402e-05
+     ],
+     "estimate": -0.00010615209728006155,
+     "n_pairs": 648,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.0002635884425932335,
+      "22": 0.00012778639292843885,
+      "23": -0.00018265424217539004
+     }
+    },
+    "ssim_brain_sharedmask": {
+     "ci95": [
+      -0.017099345110521594,
+      -0.010284803260281925
+     ],
+     "estimate": -0.013637239733710949,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.016623918905805682,
+      "22": -0.014486990124914728,
+      "23": -0.009800810170412433
+     }
+    },
+    "ssim_brain_targetgt0": {
+     "ci95": [
+      -0.014318663278867737,
+      -0.0074155392463583075
+     ],
+     "estimate": -0.010795755461638462,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.013897534133997523,
+      "22": -0.008607823148169318,
+      "23": -0.009881909102748545
+     }
+    },
+    "ssim_whole_recomputed": {
+     "ci95": [
+      -0.003491629273287168,
+      -0.0004475899660845331
+     ],
+     "estimate": -0.0019709303505903407,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.003408399888608899,
+      "22": 0.0005010185569136301,
+      "23": -0.003005409720075753
+     }
+    },
+    "ssim_whole_records": {
+     "ci95": [
+      -0.0034915001809227696,
+      -0.0004477288206423949
+     ],
+     "estimate": -0.0019706809184908557,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": -0.0034079869413158425,
+      "22": 0.0005011857605704246,
+      "23": -0.00300524157472715
+     }
+    }
+   },
+   "regional_dropout": {
+    "brain_mae_records_targetgt0": {
+     "ci95": [
+      0.03232629552141379,
+      0.044590241621294276
+     ],
+     "estimate": 0.03846706769950165,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.038096786717263874,
+      "22": 0.04146694491385015,
+      "23": 0.035837471467390934
+     }
+    },
+    "mae_brain_sharedmask": {
+     "ci95": [
+      0.033616268025201804,
+      0.04589186388687086
+     ],
+     "estimate": 0.0397335841229108,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.03920349815411262,
+      "22": 0.043858268882086736,
+      "23": 0.036138985332533034
+     }
+    },
+    "psnr_brain_sharedmask": {
+     "ci95": [
+      2.347687724483475,
+      3.1948302131538546
+     ],
+     "estimate": 2.7680747169629307,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 2.728781343191844,
+      "22": 3.005418033049852,
+      "23": 2.5700247746470968
+     }
+    },
+    "psnr_brain_targetgt0": {
+     "ci95": [
+      2.3432958117617635,
+      3.1860429366864964
+     ],
+     "estimate": 2.761220478516743,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 2.7225639150966905,
+      "22": 2.9944780103556106,
+      "23": 2.566619510097928
+     }
+    },
+    "psnr_whole": {
+     "ci95": [
+      2.3134601472035463,
+      3.149471249075917
+     ],
+     "estimate": 2.728454078104662,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 2.6976428673558956,
+      "22": 2.9512314554910897,
+      "23": 2.536487911467001
+     }
+    },
+    "ssim_background_sharedmask": {
+     "ci95": [
+      0.0014479774881018047,
+      0.002424581558402518
+     ],
+     "estimate": 0.0019390832112945661,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.0017226609117717408,
+      "22": 0.002891639489125153,
+      "23": 0.0012029492329868046
+     }
+    },
+    "ssim_background_targetle0": {
+     "ci95": [
+      0.0020962093447725962,
+      0.0030713607711227667
+     ],
+     "estimate": 0.0025828505326247254,
+     "n_pairs": 648,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.0019468079838146253,
+      "22": 0.0036892642340629347,
+      "23": 0.0021124793799966166
+     }
+    },
+    "ssim_brain_sharedmask": {
+     "ci95": [
+      0.0335615252055086,
+      0.04764235511803163
+     ],
+     "estimate": 0.040558026923901536,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.03639617090117071,
+      "22": 0.0437658380439781,
+      "23": 0.0415120718265558
+     }
+    },
+    "ssim_brain_targetgt0": {
+     "ci95": [
+      0.030983167658096156,
+      0.04424181824372366
+     ],
+     "estimate": 0.03759883860199572,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.03445183525020679,
+      "22": 0.04048630240112478,
+      "23": 0.03785837815465559
+     }
+    },
+    "ssim_whole_recomputed": {
+     "ci95": [
+      0.008455192302769247,
+      0.012328713735051379
+     ],
+     "estimate": 0.010358088863388404,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.009250628047613313,
+      "22": 0.011846478900091564,
+      "23": 0.009977159642460333
+     }
+    },
+    "ssim_whole_records": {
+     "ci95": [
+      0.008455081552147251,
+      0.012328589882537698
+     ],
+     "estimate": 0.010357576891170216,
+     "n_pairs": 864,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.009250575177989863,
+      "22": 0.01184669837772534,
+      "23": 0.009975457117795449
+     }
+    }
+   },
+   "subject_swap": {
+    "brain_mae_records_targetgt0": {
+     "ci95": [
+      0.012125966045303716,
+      0.020237843978018474
+     ],
+     "estimate": 0.01611245793975726,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.016107624298057673,
+      "22": 0.016344416182978758,
+      "23": 0.015885333338235347
+     }
+    },
+    "mae_brain_sharedmask": {
+     "ci95": [
+      0.013585813452566516,
+      0.02258279035513645
+     ],
+     "estimate": 0.017972514078029383,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.01816351710379419,
+      "22": 0.018240516857031226,
+      "23": 0.017513508273262736
+     }
+    },
+    "psnr_brain_sharedmask": {
+     "ci95": [
+      1.1892872136871384,
+      1.944971763824932
+     ],
+     "estimate": 1.559196071315176,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 1.5813272905884281,
+      "22": 1.5758612950315172,
+      "23": 1.5203996283255827
+     }
+    },
+    "psnr_brain_targetgt0": {
+     "ci95": [
+      1.1832019463611638,
+      1.9326781447617623
+     ],
+     "estimate": 1.5496367355306495,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 1.571277732740028,
+      "22": 1.5693593228411444,
+      "23": 1.5082731510107763
+     }
+    },
+    "psnr_whole": {
+     "ci95": [
+      1.2552778778944085,
+      1.9968424268641842
+     ],
+     "estimate": 1.6199825618629846,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 1.6240544472267124,
+      "22": 1.638526622886065,
+      "23": 1.5973666154761756
+     }
+    },
+    "ssim_background_sharedmask": {
+     "ci95": [
+      0.008278100308004608,
+      0.013607021526917824
+     ],
+     "estimate": 0.01091583569297955,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.010156223397400127,
+      "22": 0.011256078085121269,
+      "23": 0.011335205596417252
+     }
+    },
+    "ssim_background_targetle0": {
+     "ci95": [
+      0.009325847389492901,
+      0.01437034078098597
+     ],
+     "estimate": 0.011862701900898035,
+     "n_pairs": 1944,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.01037968548845168,
+      "22": 0.011414826876478676,
+      "23": 0.013793593337763754
+     }
+    },
+    "ssim_brain_sharedmask": {
+     "ci95": [
+      0.06169662966573699,
+      0.08506692972146462
+     ],
+     "estimate": 0.07335636622229225,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.07427083557159109,
+      "22": 0.07140699841075095,
+      "23": 0.07439126468453473
+     }
+    },
+    "ssim_brain_targetgt0": {
+     "ci95": [
+      0.05300997597336035,
+      0.07291859492144154
+     ],
+     "estimate": 0.06281302755596149,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.06364845238261048,
+      "22": 0.06157638991698471,
+      "23": 0.06321424036828929
+     }
+    },
+    "ssim_whole_recomputed": {
+     "ci95": [
+      0.021237695687647377,
+      0.030256988398135225
+     ],
+     "estimate": 0.025759797720431268,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.025363462526832636,
+      "22": 0.025604693403211014,
+      "23": 0.026311237231250145
+     }
+    },
+    "ssim_whole_records": {
+     "ci95": [
+      0.021237810155747796,
+      0.03025716965919463
+     ],
+     "estimate": 0.02575998625863142,
+     "n_pairs": 2592,
+     "n_subjects": 24,
+     "point_definition": "mean over seeds of mean over subjects (official a1 mean_rescue)",
+     "seed_means": {
+      "21": 0.025362630463289515,
+      "22": 0.025605386059944914,
+      "23": 0.02631194225265983
+     }
+    }
+   }
+  }
+ },
+ "schema": "lso-masked-v1"
+}

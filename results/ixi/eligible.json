@@ -1,0 +1,3466 @@
+{
+ "subjects": [
+  {
+   "n_slices": 101,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI012"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI016"
+  },
+  {
+   "n_slices": 118,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI049"
+  },
+  {
+   "n_slices": 88,
+   "site": "IOP",
+   "split": "val",
+   "subject": "IXI238"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI002"
+  },
+  {
+   "n_slices": 123,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI035"
+  },
+  {
+   "n_slices": 119,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI232"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI017"
+  },
+  {
+   "n_slices": 105,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI013"
+  },
+  {
+   "n_slices": 22,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI014"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI020"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI022"
+  },
+  {
+   "n_slices": 106,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI015"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI021"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI019"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI023"
+  },
+  {
+   "n_slices": 109,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI026"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI025"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI024"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI027"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI028"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI029"
+  },
+  {
+   "n_slices": 108,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI033"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI031"
+  },
+  {
+   "n_slices": 103,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI034"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI036"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI030"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI039"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI038"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI037"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI040"
+  },
+  {
+   "n_slices": 110,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI041"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI042"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI044"
+  },
+  {
+   "n_slices": 111,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI046"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI043"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI045"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI048"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI050"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI053"
+  },
+  {
+   "n_slices": 111,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI051"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI052"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI055"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI054"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI056"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI057"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI058"
+  },
+  {
+   "n_slices": 108,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI059"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI060"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI061"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI062"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI063"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI065"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI064"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI066"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI069"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI067"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI071"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI070"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI068"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI072"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI073"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI074"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI075"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI076"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI077"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI078"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI079"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI081"
+  },
+  {
+   "n_slices": 107,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI080"
+  },
+  {
+   "n_slices": 108,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI083"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI085"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI084"
+  },
+  {
+   "n_slices": 111,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI086"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI087"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI089"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI088"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI090"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI093"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI092"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI091"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI094"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI096"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI095"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI097"
+  },
+  {
+   "n_slices": 112,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI098"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI100"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI101"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI099"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI102"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI103"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI104"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI106"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI105"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI107"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI108"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI109"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI110"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI111"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI112"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI113"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI114"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI115"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI119"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI118"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI117"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI120"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI121"
+  },
+  {
+   "n_slices": 112,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI122"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI123"
+  },
+  {
+   "n_slices": 118,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI126"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI127"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI130"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI129"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI131"
+  },
+  {
+   "n_slices": 111,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI128"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI132"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI134"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI135"
+  },
+  {
+   "n_slices": 109,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI137"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI139"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI136"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI138"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI140"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI142"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI141"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI143"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI144"
+  },
+  {
+   "n_slices": 123,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI145"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI146"
+  },
+  {
+   "n_slices": 118,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI148"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI150"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI151"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI153"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI156"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI154"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI157"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI158"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI159"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI160"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI163"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI161"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI162"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI164"
+  },
+  {
+   "n_slices": 108,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI165"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI166"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI167"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI170"
+  },
+  {
+   "n_slices": 108,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI168"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI169"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI172"
+  },
+  {
+   "n_slices": 106,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI174"
+  },
+  {
+   "n_slices": 119,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI173"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI175"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI176"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI178"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI177"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI179"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI181"
+  },
+  {
+   "n_slices": 106,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI180"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI184"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI183"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI185"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI186"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI188"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI189"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI191"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI192"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI194"
+  },
+  {
+   "n_slices": 111,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI195"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI193"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI197"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI196"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI199"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI198"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI200"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI201"
+  },
+  {
+   "n_slices": 107,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI202"
+  },
+  {
+   "n_slices": 118,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI204"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI205"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI206"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI207"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI209"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI208"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI211"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI210"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI213"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI212"
+  },
+  {
+   "n_slices": 109,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI214"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI217"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI218"
+  },
+  {
+   "n_slices": 112,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI219"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI216"
+  },
+  {
+   "n_slices": 106,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI221"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI222"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI225"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI223"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI224"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI227"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI228"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI226"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI230"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI229"
+  },
+  {
+   "n_slices": 118,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI233"
+  },
+  {
+   "n_slices": 120,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI231"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI234"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI236"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI237"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI239"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI240"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI242"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI241"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI244"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI246"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI248"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI249"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI247"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI250"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI251"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI252"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI253"
+  },
+  {
+   "n_slices": 109,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI254"
+  },
+  {
+   "n_slices": 111,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI255"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI256"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI258"
+  },
+  {
+   "n_slices": 105,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI257"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI259"
+  },
+  {
+   "n_slices": 111,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI260"
+  },
+  {
+   "n_slices": 111,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI261"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI262"
+  },
+  {
+   "n_slices": 107,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI263"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI266"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI265"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI264"
+  },
+  {
+   "n_slices": 108,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI267"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI269"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI268"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI270"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI274"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI277"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI276"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI275"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI278"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI279"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI282"
+  },
+  {
+   "n_slices": 119,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI280"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI284"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI286"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI287"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI285"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI288"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI289"
+  },
+  {
+   "n_slices": 103,
+   "site": "IOP",
+   "split": "val",
+   "subject": "IXI290"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI291"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI292"
+  },
+  {
+   "n_slices": 120,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI293"
+  },
+  {
+   "n_slices": 120,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI294"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI295"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI296"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI298"
+  },
+  {
+   "n_slices": 123,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI297"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI300"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI299"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI302"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI304"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI303"
+  },
+  {
+   "n_slices": 126,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI306"
+  },
+  {
+   "n_slices": 127,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI305"
+  },
+  {
+   "n_slices": 127,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI307"
+  },
+  {
+   "n_slices": 124,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI310"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI308"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI312"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI311"
+  },
+  {
+   "n_slices": 107,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI313"
+  },
+  {
+   "n_slices": 122,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI315"
+  },
+  {
+   "n_slices": 123,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI314"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI317"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI316"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI318"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI319"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI320"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI321"
+  },
+  {
+   "n_slices": 115,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI322"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI324"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI325"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI326"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI327"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI329"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI328"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI330"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI331"
+  },
+  {
+   "n_slices": 121,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI333"
+  },
+  {
+   "n_slices": 118,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI332"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI334"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI336"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI335"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI338"
+  },
+  {
+   "n_slices": 117,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI337"
+  },
+  {
+   "n_slices": 120,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI340"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI341"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI342"
+  },
+  {
+   "n_slices": 130,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI345"
+  },
+  {
+   "n_slices": 130,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI347"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI350"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI344"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI348"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI353"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI351"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI356"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI354"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI358"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI357"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI359"
+  },
+  {
+   "n_slices": 123,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI361"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI360"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI362"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI363"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI364"
+  },
+  {
+   "n_slices": 123,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI365"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI367"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI368"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI369"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI370"
+  },
+  {
+   "n_slices": 128,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI372"
+  },
+  {
+   "n_slices": 117,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI373"
+  },
+  {
+   "n_slices": 127,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI371"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI375"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI376"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI377"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI379"
+  },
+  {
+   "n_slices": 124,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI378"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI380"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI381"
+  },
+  {
+   "n_slices": 111,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI384"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI385"
+  },
+  {
+   "n_slices": 124,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI382"
+  },
+  {
+   "n_slices": 111,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI383"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI387"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI386"
+  },
+  {
+   "n_slices": 130,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI388"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI389"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI391"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI390"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI392"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI393"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI394"
+  },
+  {
+   "n_slices": 124,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI395"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI397"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI396"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI398"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI399"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI400"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI401"
+  },
+  {
+   "n_slices": 123,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI402"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI403"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI406"
+  },
+  {
+   "n_slices": 111,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI404"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI407"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI405"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI408"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI410"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI409"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI411"
+  },
+  {
+   "n_slices": 111,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI412"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI413"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI415"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI414"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI416"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI417"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI418"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI420"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI422"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI419"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI423"
+  },
+  {
+   "n_slices": 120,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI424"
+  },
+  {
+   "n_slices": 120,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI425"
+  },
+  {
+   "n_slices": 118,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI426"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "val",
+   "subject": "IXI427"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI428"
+  },
+  {
+   "n_slices": 120,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI430"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI431"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI432"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI429"
+  },
+  {
+   "n_slices": 118,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI437"
+  },
+  {
+   "n_slices": 119,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI433"
+  },
+  {
+   "n_slices": 122,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI435"
+  },
+  {
+   "n_slices": 111,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI436"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI438"
+  },
+  {
+   "n_slices": 121,
+   "site": "IOP",
+   "split": "val",
+   "subject": "IXI434"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI439"
+  },
+  {
+   "n_slices": 108,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI440"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI441"
+  },
+  {
+   "n_slices": 123,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI442"
+  },
+  {
+   "n_slices": 108,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI443"
+  },
+  {
+   "n_slices": 109,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI444"
+  },
+  {
+   "n_slices": 109,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI445"
+  },
+  {
+   "n_slices": 107,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI446"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI447"
+  },
+  {
+   "n_slices": 109,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI448"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI449"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI450"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI451"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI452"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI453"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI454"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI455"
+  },
+  {
+   "n_slices": 123,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI456"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI457"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI458"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI460"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI459"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI461"
+  },
+  {
+   "n_slices": 129,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI463"
+  },
+  {
+   "n_slices": 117,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI462"
+  },
+  {
+   "n_slices": 118,
+   "site": "IOP",
+   "split": "val",
+   "subject": "IXI464"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI467"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI465"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI468"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI469"
+  },
+  {
+   "n_slices": 130,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI470"
+  },
+  {
+   "n_slices": 122,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI474"
+  },
+  {
+   "n_slices": 116,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI473"
+  },
+  {
+   "n_slices": 117,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI475"
+  },
+  {
+   "n_slices": 124,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI477"
+  },
+  {
+   "n_slices": 127,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI476"
+  },
+  {
+   "n_slices": 123,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI478"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI479"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI480"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI481"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI482"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI483"
+  },
+  {
+   "n_slices": 109,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI484"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI485"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI486"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI487"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI488"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI489"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI490"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI491"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI494"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI493"
+  },
+  {
+   "n_slices": 123,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI492"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI495"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI498"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI497"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI496"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI499"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI501"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI502"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI503"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI504"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI506"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI507"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI505"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI508"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI510"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI511"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI512"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI515"
+  },
+  {
+   "n_slices": 120,
+   "site": "IOP",
+   "split": "val",
+   "subject": "IXI517"
+  },
+  {
+   "n_slices": 108,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI518"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI516"
+  },
+  {
+   "n_slices": 109,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI519"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI521"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI524"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI522"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI523"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI525"
+  },
+  {
+   "n_slices": 124,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI526"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI527"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI528"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI531"
+  },
+  {
+   "n_slices": 122,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI532"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI533"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI534"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI536"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI535"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI538"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI537"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI541"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI539"
+  },
+  {
+   "n_slices": 126,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI542"
+  },
+  {
+   "n_slices": 121,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI543"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI546"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI544"
+  },
+  {
+   "n_slices": 121,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI547"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI549"
+  },
+  {
+   "n_slices": 123,
+   "site": "IOP",
+   "split": "test",
+   "subject": "IXI548"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI550"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI551"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI552"
+  },
+  {
+   "n_slices": 127,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI553"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI554"
+  },
+  {
+   "n_slices": 105,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI556"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI555"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI558"
+  },
+  {
+   "n_slices": 120,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI559"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI560"
+  },
+  {
+   "n_slices": 123,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI561"
+  },
+  {
+   "n_slices": 116,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI562"
+  },
+  {
+   "n_slices": 116,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI563"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI565"
+  },
+  {
+   "n_slices": 118,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI566"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI568"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI567"
+  },
+  {
+   "n_slices": 123,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI569"
+  },
+  {
+   "n_slices": 121,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI571"
+  },
+  {
+   "n_slices": 93,
+   "site": "IOP",
+   "split": "val",
+   "subject": "IXI574"
+  },
+  {
+   "n_slices": 125,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI573"
+  },
+  {
+   "n_slices": 120,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI572"
+  },
+  {
+   "n_slices": 120,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI575"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI576"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI577"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI578"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI579"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI584"
+  },
+  {
+   "n_slices": 114,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI582"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI585"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI586"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI587"
+  },
+  {
+   "n_slices": 118,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI588"
+  },
+  {
+   "n_slices": 117,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI589"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI591"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI592"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI593"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI594"
+  },
+  {
+   "n_slices": 126,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI595"
+  },
+  {
+   "n_slices": 121,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI596"
+  },
+  {
+   "n_slices": 108,
+   "site": "IOP",
+   "split": "train",
+   "subject": "IXI597"
+  },
+  {
+   "n_slices": 112,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI598"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI600"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI599"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI603"
+  },
+  {
+   "n_slices": 119,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI601"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI605"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI606"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "val",
+   "subject": "IXI607"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI609"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI608"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI610"
+  },
+  {
+   "n_slices": 118,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI611"
+  },
+  {
+   "n_slices": 109,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI612"
+  },
+  {
+   "n_slices": 118,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI613"
+  },
+  {
+   "n_slices": 117,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI614"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI617"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI616"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI618"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI619"
+  },
+  {
+   "n_slices": 123,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI621"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI622"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI623"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI625"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI626"
+  },
+  {
+   "n_slices": 120,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI627"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI629"
+  },
+  {
+   "n_slices": 115,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI630"
+  },
+  {
+   "n_slices": 116,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI631"
+  },
+  {
+   "n_slices": 114,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI633"
+  },
+  {
+   "n_slices": 118,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI632"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI634"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI635"
+  },
+  {
+   "n_slices": 118,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI636"
+  },
+  {
+   "n_slices": 110,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI637"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "val",
+   "subject": "IXI638"
+  },
+  {
+   "n_slices": 107,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI639"
+  },
+  {
+   "n_slices": 119,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI641"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI640"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI642"
+  },
+  {
+   "n_slices": 120,
+   "site": "HH",
+   "split": "train",
+   "subject": "IXI643"
+  },
+  {
+   "n_slices": 122,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI644"
+  },
+  {
+   "n_slices": 113,
+   "site": "Guys",
+   "split": "test",
+   "subject": "IXI648"
+  },
+  {
+   "n_slices": 113,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI646"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI651"
+  },
+  {
+   "n_slices": 124,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI652"
+  },
+  {
+   "n_slices": 121,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI653"
+  },
+  {
+   "n_slices": 118,
+   "site": "Guys",
+   "split": "train",
+   "subject": "IXI662"
+  },
+  {
+   "n_slices": 115,
+   "site": "HH",
+   "split": "test",
+   "subject": "IXI661"
+  }
+ ]
+}

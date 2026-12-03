@@ -1,0 +1,19 @@
+{
+ "arbitrary_hidden_target_supported": true,
+ "completed_utc": "2026-10-26T03:16:59.263407+00:00",
+ "cpu_only": true,
+ "elapsed_seconds": 50.25950613198802,
+ "inputs_sha256": {
+  "<server_path>": "ed648ab877ed89f28b71012f18a1dad0c27c8fe29518155e77a2212c2655404f"
+ },
+ "manifest_sha256": "df5d02d71efee8ea0e4f4f1bd38d8d3190be651a45c3c71dc6f116d6cea8dd2c",
+ "missing_cases": 0,
+ "n_cases": 1792,
+ "n_k3_cases": 896,
+ "n_patients": 224,
+ "passed": true,
+ "pid": 632058,
+ "support_code": "<server_path>",
+ "support_code_sha256": "2f60be584446e23448173fef4ea453f6a089f561288f0d62edf62e9c509468ab",
+ "support_reason": "build_prior_volume accepts all four roles; predict_target returns any of four decoder channels, with posterior=None."
+}

@@ -1,0 +1,5 @@
+extends: paper.yaml
+paths:
+  out: outputs/ixi/augmented
+training:
+  augmentation: true

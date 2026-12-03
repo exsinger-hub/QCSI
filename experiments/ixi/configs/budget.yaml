@@ -1,0 +1,3 @@
+extends: paper.yaml
+paths:
+  out: outputs/ixi/budget

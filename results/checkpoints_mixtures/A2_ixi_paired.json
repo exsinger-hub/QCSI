@@ -1,0 +1,4966 @@
+{
+ "status": "COMPLETE",
+ "utc": "2026-10-27T03:32:02.390764+00:00",
+ "direction": "74000_minus_3000",
+ "cells": {
+  "sigma=0.02": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.009578120424458693,
+     "ci95": [
+      0.0022173658537628324,
+      0.01647145014733728
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": -0.016411717555152153,
+     "ci95": [
+      -0.12494183242254173,
+      0.08694363786145766
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "ssim_whole": {
+     "estimate": -0.02434664504348761,
+     "ci95": [
+      -0.027752702125363637,
+      -0.021118898174747724
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": -0.10238552743117547,
+     "ci95": [
+      -0.2149333792180839,
+      0.005002601809580197
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.03548618176358209,
+     "ci95": [
+      -0.03954933930482316,
+      -0.03128917294510412
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6828642845761933,
+     "ci95": [
+      0.5709956065326662,
+      0.7945623766858774
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.045014430894136835,
+     "ci95": [
+      -0.0470497040514198,
+      -0.043017332990117424
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.6170256492000423,
+     "ci95": [
+      0.5077822275387978,
+      0.7267379065618074
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.13893314782719926,
+     "ci95": [
+      0.13483315270051532,
+      0.14294928780787675
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5897178740269062,
+     "ci95": [
+      3.499542966243374,
+      3.6770511788905758
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.08535805041815618,
+     "ci95": [
+      0.08378028537465514,
+      0.0869435369826087
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.5302097582619028,
+     "ci95": [
+      3.447387110162054,
+      3.6111250876034204
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "positive"
+  },
+  "sigma=0.03": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.00474264184479709,
+     "ci95": [
+      -0.002553854049494803,
+      0.011737008116591067
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "psnr_brain": {
+     "estimate": -0.2183267908537131,
+     "ci95": [
+      -0.3315339915261208,
+      -0.11227777578416157
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "ssim_whole": {
+     "estimate": -0.09116980052625437,
+     "ci95": [
+      -0.09548773911805339,
+      -0.08707807830889926
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": -0.2596920792901899,
+     "ci95": [
+      -0.3760745006882841,
+      -0.14980190111379252
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.0403216603432437,
+     "ci95": [
+      -0.04381628371620433,
+      -0.03674207847236651
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.4809492112776324,
+     "ci95": [
+      0.36554377404124583,
+      0.5925634964588751
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.11183758637690357,
+     "ci95": [
+      -0.11458097893784064,
+      -0.10910439632880575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.45971909734102795,
+     "ci95": [
+      0.34652800349640545,
+      0.5706487842063681
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.14376862640686083,
+     "ci95": [
+      0.14062578205389492,
+      0.1468347555676236
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.791632947325467,
+     "ci95": [
+      3.718493889664406,
+      3.862137910779989
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.15218120590092293,
+     "ci95": [
+      0.14994591021915732,
+      0.1544273083014829
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.6875163101209165,
+     "ci95": [
+      3.6188804434111286,
+      3.7537675524887373
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "inconclusive"
+  },
+  "sigma=0.04": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.005558463655545227,
+     "ci95": [
+      -0.0018693846020415275,
+      0.012617108902865161
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "psnr_brain": {
+     "estimate": -0.3202454654395816,
+     "ci95": [
+      -0.4396278005669417,
+      -0.20828721020733718
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "ssim_whole": {
+     "estimate": -0.1285625659820406,
+     "ci95": [
+      -0.13333335425930573,
+      -0.12399014285179133
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": -0.32845000955392584,
+     "ci95": [
+      -0.4513223191056505,
+      -0.2136395622504313
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.03950583853249556,
+     "ci95": [
+      -0.042862141740868526,
+      -0.03610445485117714
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.3790305366917638,
+     "ci95": [
+      0.2597076902343427,
+      0.49344198061732736
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.14923035183268982,
+     "ci95": [
+      -0.1525123076840064,
+      -0.14594062521253448
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.39096116707729206,
+     "ci95": [
+      0.27176555958593357,
+      0.5058811985486446
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.14295280459611273,
+     "ci95": [
+      0.14018643971957834,
+      0.14564880298008898
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.8935516219113353,
+     "ci95": [
+      3.825142098180741,
+      3.9611263578160916
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.18957397135670917,
+     "ci95": [
+      0.1867808082451025,
+      0.1923708763966796
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.756274240384653,
+     "ci95": [
+      3.6908828669327027,
+      3.820301357145533
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "inconclusive"
+  },
+  "sigma=0.05": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.005834662999967757,
+     "ci95": [
+      -0.0017027391626548984,
+      0.013007580975761587
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "psnr_brain": {
+     "estimate": -0.4197448538602246,
+     "ci95": [
+      -0.543216418025291,
+      -0.3029655884809249
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "ssim_whole": {
+     "estimate": -0.14273346155763114,
+     "ci95": [
+      -0.14738647375019465,
+      -0.13826723228893417
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": -0.4017637724398154,
+     "ci95": [
+      -0.5280327018331463,
+      -0.28255048524343984
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.03922963918807303,
+     "ci95": [
+      -0.042559824556873564,
+      -0.03588997661642469
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.2795311482711208,
+     "ci95": [
+      0.1554249833161696,
+      0.39675920062898085
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.16340124740828033,
+     "ci95": [
+      -0.1665694089436942,
+      -0.16023227039591392
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.31764740419140225,
+     "ci95": [
+      0.19423055285943613,
+      0.43667797702530575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.1426766052516902,
+     "ci95": [
+      0.1400325040111198,
+      0.14525281016843195
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.9930510103319787,
+     "ci95": [
+      3.924615322693036,
+      4.063086457856939
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.2037448669322997,
+     "ci95": [
+      0.2010906454598224,
+      0.206375579425105
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.829588003270543,
+     "ci95": [
+      3.7621673802685534,
+      3.8961666731441453
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "inconclusive"
+  },
+  "sigma=0.1": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.0010462730849321936,
+     "ci95": [
+      -0.006528719840510023,
+      0.008235253174488819
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "psnr_brain": {
+     "estimate": -0.7390462838947484,
+     "ci95": [
+      -0.8682695317289897,
+      -0.6167201314957763
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "ssim_whole": {
+     "estimate": -0.13353013154630994,
+     "ci95": [
+      -0.13670272381636553,
+      -0.13057844865833915
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": -0.6696159344042302,
+     "ci95": [
+      -0.8021392256160278,
+      -0.544099650486253
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.04401802910310858,
+     "ci95": [
+      -0.04752985275592707,
+      -0.04052465014218725
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": -0.03977028176340278,
+     "ci95": [
+      -0.1693621295576135,
+      0.08437366814476809
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "ssim_whole": {
+     "estimate": -0.15419791739695912,
+     "ci95": [
+      -0.15629839110802113,
+      -0.15216260006759538
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.049795242226987425,
+     "ci95": [
+      -0.08074624113334249,
+      0.1768791544182153
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.14746499516672576,
+     "ci95": [
+      0.1447778504359804,
+      0.15012328815425327
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.312352440366502,
+     "ci95": [
+      4.239016161959457,
+      4.386749245615219
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.19454153692097853,
+     "ci95": [
+      0.1928935777973509,
+      0.19616422431826855
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.097440165234958,
+     "ci95": [
+      4.023572430103369,
+      4.170523632318208
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "inconclusive"
+  },
+  "sigma=0.15": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": -0.00022485376928691828,
+     "ci95": [
+      -0.007656802241255409,
+      0.006873900410817409
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "psnr_brain": {
+     "estimate": -0.8275335279763316,
+     "ci95": [
+      -0.9597040587660517,
+      -0.7016886037060418
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "ssim_whole": {
+     "estimate": -0.10236372398432841,
+     "ci95": [
+      -0.10593279453979638,
+      -0.09889211316042812
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": -0.7201042959470839,
+     "ci95": [
+      -0.8505471672251672,
+      -0.5944923574974529
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.04528915595732769,
+     "ci95": [
+      -0.04895266222544344,
+      -0.041647109422497317
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": -0.1282575258449863,
+     "ci95": [
+      -0.2590790756708715,
+      -0.0019674961661161673
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "ssim_whole": {
+     "estimate": -0.12303150983497763,
+     "ci95": [
+      -0.12625119124410067,
+      -0.11971540694745847
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": -0.000693119315866191,
+     "ci95": [
+      -0.13041342321728036,
+      0.12762367048679063
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.1487361220209449,
+     "ci95": [
+      0.14602542164900104,
+      0.1514536311639624
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.400839684448086,
+     "ci95": [
+      4.329363599915541,
+      4.473909600007518
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.16337512935899698,
+     "ci95": [
+      0.16017765726177965,
+      0.16649805818071736
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147928526777811,
+     "ci95": [
+      4.074222307313472,
+      4.219388593015316
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "inconclusive"
+  },
+  "sigma=0.2": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": -7.71025642010277e-05,
+     "ci95": [
+      -0.00752197521051452,
+      0.007066022302584158
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "psnr_brain": {
+     "estimate": -0.859234326244788,
+     "ci95": [
+      -0.9918637272572098,
+      -0.7328497608663719
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "ssim_whole": {
+     "estimate": -0.07420774329556855,
+     "ci95": [
+      -0.078194779027075,
+      -0.0702746218791125
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": -0.6552845623599738,
+     "ci95": [
+      -0.7823488573441574,
+      -0.5320564150277247
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.04514140475224181,
+     "ci95": [
+      -0.048973679724687975,
+      -0.04133589811821929
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": -0.1599583241134426,
+     "ci95": [
+      -0.29088515723270025,
+      -0.03293680962722367
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "ssim_whole": {
+     "estimate": -0.09487552914621777,
+     "ci95": [
+      -0.09885828552031632,
+      -0.09081717197560366
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.064126614271244,
+     "ci95": [
+      -0.06333483194525354,
+      0.19064726847185237
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.14858837081585896,
+     "ci95": [
+      0.14586670162804619,
+      0.151326682311494
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.432540482716543,
+     "ci95": [
+      4.3641187587498145,
+      4.50166839216042
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.13521914867023713,
+     "ci95": [
+      0.13121904057844322,
+      0.1391279777858287
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.083108793190702,
+     "ci95": [
+      4.012256577985902,
+      4.151719864219014
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "inconclusive"
+  },
+  "bias=0.25": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.044524012010402826,
+     "ci95": [
+      0.03752021535858872,
+      0.051062078942929294
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 0.0038697277893097147,
+     "ci95": [
+      -0.10365823686777735,
+      0.10941620180234736
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "ssim_whole": {
+     "estimate": 0.020657429075269986,
+     "ci95": [
+      0.017678167888982833,
+      0.023331241428354927
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": -0.026728959305937786,
+     "ci95": [
+      -0.13552450951252912,
+      0.07915817844218703
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.0005402901776379559,
+     "ci95": [
+      -0.0009212133606719455,
+      -0.00016027964914358132
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.703145729920655,
+     "ci95": [
+      0.6676905008198616,
+      0.738521710019189
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -1.035677537923654e-05,
+     "ci95": [
+      -0.00015185523466771115,
+      0.00013024364868765827
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "psnr_whole": {
+     "estimate": 0.6926822173252802,
+     "ci95": [
+      0.6581247747715,
+      0.7270919688361599
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.10398725624125514,
+     "ci95": [
+      0.1008038718390182,
+      0.10715449369945142
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5694364286824443,
+     "ci95": [
+      3.4862011643576074,
+      3.6512577661435435
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04035397629939858,
+     "ci95": [
+      0.03911945365190642,
+      0.04161829556637689
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.454553190136665,
+     "ci95": [
+      3.3715729688730756,
+      3.5362367654784648
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "positive"
+  },
+  "bias=0.5": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.04488751784632722,
+     "ci95": [
+      0.03797552548530106,
+      0.05138154331984709
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 0.601015755063427,
+     "ci95": [
+      0.4937857978731105,
+      0.7073286910339985
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.021050386235061093,
+     "ci95": [
+      0.018099619181747417,
+      0.023726328171124852
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 0.5730414427293534,
+     "ci95": [
+      0.4630790180717229,
+      0.6818444555457046
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.00017678434171356636,
+     "ci95": [
+      -0.0011670010465408315,
+      0.0007986085358430593
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "psnr_brain": {
+     "estimate": 1.3002917571947725,
+     "ci95": [
+      1.2465725951890438,
+      1.3540699124482443
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.00038260038441187416,
+     "ci95": [
+      4.330368881229702e-06,
+      0.000753526373661697
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 1.2924526193605714,
+     "ci95": [
+      1.2399438811047787,
+      1.345018563587681
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.10362375040533074,
+     "ci95": [
+      0.1004981085635467,
+      0.10677726345370574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 2.972290401408327,
+     "ci95": [
+      2.9003519756260165,
+      3.042814874583806
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.03996101913960749,
+     "ci95": [
+      0.03878001317400554,
+      0.041203356614647337
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 2.8547827881013736,
+     "ci95": [
+      2.7836646941390124,
+      2.9259249615819325
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "positive"
+  },
+  "bias=0.75": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.048005810751679985,
+     "ci95": [
+      0.04115966815879087,
+      0.05445195434557997
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 0.9484068513765288,
+     "ci95": [
+      0.8421641867917107,
+      1.052039171933743
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.022271387945899293,
+     "ci95": [
+      0.019326200340495054,
+      0.024946287346525976
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 0.9178826747316204,
+     "ci95": [
+      0.809813793550365,
+      1.024281583882629
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": 0.002941508563639215,
+     "ci95": [
+      0.0015343730629956513,
+      0.004327062987135272
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 1.6476828535078742,
+     "ci95": [
+      1.5870365911418136,
+      1.7076541000992038
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.0016036020952500808,
+     "ci95": [
+      0.0010714735039445457,
+      0.0021197652280154234
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 1.6372938513628386,
+     "ci95": [
+      1.5784223953578418,
+      1.6953709478796324
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.10050545749997794,
+     "ci95": [
+      0.09742358821250209,
+      0.10359053678160911
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 2.6248993050952247,
+     "ci95": [
+      2.560455668409685,
+      2.6888359314365697
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.038740017428769265,
+     "ci95": [
+      0.037567008658736835,
+      0.03994106812651334
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 2.5099415560991067,
+     "ci95": [
+      2.4440427911673956,
+      2.5752615677655197
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "positive"
+  },
+  "bias=1": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.05299465119494233,
+     "ci95": [
+      0.046067035453746435,
+      0.05954316206056778
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 1.2031938955783834,
+     "ci95": [
+      1.0965233690097596,
+      1.3073432001960519
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.023946823804341558,
+     "ci95": [
+      0.0209520274842968,
+      0.02667836501724997
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 1.1631784777661784,
+     "ci95": [
+      1.0542960065154106,
+      1.2681400574177948
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": 0.007930349006901564,
+     "ci95": [
+      0.006257630951194322,
+      0.009578450633382408
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 1.9024698977097292,
+     "ci95": [
+      1.8358760402066774,
+      1.9684608642971968
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.0032790379536923354,
+     "ci95": [
+      0.0026587371931346524,
+      0.0039029148865102866
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 1.8825896543973961,
+     "ci95": [
+      1.817718756119445,
+      1.9471269777449256
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.0955166170567156,
+     "ci95": [
+      0.09255140019520453,
+      0.09845492058731768
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 2.370112260893371,
+     "ci95": [
+      2.3102945682784775,
+      2.428919145037846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.037064581570327014,
+     "ci95": [
+      0.035950327220290186,
+      0.03819459127555703
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 2.264645753064549,
+     "ci95": [
+      2.204592029952877,
+      2.3239910844752294
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "positive"
+  },
+  "ghosting=0.25": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.03378341159594132,
+     "ci95": [
+      0.02680118099032981,
+      0.040281767671819575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": -0.249014823874463,
+     "ci95": [
+      -0.3500825317628242,
+      -0.15219068822780138
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "ssim_whole": {
+     "estimate": -0.014193366724513358,
+     "ci95": [
+      -0.017431295098028245,
+      -0.01119724251255167
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": -0.2103966512011656,
+     "ci95": [
+      -0.30858732974425157,
+      -0.11574515256612672
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.011280890592099453,
+     "ci95": [
+      -0.012733589422033582,
+      -0.009783659278416878
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.45026117825688244,
+     "ci95": [
+      0.38636329425440297,
+      0.5165930943434899
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.03486115257516259,
+     "ci95": [
+      -0.03626221388485317,
+      -0.03345026135089415
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.5090145254300523,
+     "ci95": [
+      0.45437990994818506,
+      0.5654264525600454
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.11472785665571661,
+     "ci95": [
+      0.11198701346192713,
+      0.11754428914503973
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.8223209803462175,
+     "ci95": [
+      3.7055834592766725,
+      3.9328499950928935
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.0752047720991819,
+     "ci95": [
+      0.07384585601423317,
+      0.0766018769793666
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.638220882031892,
+     "ci95": [
+      3.5398962590489496,
+      3.7320040621870345
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "positive"
+  },
+  "ghosting=0.5": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.03652341791224168,
+     "ci95": [
+      0.029480255903168794,
+      0.04308126868504326
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 0.26021576862875245,
+     "ci95": [
+      0.15151196020048077,
+      0.3665319617112886
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.013739116154975384,
+     "ci95": [
+      -0.017087594437759045,
+      -0.010613696370172357
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.4805801630492065,
+     "ci95": [
+      0.37859644539545356,
+      0.58110224661364
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.008540884275799096,
+     "ci95": [
+      -0.010387569338739381,
+      -0.006586761678750399
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.9594917707600978,
+     "ci95": [
+      0.8815026865476537,
+      1.0411552385377612
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.0344069020056246,
+     "ci95": [
+      -0.03597304858303695,
+      -0.03279659795266887
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 1.1999913396804247,
+     "ci95": [
+      1.1329565815755271,
+      1.2689304640111272
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.11198785033941629,
+     "ci95": [
+      0.10928650071660347,
+      0.11470089796576084
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.3130903878430025,
+     "ci95": [
+      3.1923447403848697,
+      3.425347798406511
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.07475052152964394,
+     "ci95": [
+      0.0732959566837202,
+      0.07626011381534939
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 2.9472440677815217,
+     "ci95": [
+      2.856354693835252,
+      3.034499200368804
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "positive"
+  },
+  "ghosting=0.75": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.03840599071456449,
+     "ci95": [
+      0.031327973691858496,
+      0.0450585578938827
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 0.5818593118821528,
+     "ci95": [
+      0.47406045045192435,
+      0.6869361760766672
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.004579236860207027,
+     "ci95": [
+      -0.008114971537021365,
+      -0.0012199553285149676
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 1.0892184201813413,
+     "ci95": [
+      0.9842565457389991,
+      1.193463005724357
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.006658311473476292,
+     "ci95": [
+      -0.00864443374783319,
+      -0.004578677531654827
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 1.281135314013498,
+     "ci95": [
+      1.20502495795735,
+      1.3587189056962643
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.025247022710856243,
+     "ci95": [
+      -0.027107096387393094,
+      -0.023358009016888802
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 1.8086295968125592,
+     "ci95": [
+      1.7407797192701548,
+      1.878466419406286
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.11010527753709347,
+     "ci95": [
+      0.10744088378963279,
+      0.11275171230538306
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 2.991446844589601,
+     "ci95": [
+      2.884708645395855,
+      3.090958805252765
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.0655906422348756,
+     "ci95": [
+      0.06386029274857342,
+      0.06735839072672574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 2.3386058106493866,
+     "ci95": [
+      2.2626493882229135,
+      2.4112760985422637
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "positive"
+  },
+  "ghosting=1": {
+   "n_rows": 5664,
+   "n_rows_original": 5664,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.038678788720620645,
+     "ci95": [
+      0.03150496840548963,
+      0.0454214391295511
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 0.7525533455246337,
+     "ci95": [
+      0.6461924116489447,
+      0.8543923442911984
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.00011431226718899521,
+     "ci95": [
+      -0.0035955322112954475,
+      0.0036302191658122364
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "inconclusive"
+    },
+    "psnr_whole": {
+     "estimate": 1.4800969041033918,
+     "ci95": [
+      1.372759035128623,
+      1.585199020977553
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.006385513467420139,
+     "ci95": [
+      -0.008464714471259871,
+      -0.004232293764599377
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 1.4518293476559792,
+     "ci95": [
+      1.378166340298621,
+      1.5246191873809356
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020553473583460224,
+     "ci95": [
+      -0.022623659711689045,
+      -0.018428954478027556
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 2.19950808073461,
+     "ci95": [
+      2.128154687711092,
+      2.2708382414674646
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": -0.04506430218804078,
+     "ci95": [
+      -0.05161236788264972,
+      -0.03813098465393754
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 0.6992760021313454,
+     "ci95": [
+      0.5983184977370246,
+      0.8065855676298496
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.020667785850649222,
+     "ci95": [
+      -0.02332711511829518,
+      -0.017723600517480974
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 0.7194111766312178,
+     "ci95": [
+      0.6171574328325535,
+      0.8286191955346589
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.10983247953103734,
+     "ci95": [
+      0.10724490408832568,
+      0.11242195450601628
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 2.8207528109471203,
+     "ci95": [
+      2.7325231731377575,
+      2.9041214247058535
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.06089709310747958,
+     "ci95": [
+      0.05895929972006367,
+      0.06286770799690704
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 1.9477273267273352,
+     "ci95": [
+      1.8857194752490232,
+      2.0072668578570614
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.1034469660636172,
+     "ci95": [
+      0.10021365103519823,
+      0.10669935498335846
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.272582158603099,
+     "ci95": [
+      4.171978689307581,
+      4.371468105996983
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04034361952401934,
+     "ci95": [
+      0.03907410462795175,
+      0.04163272957071119
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.147235407461945,
+     "ci95": [
+      4.047963029706543,
+      4.244323994155575
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.14851126825165797,
+     "ci95": [
+      0.1406600271711175,
+      0.15604534806248288
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 3.5733061564717543,
+     "ci95": [
+      3.453219673480628,
+      3.689919696941488
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.061011405374668565,
+     "ci95": [
+      0.05775883783733076,
+      0.06400163219009466
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 3.427824230830727,
+     "ci95": [
+      3.304228151525654,
+      3.5461259804457574
+     ],
+     "n_patients": 118,
+     "n_rows": 5664,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "positive"
+  },
+  "snr=12": {
+   "n_rows": 944,
+   "n_rows_original": 944,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": -0.014339891910922173,
+     "ci95": [
+      -0.01956308471153593,
+      -0.009186983867614329
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 2.8055730974861546,
+     "ci95": [
+      2.5555430794322733,
+      3.0584931594207543
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.2112045934822476,
+     "ci95": [
+      -0.214448517777088,
+      -0.20803678336735834
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 2.7617539005286527,
+     "ci95": [
+      2.5138899026409622,
+      3.011705346193676
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.0004702428745854868,
+     "ci95": [
+      -0.00647121058236583,
+      0.005544818592900319
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "inconclusive"
+    },
+    "psnr_brain": {
+     "estimate": 3.256734383454516,
+     "ci95": [
+      2.9549456807857544,
+      3.56043238799969
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.20555401892044595,
+     "ci95": [
+      -0.20908414461509306,
+      -0.20206332428451693
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 3.2348611374953116,
+     "ci95": [
+      2.933723670054457,
+      3.5360593938862572
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": 0.01386964903633669,
+     "ci95": [
+      0.009508450990506859,
+      0.018175016672506556
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 0.4511612859683621,
+     "ci95": [
+      0.31712651294509975,
+      0.5810751691072132
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.005650574561801638,
+     "ci95": [
+      0.004433083261503616,
+      0.006949977478514758
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 0.47310723696665863,
+     "ci95": [
+      0.34592250131200275,
+      0.5966378657434913
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.12363385177835268,
+     "ci95": [
+      0.11959483622586238,
+      0.12785239561465137
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 2.6433437299387075,
+     "ci95": [
+      2.513750332566211,
+      2.7750947119745675
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.25372579149791047,
+     "ci95": [
+      0.25081104572474777,
+      0.25675292744419165
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 2.6820713694386473,
+     "ci95": [
+      2.5580112479943087,
+      2.8048983904618714
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.12316360890376718,
+     "ci95": [
+      0.11970882869656937,
+      0.12676985015761696
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 5.900078113393225,
+     "ci95": [
+      5.708219040154943,
+      6.089336262015858
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04817177257746455,
+     "ci95": [
+      0.04689916975132665,
+      0.04949021892080847
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 5.916932506933959,
+     "ci95": [
+      5.7212999791972825,
+      6.10989544612691
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.1092939598674305,
+     "ci95": [
+      0.10654609104544817,
+      0.11227378738678122
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 5.4489168274248625,
+     "ci95": [
+      5.29712892765904,
+      5.604910946082439
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04252119801566291,
+     "ci95": [
+      0.041594228765669726,
+      0.04349081862012782
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 5.443825269967302,
+     "ci95": [
+      5.290992606848974,
+      5.60048930056384
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "negative"
+  },
+  "snr=18": {
+   "n_rows": 944,
+   "n_rows_original": 944,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": -0.026379771212571335,
+     "ci95": [
+      -0.0317398637514608,
+      -0.021122783601143943
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 2.8444857300381323,
+     "ci95": [
+      2.6216765391847354,
+      3.0698523098955692
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.1823881626580575,
+     "ci95": [
+      -0.18624872843551643,
+      -0.1785752823321228
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 2.85473186003046,
+     "ci95": [
+      2.631853559457481,
+      3.083041233332742
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.012510122176234647,
+     "ci95": [
+      -0.018433085240499286,
+      -0.006533102560609038
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 3.2956470160064946,
+     "ci95": [
+      3.0239893018517683,
+      3.562381200807983
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.17673758809625584,
+     "ci95": [
+      -0.18095451547351663,
+      -0.1725670521586355
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 3.3278390969971188,
+     "ci95": [
+      3.0529777296876235,
+      3.598425985435534
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": 0.01386964903633669,
+     "ci95": [
+      0.009508450990506859,
+      0.018175016672506556
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 0.4511612859683621,
+     "ci95": [
+      0.31712651294509975,
+      0.5810751691072132
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.005650574561801638,
+     "ci95": [
+      0.004433083261503616,
+      0.006949977478514758
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 0.47310723696665863,
+     "ci95": [
+      0.34592250131200275,
+      0.5966378657434913
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.13567373108000186,
+     "ci95": [
+      0.13157458532157262,
+      0.13997858899250593
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 2.6044310973867297,
+     "ci95": [
+      2.5109829928138607,
+      2.7008649627473504
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.2249093606737204,
+     "ci95": [
+      0.22147886922282276,
+      0.2283855068703371
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 2.58909340993684,
+     "ci95": [
+      2.4959564939813657,
+      2.683940488922162
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.12316360890376718,
+     "ci95": [
+      0.11970882869656937,
+      0.12676985015761696
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 5.900078113393225,
+     "ci95": [
+      5.708219040154943,
+      6.089336262015858
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04817177257746455,
+     "ci95": [
+      0.04689916975132665,
+      0.04949021892080847
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 5.916932506933959,
+     "ci95": [
+      5.7212999791972825,
+      6.10989544612691
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.1092939598674305,
+     "ci95": [
+      0.10654609104544817,
+      0.11227378738678122
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 5.4489168274248625,
+     "ci95": [
+      5.29712892765904,
+      5.604910946082439
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04252119801566291,
+     "ci95": [
+      0.041594228765669726,
+      0.04349081862012782
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 5.443825269967302,
+     "ci95": [
+      5.290992606848974,
+      5.60048930056384
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "negative"
+  },
+  "snr=24": {
+   "n_rows": 944,
+   "n_rows_original": 944,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": -0.02379870949305858,
+     "ci95": [
+      -0.029274138728926237,
+      -0.018243488834311507
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 3.0080624627257344,
+     "ci95": [
+      2.849033233656084,
+      3.1698931947424165
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.0761405570453817,
+     "ci95": [
+      -0.08115584485543813,
+      -0.07108600347632163
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 2.935046033357901,
+     "ci95": [
+      2.775859138530616,
+      3.097110194776408
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": -0.00992906045672189,
+     "ci95": [
+      -0.015269966816575392,
+      -0.004646316367247417
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_brain": {
+     "estimate": 3.4592237486940967,
+     "ci95": [
+      3.2681465075152203,
+      3.649932770179172
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": -0.07048998248358003,
+     "ci95": [
+      -0.07519745287552293,
+      -0.06575248543651457
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "negative"
+    },
+    "psnr_whole": {
+     "estimate": 3.408153270324558,
+     "ci95": [
+      3.2123003601453797,
+      3.6023887012044558
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": 0.01386964903633669,
+     "ci95": [
+      0.009508450990506859,
+      0.018175016672506556
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 0.4511612859683621,
+     "ci95": [
+      0.31712651294509975,
+      0.5810751691072132
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.005650574561801638,
+     "ci95": [
+      0.004433083261503616,
+      0.006949977478514758
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 0.47310723696665863,
+     "ci95": [
+      0.34592250131200275,
+      0.5966378657434913
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.13309266936048908,
+     "ci95": [
+      0.12935955769909616,
+      0.1370808023099212
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 2.4408543646991276,
+     "ci95": [
+      2.383155732742137,
+      2.4962178430390125
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.11866175506104458,
+     "ci95": [
+      0.11407525436739925,
+      0.12314405562882492
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 2.508779236609401,
+     "ci95": [
+      2.458314980106713,
+      2.558807211604347
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.12316360890376718,
+     "ci95": [
+      0.11970882869656937,
+      0.12676985015761696
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 5.900078113393225,
+     "ci95": [
+      5.708219040154943,
+      6.089336262015858
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04817177257746455,
+     "ci95": [
+      0.04689916975132665,
+      0.04949021892080847
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 5.916932506933959,
+     "ci95": [
+      5.7212999791972825,
+      6.10989544612691
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.1092939598674305,
+     "ci95": [
+      0.10654609104544817,
+      0.11227378738678122
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 5.4489168274248625,
+     "ci95": [
+      5.29712892765904,
+      5.604910946082439
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04252119801566291,
+     "ci95": [
+      0.041594228765669726,
+      0.04349081862012782
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 5.443825269967302,
+     "ci95": [
+      5.290992606848974,
+      5.60048930056384
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "negative"
+  },
+  "snr=30": {
+   "n_rows": 944,
+   "n_rows_original": 944,
+   "n_unreachable": 0,
+   "n_patients": 118,
+   "n_patients_original": 118,
+   "U": {
+    "ssim_brain": {
+     "estimate": 0.0399485048004453,
+     "ci95": [
+      0.024134273635764012,
+      0.05638759276086803
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.17260657237834,
+     "ci95": [
+      3.967560600096351,
+      4.376422761416104
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.02171776856682378,
+     "ci95": [
+      0.015515757803780375,
+      0.027988791972956166
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.131375111702189,
+     "ci95": [
+      3.9287766587158917,
+      4.331049234396625
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "H": {
+    "ssim_brain": {
+     "estimate": 0.053818153836781985,
+     "ci95": [
+      0.04008482251866164,
+      0.06805261010516976
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 4.623767858346703,
+     "ci95": [
+      4.41909430957657,
+      4.824717914524068
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.027368343128625412,
+     "ci95": [
+      0.021563653268670303,
+      0.03327683189585868
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 4.604482348668848,
+     "ci95": [
+      4.406045532174677,
+      4.8016994368722115
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "V": {
+    "ssim_brain": {
+     "estimate": 0.01386964903633669,
+     "ci95": [
+      0.009508450990506859,
+      0.018175016672506556
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 0.4511612859683621,
+     "ci95": [
+      0.31712651294509975,
+      0.5810751691072132
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.005650574561801638,
+     "ci95": [
+      0.004433083261503616,
+      0.006949977478514758
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 0.47310723696665863,
+     "ci95": [
+      0.34592250131200275,
+      0.5966378657434913
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "keep": {
+    "ssim_brain": {
+     "estimate": 0.0693454550669852,
+     "ci95": [
+      0.05469629543933178,
+      0.08369748161793975
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 1.2763102550465215,
+     "ci95": [
+      1.0423452034435323,
+      1.5017597466372534
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.020803429448839134,
+     "ci95": [
+      0.014856935672653108,
+      0.02665040401331544
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 1.312450158265111,
+     "ci95": [
+      1.0794557220548482,
+      1.5384388887754585
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "clean": {
+    "ssim_brain": {
+     "estimate": 0.12316360890376718,
+     "ci95": [
+      0.11970882869656937,
+      0.12676985015761696
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 5.900078113393225,
+     "ci95": [
+      5.708219040154943,
+      6.089336262015858
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04817177257746455,
+     "ci95": [
+      0.04689916975132665,
+      0.04949021892080847
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 5.916932506933959,
+     "ci95": [
+      5.7212999791972825,
+      6.10989544612691
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "drop": {
+    "ssim_brain": {
+     "estimate": 0.1092939598674305,
+     "ci95": [
+      0.10654609104544817,
+      0.11227378738678122
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_brain": {
+     "estimate": 5.4489168274248625,
+     "ci95": [
+      5.29712892765904,
+      5.604910946082439
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "ssim_whole": {
+     "estimate": 0.04252119801566291,
+     "ci95": [
+      0.041594228765669726,
+      0.04349081862012782
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    },
+    "psnr_whole": {
+     "estimate": 5.443825269967302,
+     "ci95": [
+      5.290992606848974,
+      5.60048930056384
+     ],
+     "n_patients": 118,
+     "n_rows": 944,
+     "classification": "positive"
+    }
+   },
+   "status": "COMPLETE",
+   "classification": "positive"
+  }
+ }
+}

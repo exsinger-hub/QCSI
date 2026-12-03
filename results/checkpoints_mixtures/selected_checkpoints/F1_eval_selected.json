@@ -1,0 +1,880 @@
+{
+ "status": "COMPLETE",
+ "tag": "selected",
+ "inputs": {
+  "<server_path>": "f7df7a794d4c3e39921d47600c83f10ef840eb664df9459a6770fe50e425c043"
+ },
+ "n_cases": 153216,
+ "n_patients": 224,
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2027,
+  "unit": "patient",
+  "strata": "MEN/MET",
+  "interval": "percentile 95%",
+  "refit_during_bootstrap": false
+ },
+ "policies": {
+  "LSO": {
+   "gain": {
+    "mean": 0.028496234671315086,
+    "ci95": [
+     0.026998341748546248,
+     0.03000016074229887
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.5400069315281287,
+    "ci95": [
+     0.5033390752133698,
+     0.5764250462945374
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 0.46192956349206343,
+    "ci95": [
+     0.448040511434837,
+     0.47619047619047616
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.07913664369256475,
+    "ci95": [
+     0.0697639280492899,
+     0.08912923585004176
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": 0.1713175556340516
+  },
+  "unary": {
+   "gain": {
+    "mean": 0.004595693010869296,
+    "ci95": [
+     0.004223824976101428,
+     0.004984483401903163
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.09132334188049666,
+    "ci95": [
+     0.08421244231177649,
+     0.09863442025348336
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 0.07277960526315788,
+    "ci95": [
+     0.07033208020050126,
+     0.0752858709273183
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.01921470342522974,
+    "ci95": [
+     0.017047664734753547,
+     0.021446846282372596
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": 0.2640121962155861
+  },
+  "relational": {
+   "gain": {
+    "mean": 0.02477621980303952,
+    "ci95": [
+     0.023042947803533997,
+     0.026499070092722826
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.46271996182470504,
+    "ci95": [
+     0.42288640412303224,
+     0.5028894968292467
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 0.6457745927318295,
+    "ci95": [
+     0.6273554981203008,
+     0.6640104493003343
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.19103748955722638,
+    "ci95": [
+     0.1765610314849624,
+     0.2055726882309942
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": 0.29582689022972825
+  },
+  "combined": {
+   "gain": {
+    "mean": 0.02473036970847595,
+    "ci95": [
+     0.022984815877465693,
+     0.026466300922325253
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.4646459112379609,
+    "ci95": [
+     0.42454219042625985,
+     0.5048673942657153
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 0.6530192669172933,
+    "ci95": [
+     0.6341372637322473,
+     0.6716796875000001
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.1950253237259816,
+    "ci95": [
+     0.1803135769110276,
+     0.2097954848057644
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": 0.2986517145912666
+  },
+  "ridge_unary": {
+   "gain": {
+    "mean": 0.0012794960321028238,
+    "ci95": [
+     0.0009293270958493316,
+     0.001626483859998183
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.04943382506101194,
+    "ci95": [
+     0.04070885171133578,
+     0.05815352425219516
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 0.12948386591478697,
+    "ci95": [
+     0.11462200422932331,
+     0.14485481281328322
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.06313961988304093,
+    "ci95": [
+     0.05397575971177944,
+     0.07251200918964076
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": 0.48762538434396885
+  },
+  "ridge_relational": {
+   "gain": {
+    "mean": 0.008879489436112725,
+    "ci95": [
+     0.007969506107119644,
+     0.009796411926846096
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.2020397038138289,
+    "ci95": [
+     0.17979233094321428,
+     0.22483369370182535
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 0.2885534147869674,
+    "ci95": [
+     0.27778414134294066,
+     0.2995840839076859
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.0991737155388471,
+    "ci95": [
+     0.09111319966583124,
+     0.10761930868838762
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": 0.34369274614914835
+  },
+  "ridge_combined": {
+   "gain": {
+    "mean": 0.008886683592992644,
+    "ci95": [
+     0.007968692996174625,
+     0.00980581007472409
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.20676889444956612,
+    "ci95": [
+     0.1839334783379193,
+     0.22957774408213313
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 0.354577850877193,
+    "ci95": [
+     0.33760181704260656,
+     0.3720370261591479
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.13497284878863827,
+    "ci95": [
+     0.12334857325605679,
+     0.14689719089390144
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": 0.38065786809505403
+  },
+  "residual_self": {
+   "gain": {
+    "mean": 0.01368260770301437,
+    "ci95": [
+     0.012569845237648683,
+     0.014766215526193317
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.2723218436003067,
+    "ci95": [
+     0.24663516219184634,
+     0.29807761769768926
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 0.28911471386800336,
+    "ci95": [
+     0.27650506474519637,
+     0.3028926482873851
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.06796287593984962,
+    "ci95": [
+     0.059197146512113615,
+     0.07789020076232246
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": 0.23507235252951664
+  },
+  "residual_others": {
+   "gain": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": null
+  },
+  "label_informed": {
+   "gain": {
+    "mean": 0.026129353269542428,
+    "ci95": [
+     0.024554521234970123,
+     0.027741033619819264
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.5168729989912336,
+    "ci95": [
+     0.4774540811567175,
+     0.5571172061567026
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.35913351086048456,
+    "ci95": [
+     0.3506353775062657,
+     0.3674426952798663
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": 0.35913351086048456
+  },
+  "single_deletion_oracle": {
+   "gain": {
+    "mean": 0.04027486086142874,
+    "ci95": [
+     0.038958752020347494,
+     0.041605643200677236
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "gain_psnr_brain": {
+    "mean": 0.7851906383558614,
+    "ci95": [
+     0.7474277021612962,
+     0.8238314708036907
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "deletion_rate": {
+    "mean": 0.8180803571428571,
+    "ci95": [
+     0.8065867794486217,
+     0.8294500900689225
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "overall_harm": {
+    "mean": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 153216
+   },
+   "conditional_harm_point": 0.0
+  }
+ },
+ "paired": {
+  "LSO_minus_unary": {
+   "mean": 0.023900541660445786,
+   "ci95": [
+    0.022527961005495804,
+    0.025231316246166844
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "LSO_minus_relational": {
+   "mean": 0.003720014868275566,
+   "ci95": [
+    0.002934319073728083,
+    0.004510091242034953
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "LSO_minus_combined": {
+   "mean": 0.0037658649628391308,
+   "ci95": [
+    0.0029808588759725955,
+    0.0045533415171530745
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "LSO_minus_ridge_unary": {
+   "mean": 0.027216738639212257,
+   "ci95": [
+    0.02578428762301768,
+    0.028634476174074792
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "LSO_minus_ridge_relational": {
+   "mean": 0.019616745235202356,
+   "ci95": [
+    0.018602717392086635,
+    0.020565780139479767
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "LSO_minus_ridge_combined": {
+   "mean": 0.019609551078322438,
+   "ci95": [
+    0.01856162065239287,
+    0.020590880173543172
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "LSO_minus_residual_self": {
+   "mean": 0.014813626968300712,
+   "ci95": [
+    0.013926300040750975,
+    0.0156840639635577
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "LSO_minus_residual_others": {
+   "mean": 0.028496234671315086,
+   "ci95": [
+    0.026998341748546248,
+    0.03000016074229887
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "LSO_minus_label_informed": {
+   "mean": 0.00236688140177266,
+   "ci95": [
+    0.001438879257530333,
+    0.003381709982551966
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "LSO_minus_single_deletion_oracle": {
+   "mean": -0.011778626190113658,
+   "ci95": [
+    -0.012884532345598616,
+    -0.010767467311771918
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  }
+ },
+ "per_seed": {
+  "21": {
+   "LSO": {
+    "mean": 0.02703164696856703,
+    "ci95": [
+     0.025605670474873887,
+     0.02844216000373369
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 51072
+   },
+   "relational": {
+    "mean": 0.02398187332793439,
+    "ci95": [
+     0.022190273830482523,
+     0.025739689771594264
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 51072
+   },
+   "residual_self": {
+    "mean": 0.012853449990217425,
+    "ci95": [
+     0.011742871911052227,
+     0.01390024330469158
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 51072
+   },
+   "clean_keep_all": {
+    "ssim_brain": {
+     "mean": 0.6210232174693137,
+     "ci95": [
+      0.6098128888037623,
+      0.6322966695846834
+     ],
+     "valid_draws": 10000,
+     "n_patients": 224,
+     "n_rows": 51072
+    },
+    "psnr_brain": {
+     "mean": 17.484452842109754,
+     "ci95": [
+      17.278020140261052,
+      17.68799428955664
+     ],
+     "valid_draws": 10000,
+     "n_patients": 224,
+     "n_rows": 51072
+    },
+    "ssim_whole": {
+     "mean": 0.8857810566758259,
+     "ci95": [
+      0.880654732677987,
+      0.8907095697662596
+     ],
+     "valid_draws": 10000,
+     "n_patients": 224,
+     "n_rows": 51072
+    }
+   }
+  },
+  "22": {
+   "LSO": {
+    "mean": 0.029730626323945485,
+    "ci95": [
+     0.028086386223964744,
+     0.031404569579299435
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 51072
+   },
+   "relational": {
+    "mean": 0.025396450307887956,
+    "ci95": [
+     0.02356032669532791,
+     0.02724157555787712
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 51072
+   },
+   "residual_self": {
+    "mean": 0.013959750027186166,
+    "ci95": [
+     0.012788659468525717,
+     0.015166458379749571
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 51072
+   },
+   "clean_keep_all": {
+    "ssim_brain": {
+     "mean": 0.6274488700596208,
+     "ci95": [
+      0.6159259632182823,
+      0.639199464014508
+     ],
+     "valid_draws": 10000,
+     "n_patients": 224,
+     "n_rows": 51072
+    },
+    "psnr_brain": {
+     "mean": 17.743814273693292,
+     "ci95": [
+      17.52813233389517,
+      17.957148240137954
+     ],
+     "valid_draws": 10000,
+     "n_patients": 224,
+     "n_rows": 51072
+    },
+    "ssim_whole": {
+     "mean": 0.8882910053763852,
+     "ci95": [
+      0.8830713445322531,
+      0.8933122056027786
+     ],
+     "valid_draws": 10000,
+     "n_patients": 224,
+     "n_rows": 51072
+    }
+   }
+  },
+  "23": {
+   "LSO": {
+    "mean": 0.028726430721432734,
+    "ci95": [
+     0.02703920785198222,
+     0.03038710576355841
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 51072
+   },
+   "relational": {
+    "mean": 0.024950335773296212,
+    "ci95": [
+     0.023076820128839565,
+     0.0267735813615489
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 51072
+   },
+   "residual_self": {
+    "mean": 0.014234623091639522,
+    "ci95": [
+     0.01307614359366256,
+     0.015375731043384126
+    ],
+    "valid_draws": 10000,
+    "n_patients": 224,
+    "n_rows": 51072
+   },
+   "clean_keep_all": {
+    "ssim_brain": {
+     "mean": 0.6229357122441611,
+     "ci95": [
+      0.6113510288928845,
+      0.6344780985088038
+     ],
+     "valid_draws": 10000,
+     "n_patients": 224,
+     "n_rows": 51072
+    },
+    "psnr_brain": {
+     "mean": 17.603589783143825,
+     "ci95": [
+      17.391243841691402,
+      17.813078270682063
+     ],
+     "valid_draws": 10000,
+     "n_patients": 224,
+     "n_rows": 51072
+    },
+    "ssim_whole": {
+     "mean": 0.8885931696535391,
+     "ci95": [
+      0.8832785556698932,
+      0.8937501366060513
+     ],
+     "valid_draws": 10000,
+     "n_patients": 224,
+     "n_rows": 51072
+    }
+   }
+  }
+ },
+ "thresholds": [
+  {
+   "LSO": 0.020000000000000018,
+   "unary": 0.3400000000000001,
+   "relational": 0.2650000000000001,
+   "combined": 0.2650000000000001,
+   "ridge_unary": -0.010000000000000009,
+   "ridge_relational": -0.010000000000000009,
+   "ridge_combined": -0.010000000000000009,
+   "residual_self": 0.6950000000000001,
+   "residual_others": "+infinity_keep_all"
+  },
+  {
+   "LSO": 0.020000000000000018,
+   "unary": 0.3400000000000001,
+   "relational": 0.2650000000000001,
+   "combined": 0.26,
+   "ridge_unary": -0.0050000000000000044,
+   "ridge_relational": -0.010000000000000009,
+   "ridge_combined": -0.015000000000000013,
+   "residual_self": 0.7,
+   "residual_others": "+infinity_keep_all"
+  },
+  {
+   "LSO": 0.02499999999999991,
+   "unary": 0.3400000000000001,
+   "relational": 0.27,
+   "combined": 0.27,
+   "ridge_unary": -0.010000000000000009,
+   "ridge_relational": -0.010000000000000009,
+   "ridge_combined": -0.015000000000000013,
+   "residual_self": 0.7,
+   "residual_others": "+infinity_keep_all"
+  },
+  {
+   "LSO": 0.020000000000000018,
+   "unary": 0.3400000000000001,
+   "relational": 0.26,
+   "combined": 0.26,
+   "ridge_unary": -0.0050000000000000044,
+   "ridge_relational": -0.010000000000000009,
+   "ridge_combined": -0.010000000000000009,
+   "residual_self": 0.7,
+   "residual_others": "+infinity_keep_all"
+  },
+  {
+   "LSO": 0.020000000000000018,
+   "unary": 0.3500000000000001,
+   "relational": 0.26,
+   "combined": 0.26,
+   "ridge_unary": -0.0050000000000000044,
+   "ridge_relational": -0.010000000000000009,
+   "ridge_combined": -0.010000000000000009,
+   "residual_self": 0.7,
+   "residual_others": "+infinity_keep_all"
+  }
+ ],
+ "rules": "A8 matched-policy rules; residual/ridge thresholds tuned on outer-training patients (residual raw) or inner OOF (ridge).",
+ "elapsed_seconds": 45.63517062878236,
+ "utc": "2026-10-28T11:29:35.010953+00:00",
+ "clean_keep_all": {
+  "ssim_brain": {
+   "mean": 0.6238025999243652,
+   "ci95": [
+    0.6123512518219272,
+    0.6353617317863209
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "psnr_brain": {
+   "mean": 17.61061896631562,
+   "ci95": [
+    17.403733230424685,
+    17.81311000000208
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  },
+  "ssim_whole": {
+   "mean": 0.8875550772352502,
+   "ci95": [
+    0.8824635472476533,
+    0.892438201740822
+   ],
+   "valid_draws": 10000,
+   "n_patients": 224,
+   "n_rows": 153216
+  }
+ }
+}

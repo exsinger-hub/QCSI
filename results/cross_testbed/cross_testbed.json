@@ -1,0 +1,675 @@
+{
+ "rows": [
+  {
+   "id": "mria",
+   "label": "MRI-A (tested mix)",
+   "policy": "benefit-c",
+   "detection_channel": "relational",
+   "metrics": {
+    "detection": {
+     "mean": 0.7263763327777579,
+     "source": {
+      "record": "R6_cpu/results/detection_summary.json",
+      "field": "/MRI-A/mean"
+     }
+    },
+    "benefit": {
+     "mean": 0.6900681441218496,
+     "source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/classification/overall/both/auc"
+     },
+     "ci95": [
+      0.6812522951762646,
+      0.6991832798290448
+     ],
+     "ci_source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/classification/overall/both/ci"
+     }
+    },
+    "label_gain": {
+     "mean": 0.04191966915643259,
+     "source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/policies/overall/label-drop/mean_gain"
+     },
+     "ci95": [
+      0.03942850045318198,
+      0.04447904560963011
+     ],
+     "ci_source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/policies/overall/label-drop/mean_gain_ci"
+     }
+    },
+    "label_harm": {
+     "mean": 0.23793402777777778,
+     "source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/policies/overall/label-drop/harmful_rate"
+     },
+     "ci95": [
+      0.22713231646825396,
+      0.2488343253968254
+     ],
+     "ci_source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/policies/overall/label-drop/harmful_rate_ci"
+     }
+    },
+    "learned_gain": {
+     "mean": 0.03815111230365271,
+     "source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/policies/overall/benefit-c/mean_gain"
+     },
+     "ci95": [
+      0.035336880417335674,
+      0.040918768028611684
+     ],
+     "ci_source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/policies/overall/benefit-c/mean_gain_ci"
+     }
+    },
+    "learned_harm": {
+     "mean": 0.17218501984126985,
+     "source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/policies/overall/benefit-c/harmful_rate"
+     },
+     "ci95": [
+      0.15631200396825398,
+      0.18843005952380953
+     ],
+     "ci_source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/policies/overall/benefit-c/harmful_rate_ci"
+     }
+    },
+    "oracle": {
+     "mean": 0.05209129464904847,
+     "source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/policies/overall/single-oracle/mean_gain"
+     },
+     "ci95": [
+      0.04994681289440833,
+      0.05425757804886581
+     ],
+     "ci_source": {
+      "record": "N3_brats_large/mria/benefit_policy.json",
+      "field": "/policies/overall/single-oracle/mean_gain_ci"
+     }
+    }
+   }
+  },
+  {
+   "id": "cb_all",
+   "label": "CodeBrain all $K$",
+   "policy": "benefit-u",
+   "detection_channel": "unary",
+   "metrics": {
+    "detection": {
+     "mean": 0.7988229764562075,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/detection/0/all/overall/unary/source_detection_auc/auc"
+     },
+     "ci95": [
+      0.7885836791992188,
+      0.8087288380317947
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/detection/0/all/overall/unary/source_detection_auc/ci95"
+     }
+    },
+    "label_gain": {
+     "mean": 0.01169897455681951,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/overall/label-drop/gain/mean"
+     },
+     "ci95": [
+      0.009558010966716907,
+      0.013899104456068906
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/overall/label-drop/gain/ci95"
+     }
+    },
+    "label_harm": {
+     "mean": 0.3736607142857143,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/overall/label-drop/harm/mean"
+     },
+     "ci95": [
+      0.3553571428571428,
+      0.3920758928571428
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/overall/label-drop/harm/ci95"
+     }
+    },
+    "learned_gain": {
+     "mean": 0.00040366936622278495,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/overall/benefit-u/gain/mean"
+     },
+     "ci95": [
+      -0.0013912141890710696,
+      0.0021203816628639514
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/overall/benefit-u/gain/ci95"
+     }
+    },
+    "learned_harm": {
+     "mean": 0.30546875,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/overall/benefit-u/harm/mean"
+     },
+     "ci95": [
+      0.28515625,
+      0.3262276785714286
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/overall/benefit-u/harm/ci95"
+     }
+    },
+    "oracle": {
+     "mean": 0.027468666799542598,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/overall/single-oracle/gain/mean"
+     },
+     "ci95": [
+      0.026211661650666355,
+      0.028768260849763073
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/overall/single-oracle/gain/ci95"
+     }
+    },
+    "benefit": {
+     "mean": 0.6367271092384358,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/classification/overall/both/auc"
+     },
+     "ci95": [
+      0.6260026238527758,
+      0.647097788293905
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/classification/overall/both/ci95"
+     }
+    }
+   }
+  },
+  {
+   "id": "cb_2",
+   "label": "CodeBrain $K=2$",
+   "policy": "benefit-c",
+   "detection_channel": "unary",
+   "metrics": {
+    "detection": {
+     "mean": 0.8016496930803572,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/detection/0/2/overall/unary/source_detection_auc/auc"
+     },
+     "ci95": [
+      0.7893948115134726,
+      0.8135327397560587
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/detection/0/2/overall/unary/source_detection_auc/ci95"
+     }
+    },
+    "label_gain": {
+     "mean": 0.010002237752572338,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K2/label-drop/gain/mean"
+     },
+     "ci95": [
+      0.007340695674897522,
+      0.012728279261626965
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K2/label-drop/gain/ci95"
+     }
+    },
+    "label_harm": {
+     "mean": 0.4055803571428571,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K2/label-drop/harm/mean"
+     },
+     "ci95": [
+      0.38459821428571433,
+      0.4265625
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K2/label-drop/harm/ci95"
+     }
+    },
+    "learned_gain": {
+     "mean": 0.0,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K2/benefit-c/gain/mean"
+     },
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K2/benefit-c/gain/ci95"
+     }
+    },
+    "learned_harm": {
+     "mean": 0.0,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K2/benefit-c/harm/mean"
+     },
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K2/benefit-c/harm/ci95"
+     }
+    },
+    "oracle": {
+     "mean": 0.028646702969271666,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K2/single-oracle/gain/mean"
+     },
+     "ci95": [
+      0.027028721257883283,
+      0.030278229932689443
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K2/single-oracle/gain/ci95"
+     }
+    }
+   }
+  },
+  {
+   "id": "cb_3",
+   "label": "CodeBrain $K=3$",
+   "policy": "benefit-u",
+   "detection_channel": "unary",
+   "metrics": {
+    "detection": {
+     "mean": 0.795989990234375,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/detection/0/3/overall/unary/source_detection_auc/auc"
+     },
+     "ci95": [
+      0.7848459267129703,
+      0.8069585558832908
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/detection/0/3/overall/unary/source_detection_auc/ci95"
+     }
+    },
+    "label_gain": {
+     "mean": 0.013395711361066681,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K3/label-drop/gain/mean"
+     },
+     "ci95": [
+      0.011274747439873684,
+      0.015534481624796202
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K3/label-drop/gain/ci95"
+     }
+    },
+    "label_harm": {
+     "mean": 0.3417410714285714,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K3/label-drop/harm/mean"
+     },
+     "ci95": [
+      0.3209821428571428,
+      0.36227678571428573
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K3/label-drop/harm/ci95"
+     }
+    },
+    "learned_gain": {
+     "mean": 0.001848319937714468,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K3/benefit-u/gain/mean"
+     },
+     "ci95": [
+      0.00017223853994510378,
+      0.003528216444950419
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K3/benefit-u/gain/ci95"
+     }
+    },
+    "learned_harm": {
+     "mean": 0.29821428571428577,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K3/benefit-u/harm/mean"
+     },
+     "ci95": [
+      0.2747767857142857,
+      0.3216573660714285
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K3/benefit-u/harm/ci95"
+     }
+    },
+    "oracle": {
+     "mean": 0.026290630629813523,
+     "source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K3/single-oracle/gain/mean"
+     },
+     "ci95": [
+      0.025073050731193307,
+      0.02759010442101581
+     ],
+     "ci_source": {
+      "record": "N5_complete224/codebrain/new224.json",
+      "field": "/benefit_policy/0/policies/K3/single-oracle/gain/ci95"
+     }
+    }
+   }
+  },
+  {
+   "id": "ixi_synthetic",
+   "label": "IXI synthetic",
+   "policy": "combined_role_site_adjusted",
+   "detection_channel": "relational",
+   "metrics": {
+    "benefit": {
+     "mean": 0.6917389732599666,
+     "source": {
+      "record": "N2_ixi/analysis/synthetic/benefit_cv.json",
+      "field": "/models/combined/auroc/auroc"
+     },
+     "ci95": [
+      0.6821129888452107,
+      0.7013272409216198
+     ],
+     "ci_source": {
+      "record": "N2_ixi/analysis/synthetic/benefit_cv.json",
+      "field": "/models/combined/auroc/ci95"
+     }
+    },
+    "learned_gain": {
+     "mean": 0.05053026215934,
+     "source": {
+      "record": "N2_ixi/analysis/synthetic/benefit_cv.json",
+      "field": "/models/combined_role_site_adjusted/policy_gain/mean"
+     },
+     "ci95": [
+      0.048905963494175614,
+      0.05210241436074906
+     ],
+     "ci_source": {
+      "record": "N2_ixi/analysis/synthetic/benefit_cv.json",
+      "field": "/models/combined_role_site_adjusted/policy_gain/ci95"
+     }
+    },
+    "learned_harm": {
+     "mean": 0.08264367055084745,
+     "source": {
+      "record": "N2_ixi/analysis/synthetic/benefit_cv.json",
+      "field": "/models/combined_role_site_adjusted/policy_harm_rate/mean"
+     },
+     "ci95": [
+      0.07600070069738699,
+      0.08972802458509888
+     ],
+     "ci_source": {
+      "record": "N2_ixi/analysis/synthetic/benefit_cv.json",
+      "field": "/models/combined_role_site_adjusted/policy_harm_rate/ci95"
+     }
+    },
+    "oracle": {
+     "mean": 0.11939673177729246,
+     "source": {
+      "record": "R6_cpu/results/ixi_single_oracle.json",
+      "field": "/synthetic/mean"
+     },
+     "ci95": [
+      0.11542463979487667,
+      0.1232510709082183
+     ],
+     "ci_source": {
+      "record": "R6_cpu/results/ixi_single_oracle.json",
+      "field": "/synthetic/ci95"
+     }
+    },
+    "detection": {
+     "mean": 0.9028997721104849,
+     "source": {
+      "record": "R6_cpu/results/detection_summary.json",
+      "field": "/IXI synthetic/mean"
+     }
+    },
+    "label_gain": {
+     "mean": 0.08184843353073108,
+     "source": {
+      "record": "N2_ixi/analysis/designated_source_interventions.json",
+      "field": "/mean_utilities/remove/ssim_brain/mean"
+     },
+     "ci95": [
+      0.07415453552600833,
+      0.08923550337945121
+     ],
+     "ci_source": {
+      "record": "N2_ixi/analysis/designated_source_interventions.json",
+      "field": "/mean_utilities/remove/ssim_brain/ci95"
+     }
+    }
+   }
+  },
+  {
+   "id": "ixi_natural",
+   "label": "IXI natural",
+   "policy": "combined",
+   "detection_channel": null,
+   "metrics": {
+    "benefit": {
+     "mean": 0.6014949040352975,
+     "source": {
+      "record": "N2_ixi/analysis/natural/benefit_cv.json",
+      "field": "/models/combined/auroc/auroc"
+     },
+     "ci95": [
+      0.5479927314508635,
+      0.6620045186223352
+     ],
+     "ci_source": {
+      "record": "N2_ixi/analysis/natural/benefit_cv.json",
+      "field": "/models/combined/auroc/ci95"
+     }
+    },
+    "learned_gain": {
+     "mean": 0.0,
+     "source": {
+      "record": "N2_ixi/analysis/natural/benefit_cv.json",
+      "field": "/models/combined/policy_gain/mean"
+     },
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_source": {
+      "record": "N2_ixi/analysis/natural/benefit_cv.json",
+      "field": "/models/combined/policy_gain/ci95"
+     }
+    },
+    "learned_harm": {
+     "mean": 0.0,
+     "source": {
+      "record": "N2_ixi/analysis/natural/benefit_cv.json",
+      "field": "/models/combined/policy_harm_rate/mean"
+     },
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "ci_source": {
+      "record": "N2_ixi/analysis/natural/benefit_cv.json",
+      "field": "/models/combined/policy_harm_rate/ci95"
+     }
+    },
+    "oracle": {
+     "mean": 0.0018479033347789618,
+     "source": {
+      "record": "R6_cpu/results/ixi_single_oracle.json",
+      "field": "/natural/mean"
+     },
+     "ci95": [
+      0.0014070599506202316,
+      0.002355886369111524
+     ],
+     "ci_source": {
+      "record": "R6_cpu/results/ixi_single_oracle.json",
+      "field": "/natural/ci95"
+     }
+    }
+   }
+  },
+  {
+   "id": "unet",
+   "label": "SAR U-Net",
+   "policy": null,
+   "detection_channel": "unary_cloud_score",
+   "metrics": {
+    "detection": {
+     "mean": 0.9819828333725487,
+     "source": {
+      "record": "N4_sar_arch2/results/e4_bootstrap_10000.json",
+      "field": "/architectures/unet/E4_detection/unary_cloud_score/auroc"
+     },
+     "ci95": [
+      0.972236506682925,
+      0.9903074290847992
+     ],
+     "ci_source": {
+      "record": "N4_sar_arch2/results/e4_bootstrap_10000.json",
+      "field": "/architectures/unet/E4_detection/unary_cloud_score/ci"
+     }
+    },
+    "label_gain": {
+     "mean": -0.03234575511954193,
+     "source": {
+      "record": "N4_sar_arch2/baseline/sar_results.json",
+      "field": "/E1_opt_deletion_dssim_highcloud/mean"
+     },
+     "ci95": [
+      -0.03769197625565409,
+      -0.02715046081131524
+     ],
+     "ci_source": {
+      "record": "N4_sar_arch2/baseline/sar_results.json",
+      "field": "/E1_opt_deletion_dssim_highcloud/ci"
+     }
+    }
+   }
+  },
+  {
+   "id": "transformer",
+   "label": "SAR transformer",
+   "policy": null,
+   "detection_channel": "unary_cloud_score",
+   "metrics": {
+    "detection": {
+     "mean": 0.9819828333725487,
+     "source": {
+      "record": "N4_sar_arch2/results/e4_bootstrap_10000.json",
+      "field": "/architectures/transformer/E4_detection/unary_cloud_score/auroc"
+     },
+     "ci95": [
+      0.972236506682925,
+      0.9903074290847992
+     ],
+     "ci_source": {
+      "record": "N4_sar_arch2/results/e4_bootstrap_10000.json",
+      "field": "/architectures/transformer/E4_detection/unary_cloud_score/ci"
+     }
+    },
+    "label_gain": {
+     "mean": -0.0008923876563286675,
+     "source": {
+      "record": "N4_sar_arch2/results/sar_results.json",
+      "field": "/E1_opt_deletion_dssim_highcloud/mean"
+     },
+     "ci95": [
+      -0.007649399507005,
+      0.00572284507747307
+     ],
+     "ci_source": {
+      "record": "N4_sar_arch2/results/sar_results.json",
+      "field": "/E1_opt_deletion_dssim_highcloud/ci"
+     }
+    }
+   }
+  }
+ ],
+ "best_policy_selection": "Largest observed mean gain among the supplied learned policies within each population; descriptive comparison, not a new test-selected deployable policy. Exact ties follow record order.",
+ "benefit_channel": "Combined input-only classifier; CodeBrain classification is available only pooled over K. IXI policy search also includes the separately fitted role/site-adjusted candidates.",
+ "harm_definition": "Selected brain-SSIM gain < -0.002, averaged over all cases including keeps, then patients.",
+ "n_a": {
+  "CodeBrain K2 and K3": [
+   "cardinality-specific benefit AUROC"
+  ],
+  "IXI synthetic": [
+   "label-informed harmful-action rate (no designation in the locally supplied OOF rows)"
+  ],
+  "IXI natural": [
+   "corruption-detection AUROC",
+   "label-informed deletion (no corruption labels)"
+  ],
+  "SAR": [
+   "benefit AUROC",
+   "harmful-action rate",
+   "learned-policy endpoints",
+   "single-deletion oracle"
+  ]
+ },
+ "sar_note": "Both detection values reuse the same cloud score and reference labels. E1 is 175-ROI high-cloud optical deletion, not a learned policy. No patch-level SAR analysis.",
+ "future_row": "The table generator accepts --extra-row JSON with label, policy, detection_channel and metrics; each metric must reference a numeric record field. No placeholder result is emitted."
+}

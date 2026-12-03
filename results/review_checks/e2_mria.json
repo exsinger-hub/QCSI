@@ -1,0 +1,4245 @@
+{
+ "status": "COMPLETE",
+ "model": "mria",
+ "n_patients": 224,
+ "n_cases": 153216,
+ "n_source_rows": 459648,
+ "bootstrap": {
+  "draws": 10000,
+  "seed": 2027,
+  "unit": "patient",
+  "refit": false
+ },
+ "input_population": "MRI-A full severity grid, seeds 21/22/23",
+ "threshold_rule": "Exactly original grid: 401 values [-1,1] plus +/- infinity; maximize patient-macro training gain; ties prefer larger threshold. Delete argmax when score strictly exceeds tau; source-score ties prefer lexicographically larger source.",
+ "fitting": "Original five outer patient folds and saved held-out logistic probabilities. To choose each learned-policy threshold, four inner folds are the four remaining original fold groups; every threshold-selection score excludes both the outer test and its own inner test patients. This avoids using saved global OOF training scores whose fits can include the outer-test patients.",
+ "benefit_event": "U>0.002 brain SSIM",
+ "harm_event": "selected U<-0.002 brain SSIM",
+ "folds": [
+  {
+   "fold": 0,
+   "train_patients": [
+    "BraTS-MEN-00025-000",
+    "BraTS-MEN-00026-000",
+    "BraTS-MEN-00123-000",
+    "BraTS-MEN-00138-000",
+    "BraTS-MEN-00140-000",
+    "BraTS-MEN-00170-000",
+    "BraTS-MEN-00192-000",
+    "BraTS-MEN-00194-000",
+    "BraTS-MEN-00200-000",
+    "BraTS-MEN-00223-000",
+    "BraTS-MEN-00238-000",
+    "BraTS-MEN-00243-000",
+    "BraTS-MEN-00278-000",
+    "BraTS-MEN-00293-000",
+    "BraTS-MEN-00298-000",
+    "BraTS-MEN-00313-000",
+    "BraTS-MEN-00319-000",
+    "BraTS-MEN-00398-000",
+    "BraTS-MEN-00444-000",
+    "BraTS-MEN-00466-000",
+    "BraTS-MEN-00472-000",
+    "BraTS-MEN-00476-000",
+    "BraTS-MEN-00512-000",
+    "BraTS-MEN-00517-000",
+    "BraTS-MEN-00534-000",
+    "BraTS-MEN-00542-000",
+    "BraTS-MEN-00571-000",
+    "BraTS-MEN-00590-000",
+    "BraTS-MEN-00606-000",
+    "BraTS-MEN-00613-000",
+    "BraTS-MEN-00615-000",
+    "BraTS-MEN-00616-000",
+    "BraTS-MEN-00628-000",
+    "BraTS-MEN-00637-000",
+    "BraTS-MEN-00650-000",
+    "BraTS-MEN-00663-000",
+    "BraTS-MEN-00677-000",
+    "BraTS-MEN-00685-000",
+    "BraTS-MEN-00693-000",
+    "BraTS-MEN-00705-000",
+    "BraTS-MEN-00708-000",
+    "BraTS-MEN-00709-000",
+    "BraTS-MEN-00725-000",
+    "BraTS-MEN-00737-000",
+    "BraTS-MEN-00739-000",
+    "BraTS-MEN-00766-000",
+    "BraTS-MEN-00790-000",
+    "BraTS-MEN-00794-000",
+    "BraTS-MEN-00798-000",
+    "BraTS-MEN-00818-000",
+    "BraTS-MEN-00861-000",
+    "BraTS-MEN-00894-000",
+    "BraTS-MEN-00898-000",
+    "BraTS-MEN-00909-000",
+    "BraTS-MEN-00911-000",
+    "BraTS-MEN-00921-000",
+    "BraTS-MEN-00985-000",
+    "BraTS-MEN-00989-000",
+    "BraTS-MEN-01005-000",
+    "BraTS-MEN-01030-000",
+    "BraTS-MEN-01036-000",
+    "BraTS-MEN-01038-000",
+    "BraTS-MEN-01044-000",
+    "BraTS-MEN-01051-000",
+    "BraTS-MEN-01055-000",
+    "BraTS-MEN-01061-000",
+    "BraTS-MEN-01062-000",
+    "BraTS-MEN-01066-000",
+    "BraTS-MEN-01117-000",
+    "BraTS-MEN-01140-000",
+    "BraTS-MEN-01147-000",
+    "BraTS-MEN-01165-000",
+    "BraTS-MEN-01194-000",
+    "BraTS-MEN-01214-000",
+    "BraTS-MEN-01226-000",
+    "BraTS-MEN-01241-000",
+    "BraTS-MEN-01266-000",
+    "BraTS-MEN-01275-000",
+    "BraTS-MEN-01282-000",
+    "BraTS-MEN-01303-000",
+    "BraTS-MEN-01327-000",
+    "BraTS-MEN-01330-000",
+    "BraTS-MEN-01338-000",
+    "BraTS-MEN-01363-000",
+    "BraTS-MEN-01365-000",
+    "BraTS-MEN-01367-000",
+    "BraTS-MEN-01371-000",
+    "BraTS-MEN-01403-000",
+    "BraTS-MET-00003-000",
+    "BraTS-MET-00004-000",
+    "BraTS-MET-00005-000",
+    "BraTS-MET-00007-000",
+    "BraTS-MET-00010-000",
+    "BraTS-MET-00014-000",
+    "BraTS-MET-00015-000",
+    "BraTS-MET-00016-000",
+    "BraTS-MET-00021-000",
+    "BraTS-MET-00024-000",
+    "BraTS-MET-00025-000",
+    "BraTS-MET-00027-000",
+    "BraTS-MET-00031-000",
+    "BraTS-MET-00035-000",
+    "BraTS-MET-00089-000",
+    "BraTS-MET-00090-000",
+    "BraTS-MET-00096-000",
+    "BraTS-MET-00098-000",
+    "BraTS-MET-00102-000",
+    "BraTS-MET-00106-000",
+    "BraTS-MET-00109-000",
+    "BraTS-MET-00110-000",
+    "BraTS-MET-00111-000",
+    "BraTS-MET-00113-000",
+    "BraTS-MET-00115-000",
+    "BraTS-MET-00116-000",
+    "BraTS-MET-00119-000",
+    "BraTS-MET-00120-000",
+    "BraTS-MET-00121-000",
+    "BraTS-MET-00126-000",
+    "BraTS-MET-00132-000",
+    "BraTS-MET-00135-000",
+    "BraTS-MET-00138-000",
+    "BraTS-MET-00140-000",
+    "BraTS-MET-00149-000",
+    "BraTS-MET-00151-000",
+    "BraTS-MET-00155-000",
+    "BraTS-MET-00159-000",
+    "BraTS-MET-00164-000",
+    "BraTS-MET-00166-000",
+    "BraTS-MET-00171-000",
+    "BraTS-MET-00172-000",
+    "BraTS-MET-00173-000",
+    "BraTS-MET-00182-000",
+    "BraTS-MET-00193-000",
+    "BraTS-MET-00211-000",
+    "BraTS-MET-00214-000",
+    "BraTS-MET-00215-000",
+    "BraTS-MET-00220-000",
+    "BraTS-MET-00227-000",
+    "BraTS-MET-00231-000",
+    "BraTS-MET-00238-000",
+    "BraTS-MET-00240-000",
+    "BraTS-MET-00247-000",
+    "BraTS-MET-00264-000",
+    "BraTS-MET-00271-000",
+    "BraTS-MET-00273-000",
+    "BraTS-MET-00275-000",
+    "BraTS-MET-00280-000",
+    "BraTS-MET-00283-000",
+    "BraTS-MET-00286-000",
+    "BraTS-MET-00288-000",
+    "BraTS-MET-00292-000",
+    "BraTS-MET-00293-000",
+    "BraTS-MET-00296-000",
+    "BraTS-MET-00299-000",
+    "BraTS-MET-00303-000",
+    "BraTS-MET-00304-000",
+    "BraTS-MET-00305-000",
+    "BraTS-MET-00307-000",
+    "BraTS-MET-00375-000",
+    "BraTS-MET-00376-000",
+    "BraTS-MET-00378-000",
+    "BraTS-MET-00380-000",
+    "BraTS-MET-00411-000",
+    "BraTS-MET-00413-000",
+    "BraTS-MET-00529-000",
+    "BraTS-MET-00531-000",
+    "BraTS-MET-00534-000",
+    "BraTS-MET-00540-000",
+    "BraTS-MET-00544-000",
+    "BraTS-MET-00545-000",
+    "BraTS-MET-00546-000",
+    "BraTS-MET-00549-000",
+    "BraTS-MET-00551-000",
+    "BraTS-MET-00788-000",
+    "BraTS-MET-00791-000",
+    "BraTS-MET-00793-000",
+    "BraTS-MET-00797-000",
+    "BraTS-MET-00799-000",
+    "BraTS-MET-00803-000"
+   ],
+   "test_patients": [
+    "BraTS-MEN-00199-000",
+    "BraTS-MEN-00354-000",
+    "BraTS-MEN-00415-000",
+    "BraTS-MEN-00416-000",
+    "BraTS-MEN-00505-000",
+    "BraTS-MEN-00521-000",
+    "BraTS-MEN-00563-000",
+    "BraTS-MEN-00575-000",
+    "BraTS-MEN-00645-000",
+    "BraTS-MEN-00697-000",
+    "BraTS-MEN-00719-000",
+    "BraTS-MEN-00768-000",
+    "BraTS-MEN-00835-000",
+    "BraTS-MEN-01015-000",
+    "BraTS-MEN-01031-000",
+    "BraTS-MEN-01034-000",
+    "BraTS-MEN-01076-000",
+    "BraTS-MEN-01113-000",
+    "BraTS-MEN-01129-000",
+    "BraTS-MEN-01247-000",
+    "BraTS-MEN-01252-000",
+    "BraTS-MEN-01308-000",
+    "BraTS-MEN-01375-000",
+    "BraTS-MEN-01416-000",
+    "BraTS-MET-00002-000",
+    "BraTS-MET-00017-000",
+    "BraTS-MET-00032-000",
+    "BraTS-MET-00036-000",
+    "BraTS-MET-00086-000",
+    "BraTS-MET-00104-000",
+    "BraTS-MET-00108-000",
+    "BraTS-MET-00114-000",
+    "BraTS-MET-00118-000",
+    "BraTS-MET-00133-000",
+    "BraTS-MET-00202-000",
+    "BraTS-MET-00268-000",
+    "BraTS-MET-00269-000",
+    "BraTS-MET-00277-000",
+    "BraTS-MET-00295-000",
+    "BraTS-MET-00301-000",
+    "BraTS-MET-00348-000",
+    "BraTS-MET-00410-000",
+    "BraTS-MET-00539-000",
+    "BraTS-MET-00805-000",
+    "BraTS-MET-00808-000"
+   ],
+   "policies": {
+    "unary": {
+     "threshold": 0.31499999999999995,
+     "nested_training_gain": 0.002407523658463547,
+     "saved_oof_max_abs_error": 0.0
+    },
+    "relational": {
+     "threshold": 0.29499999999999993,
+     "nested_training_gain": 0.01764987689824423,
+     "saved_oof_max_abs_error": 0.0
+    },
+    "combined": {
+     "threshold": 0.29499999999999993,
+     "nested_training_gain": 0.01737155433518205,
+     "saved_oof_max_abs_error": 0.0
+    }
+   },
+   "LSO": {
+    "threshold": 0.015000000000000124,
+    "training_gain": 0.022797218364088268,
+    "exact_saved_actions_match": true
+   },
+   "training_selected_input_only": "relational"
+  },
+  {
+   "fold": 1,
+   "train_patients": [
+    "BraTS-MEN-00025-000",
+    "BraTS-MEN-00026-000",
+    "BraTS-MEN-00123-000",
+    "BraTS-MEN-00140-000",
+    "BraTS-MEN-00192-000",
+    "BraTS-MEN-00194-000",
+    "BraTS-MEN-00199-000",
+    "BraTS-MEN-00200-000",
+    "BraTS-MEN-00278-000",
+    "BraTS-MEN-00298-000",
+    "BraTS-MEN-00313-000",
+    "BraTS-MEN-00319-000",
+    "BraTS-MEN-00354-000",
+    "BraTS-MEN-00398-000",
+    "BraTS-MEN-00415-000",
+    "BraTS-MEN-00416-000",
+    "BraTS-MEN-00466-000",
+    "BraTS-MEN-00476-000",
+    "BraTS-MEN-00505-000",
+    "BraTS-MEN-00512-000",
+    "BraTS-MEN-00517-000",
+    "BraTS-MEN-00521-000",
+    "BraTS-MEN-00534-000",
+    "BraTS-MEN-00542-000",
+    "BraTS-MEN-00563-000",
+    "BraTS-MEN-00571-000",
+    "BraTS-MEN-00575-000",
+    "BraTS-MEN-00590-000",
+    "BraTS-MEN-00606-000",
+    "BraTS-MEN-00615-000",
+    "BraTS-MEN-00628-000",
+    "BraTS-MEN-00637-000",
+    "BraTS-MEN-00645-000",
+    "BraTS-MEN-00650-000",
+    "BraTS-MEN-00677-000",
+    "BraTS-MEN-00685-000",
+    "BraTS-MEN-00693-000",
+    "BraTS-MEN-00697-000",
+    "BraTS-MEN-00705-000",
+    "BraTS-MEN-00709-000",
+    "BraTS-MEN-00719-000",
+    "BraTS-MEN-00737-000",
+    "BraTS-MEN-00739-000",
+    "BraTS-MEN-00766-000",
+    "BraTS-MEN-00768-000",
+    "BraTS-MEN-00794-000",
+    "BraTS-MEN-00798-000",
+    "BraTS-MEN-00835-000",
+    "BraTS-MEN-00861-000",
+    "BraTS-MEN-00894-000",
+    "BraTS-MEN-00898-000",
+    "BraTS-MEN-00909-000",
+    "BraTS-MEN-00911-000",
+    "BraTS-MEN-00985-000",
+    "BraTS-MEN-00989-000",
+    "BraTS-MEN-01015-000",
+    "BraTS-MEN-01031-000",
+    "BraTS-MEN-01034-000",
+    "BraTS-MEN-01038-000",
+    "BraTS-MEN-01044-000",
+    "BraTS-MEN-01051-000",
+    "BraTS-MEN-01055-000",
+    "BraTS-MEN-01061-000",
+    "BraTS-MEN-01062-000",
+    "BraTS-MEN-01066-000",
+    "BraTS-MEN-01076-000",
+    "BraTS-MEN-01113-000",
+    "BraTS-MEN-01117-000",
+    "BraTS-MEN-01129-000",
+    "BraTS-MEN-01140-000",
+    "BraTS-MEN-01214-000",
+    "BraTS-MEN-01241-000",
+    "BraTS-MEN-01247-000",
+    "BraTS-MEN-01252-000",
+    "BraTS-MEN-01282-000",
+    "BraTS-MEN-01303-000",
+    "BraTS-MEN-01308-000",
+    "BraTS-MEN-01327-000",
+    "BraTS-MEN-01330-000",
+    "BraTS-MEN-01338-000",
+    "BraTS-MEN-01363-000",
+    "BraTS-MEN-01365-000",
+    "BraTS-MEN-01367-000",
+    "BraTS-MEN-01371-000",
+    "BraTS-MEN-01375-000",
+    "BraTS-MEN-01403-000",
+    "BraTS-MEN-01416-000",
+    "BraTS-MET-00002-000",
+    "BraTS-MET-00003-000",
+    "BraTS-MET-00004-000",
+    "BraTS-MET-00005-000",
+    "BraTS-MET-00007-000",
+    "BraTS-MET-00010-000",
+    "BraTS-MET-00014-000",
+    "BraTS-MET-00016-000",
+    "BraTS-MET-00017-000",
+    "BraTS-MET-00021-000",
+    "BraTS-MET-00024-000",
+    "BraTS-MET-00025-000",
+    "BraTS-MET-00027-000",
+    "BraTS-MET-00031-000",
+    "BraTS-MET-00032-000",
+    "BraTS-MET-00035-000",
+    "BraTS-MET-00036-000",
+    "BraTS-MET-00086-000",
+    "BraTS-MET-00096-000",
+    "BraTS-MET-00098-000",
+    "BraTS-MET-00102-000",
+    "BraTS-MET-00104-000",
+    "BraTS-MET-00106-000",
+    "BraTS-MET-00108-000",
+    "BraTS-MET-00109-000",
+    "BraTS-MET-00110-000",
+    "BraTS-MET-00111-000",
+    "BraTS-MET-00113-000",
+    "BraTS-MET-00114-000",
+    "BraTS-MET-00115-000",
+    "BraTS-MET-00116-000",
+    "BraTS-MET-00118-000",
+    "BraTS-MET-00119-000",
+    "BraTS-MET-00120-000",
+    "BraTS-MET-00126-000",
+    "BraTS-MET-00132-000",
+    "BraTS-MET-00133-000",
+    "BraTS-MET-00135-000",
+    "BraTS-MET-00140-000",
+    "BraTS-MET-00149-000",
+    "BraTS-MET-00151-000",
+    "BraTS-MET-00155-000",
+    "BraTS-MET-00159-000",
+    "BraTS-MET-00166-000",
+    "BraTS-MET-00172-000",
+    "BraTS-MET-00173-000",
+    "BraTS-MET-00182-000",
+    "BraTS-MET-00193-000",
+    "BraTS-MET-00202-000",
+    "BraTS-MET-00211-000",
+    "BraTS-MET-00215-000",
+    "BraTS-MET-00220-000",
+    "BraTS-MET-00227-000",
+    "BraTS-MET-00238-000",
+    "BraTS-MET-00240-000",
+    "BraTS-MET-00247-000",
+    "BraTS-MET-00264-000",
+    "BraTS-MET-00268-000",
+    "BraTS-MET-00269-000",
+    "BraTS-MET-00271-000",
+    "BraTS-MET-00277-000",
+    "BraTS-MET-00283-000",
+    "BraTS-MET-00286-000",
+    "BraTS-MET-00292-000",
+    "BraTS-MET-00295-000",
+    "BraTS-MET-00296-000",
+    "BraTS-MET-00299-000",
+    "BraTS-MET-00301-000",
+    "BraTS-MET-00303-000",
+    "BraTS-MET-00304-000",
+    "BraTS-MET-00305-000",
+    "BraTS-MET-00307-000",
+    "BraTS-MET-00348-000",
+    "BraTS-MET-00375-000",
+    "BraTS-MET-00376-000",
+    "BraTS-MET-00378-000",
+    "BraTS-MET-00410-000",
+    "BraTS-MET-00411-000",
+    "BraTS-MET-00531-000",
+    "BraTS-MET-00534-000",
+    "BraTS-MET-00539-000",
+    "BraTS-MET-00540-000",
+    "BraTS-MET-00545-000",
+    "BraTS-MET-00546-000",
+    "BraTS-MET-00551-000",
+    "BraTS-MET-00788-000",
+    "BraTS-MET-00791-000",
+    "BraTS-MET-00797-000",
+    "BraTS-MET-00799-000",
+    "BraTS-MET-00803-000",
+    "BraTS-MET-00805-000",
+    "BraTS-MET-00808-000"
+   ],
+   "test_patients": [
+    "BraTS-MEN-00138-000",
+    "BraTS-MEN-00170-000",
+    "BraTS-MEN-00223-000",
+    "BraTS-MEN-00238-000",
+    "BraTS-MEN-00243-000",
+    "BraTS-MEN-00293-000",
+    "BraTS-MEN-00444-000",
+    "BraTS-MEN-00472-000",
+    "BraTS-MEN-00613-000",
+    "BraTS-MEN-00616-000",
+    "BraTS-MEN-00663-000",
+    "BraTS-MEN-00708-000",
+    "BraTS-MEN-00725-000",
+    "BraTS-MEN-00790-000",
+    "BraTS-MEN-00818-000",
+    "BraTS-MEN-00921-000",
+    "BraTS-MEN-01005-000",
+    "BraTS-MEN-01030-000",
+    "BraTS-MEN-01036-000",
+    "BraTS-MEN-01147-000",
+    "BraTS-MEN-01165-000",
+    "BraTS-MEN-01194-000",
+    "BraTS-MEN-01226-000",
+    "BraTS-MEN-01266-000",
+    "BraTS-MEN-01275-000",
+    "BraTS-MET-00015-000",
+    "BraTS-MET-00089-000",
+    "BraTS-MET-00090-000",
+    "BraTS-MET-00121-000",
+    "BraTS-MET-00138-000",
+    "BraTS-MET-00164-000",
+    "BraTS-MET-00171-000",
+    "BraTS-MET-00214-000",
+    "BraTS-MET-00231-000",
+    "BraTS-MET-00273-000",
+    "BraTS-MET-00275-000",
+    "BraTS-MET-00280-000",
+    "BraTS-MET-00288-000",
+    "BraTS-MET-00293-000",
+    "BraTS-MET-00380-000",
+    "BraTS-MET-00413-000",
+    "BraTS-MET-00529-000",
+    "BraTS-MET-00544-000",
+    "BraTS-MET-00549-000",
+    "BraTS-MET-00793-000"
+   ],
+   "policies": {
+    "unary": {
+     "threshold": 0.30499999999999994,
+     "nested_training_gain": 0.0024133711274694314,
+     "saved_oof_max_abs_error": 0.0
+    },
+    "relational": {
+     "threshold": 0.2849999999999999,
+     "nested_training_gain": 0.017561461394333688,
+     "saved_oof_max_abs_error": 0.0
+    },
+    "combined": {
+     "threshold": 0.2849999999999999,
+     "nested_training_gain": 0.01722517608939931,
+     "saved_oof_max_abs_error": 0.0
+    }
+   },
+   "LSO": {
+    "threshold": 0.020000000000000018,
+    "training_gain": 0.023041007478189133,
+    "exact_saved_actions_match": true
+   },
+   "training_selected_input_only": "relational"
+  },
+  {
+   "fold": 2,
+   "train_patients": [
+    "BraTS-MEN-00123-000",
+    "BraTS-MEN-00138-000",
+    "BraTS-MEN-00140-000",
+    "BraTS-MEN-00170-000",
+    "BraTS-MEN-00192-000",
+    "BraTS-MEN-00194-000",
+    "BraTS-MEN-00199-000",
+    "BraTS-MEN-00200-000",
+    "BraTS-MEN-00223-000",
+    "BraTS-MEN-00238-000",
+    "BraTS-MEN-00243-000",
+    "BraTS-MEN-00293-000",
+    "BraTS-MEN-00298-000",
+    "BraTS-MEN-00313-000",
+    "BraTS-MEN-00354-000",
+    "BraTS-MEN-00398-000",
+    "BraTS-MEN-00415-000",
+    "BraTS-MEN-00416-000",
+    "BraTS-MEN-00444-000",
+    "BraTS-MEN-00466-000",
+    "BraTS-MEN-00472-000",
+    "BraTS-MEN-00476-000",
+    "BraTS-MEN-00505-000",
+    "BraTS-MEN-00512-000",
+    "BraTS-MEN-00517-000",
+    "BraTS-MEN-00521-000",
+    "BraTS-MEN-00534-000",
+    "BraTS-MEN-00542-000",
+    "BraTS-MEN-00563-000",
+    "BraTS-MEN-00575-000",
+    "BraTS-MEN-00590-000",
+    "BraTS-MEN-00613-000",
+    "BraTS-MEN-00615-000",
+    "BraTS-MEN-00616-000",
+    "BraTS-MEN-00628-000",
+    "BraTS-MEN-00637-000",
+    "BraTS-MEN-00645-000",
+    "BraTS-MEN-00663-000",
+    "BraTS-MEN-00677-000",
+    "BraTS-MEN-00685-000",
+    "BraTS-MEN-00693-000",
+    "BraTS-MEN-00697-000",
+    "BraTS-MEN-00705-000",
+    "BraTS-MEN-00708-000",
+    "BraTS-MEN-00719-000",
+    "BraTS-MEN-00725-000",
+    "BraTS-MEN-00737-000",
+    "BraTS-MEN-00766-000",
+    "BraTS-MEN-00768-000",
+    "BraTS-MEN-00790-000",
+    "BraTS-MEN-00794-000",
+    "BraTS-MEN-00818-000",
+    "BraTS-MEN-00835-000",
+    "BraTS-MEN-00861-000",
+    "BraTS-MEN-00898-000",
+    "BraTS-MEN-00909-000",
+    "BraTS-MEN-00921-000",
+    "BraTS-MEN-00985-000",
+    "BraTS-MEN-01005-000",
+    "BraTS-MEN-01015-000",
+    "BraTS-MEN-01030-000",
+    "BraTS-MEN-01031-000",
+    "BraTS-MEN-01034-000",
+    "BraTS-MEN-01036-000",
+    "BraTS-MEN-01038-000",
+    "BraTS-MEN-01044-000",
+    "BraTS-MEN-01051-000",
+    "BraTS-MEN-01055-000",
+    "BraTS-MEN-01061-000",
+    "BraTS-MEN-01062-000",
+    "BraTS-MEN-01076-000",
+    "BraTS-MEN-01113-000",
+    "BraTS-MEN-01117-000",
+    "BraTS-MEN-01129-000",
+    "BraTS-MEN-01140-000",
+    "BraTS-MEN-01147-000",
+    "BraTS-MEN-01165-000",
+    "BraTS-MEN-01194-000",
+    "BraTS-MEN-01214-000",
+    "BraTS-MEN-01226-000",
+    "BraTS-MEN-01241-000",
+    "BraTS-MEN-01247-000",
+    "BraTS-MEN-01252-000",
+    "BraTS-MEN-01266-000",
+    "BraTS-MEN-01275-000",
+    "BraTS-MEN-01303-000",
+    "BraTS-MEN-01308-000",
+    "BraTS-MEN-01330-000",
+    "BraTS-MEN-01363-000",
+    "BraTS-MEN-01365-000",
+    "BraTS-MEN-01367-000",
+    "BraTS-MEN-01371-000",
+    "BraTS-MEN-01375-000",
+    "BraTS-MEN-01403-000",
+    "BraTS-MEN-01416-000",
+    "BraTS-MET-00002-000",
+    "BraTS-MET-00004-000",
+    "BraTS-MET-00005-000",
+    "BraTS-MET-00007-000",
+    "BraTS-MET-00014-000",
+    "BraTS-MET-00015-000",
+    "BraTS-MET-00016-000",
+    "BraTS-MET-00017-000",
+    "BraTS-MET-00024-000",
+    "BraTS-MET-00031-000",
+    "BraTS-MET-00032-000",
+    "BraTS-MET-00035-000",
+    "BraTS-MET-00036-000",
+    "BraTS-MET-00086-000",
+    "BraTS-MET-00089-000",
+    "BraTS-MET-00090-000",
+    "BraTS-MET-00102-000",
+    "BraTS-MET-00104-000",
+    "BraTS-MET-00106-000",
+    "BraTS-MET-00108-000",
+    "BraTS-MET-00110-000",
+    "BraTS-MET-00111-000",
+    "BraTS-MET-00114-000",
+    "BraTS-MET-00115-000",
+    "BraTS-MET-00118-000",
+    "BraTS-MET-00119-000",
+    "BraTS-MET-00121-000",
+    "BraTS-MET-00132-000",
+    "BraTS-MET-00133-000",
+    "BraTS-MET-00138-000",
+    "BraTS-MET-00140-000",
+    "BraTS-MET-00149-000",
+    "BraTS-MET-00151-000",
+    "BraTS-MET-00159-000",
+    "BraTS-MET-00164-000",
+    "BraTS-MET-00166-000",
+    "BraTS-MET-00171-000",
+    "BraTS-MET-00172-000",
+    "BraTS-MET-00173-000",
+    "BraTS-MET-00182-000",
+    "BraTS-MET-00193-000",
+    "BraTS-MET-00202-000",
+    "BraTS-MET-00214-000",
+    "BraTS-MET-00231-000",
+    "BraTS-MET-00240-000",
+    "BraTS-MET-00247-000",
+    "BraTS-MET-00268-000",
+    "BraTS-MET-00269-000",
+    "BraTS-MET-00271-000",
+    "BraTS-MET-00273-000",
+    "BraTS-MET-00275-000",
+    "BraTS-MET-00277-000",
+    "BraTS-MET-00280-000",
+    "BraTS-MET-00283-000",
+    "BraTS-MET-00288-000",
+    "BraTS-MET-00293-000",
+    "BraTS-MET-00295-000",
+    "BraTS-MET-00301-000",
+    "BraTS-MET-00303-000",
+    "BraTS-MET-00304-000",
+    "BraTS-MET-00305-000",
+    "BraTS-MET-00307-000",
+    "BraTS-MET-00348-000",
+    "BraTS-MET-00376-000",
+    "BraTS-MET-00378-000",
+    "BraTS-MET-00380-000",
+    "BraTS-MET-00410-000",
+    "BraTS-MET-00411-000",
+    "BraTS-MET-00413-000",
+    "BraTS-MET-00529-000",
+    "BraTS-MET-00534-000",
+    "BraTS-MET-00539-000",
+    "BraTS-MET-00540-000",
+    "BraTS-MET-00544-000",
+    "BraTS-MET-00545-000",
+    "BraTS-MET-00546-000",
+    "BraTS-MET-00549-000",
+    "BraTS-MET-00551-000",
+    "BraTS-MET-00788-000",
+    "BraTS-MET-00791-000",
+    "BraTS-MET-00793-000",
+    "BraTS-MET-00803-000",
+    "BraTS-MET-00805-000",
+    "BraTS-MET-00808-000"
+   ],
+   "test_patients": [
+    "BraTS-MEN-00025-000",
+    "BraTS-MEN-00026-000",
+    "BraTS-MEN-00278-000",
+    "BraTS-MEN-00319-000",
+    "BraTS-MEN-00571-000",
+    "BraTS-MEN-00606-000",
+    "BraTS-MEN-00650-000",
+    "BraTS-MEN-00709-000",
+    "BraTS-MEN-00739-000",
+    "BraTS-MEN-00798-000",
+    "BraTS-MEN-00894-000",
+    "BraTS-MEN-00911-000",
+    "BraTS-MEN-00989-000",
+    "BraTS-MEN-01066-000",
+    "BraTS-MEN-01282-000",
+    "BraTS-MEN-01327-000",
+    "BraTS-MEN-01338-000",
+    "BraTS-MET-00003-000",
+    "BraTS-MET-00010-000",
+    "BraTS-MET-00021-000",
+    "BraTS-MET-00025-000",
+    "BraTS-MET-00027-000",
+    "BraTS-MET-00096-000",
+    "BraTS-MET-00098-000",
+    "BraTS-MET-00109-000",
+    "BraTS-MET-00113-000",
+    "BraTS-MET-00116-000",
+    "BraTS-MET-00120-000",
+    "BraTS-MET-00126-000",
+    "BraTS-MET-00135-000",
+    "BraTS-MET-00155-000",
+    "BraTS-MET-00211-000",
+    "BraTS-MET-00215-000",
+    "BraTS-MET-00220-000",
+    "BraTS-MET-00227-000",
+    "BraTS-MET-00238-000",
+    "BraTS-MET-00264-000",
+    "BraTS-MET-00286-000",
+    "BraTS-MET-00292-000",
+    "BraTS-MET-00296-000",
+    "BraTS-MET-00299-000",
+    "BraTS-MET-00375-000",
+    "BraTS-MET-00531-000",
+    "BraTS-MET-00797-000",
+    "BraTS-MET-00799-000"
+   ],
+   "policies": {
+    "unary": {
+     "threshold": 0.30499999999999994,
+     "nested_training_gain": 0.00219187901926662,
+     "saved_oof_max_abs_error": 0.0
+    },
+    "relational": {
+     "threshold": 0.2849999999999999,
+     "nested_training_gain": 0.017523876609321535,
+     "saved_oof_max_abs_error": 0.0
+    },
+    "combined": {
+     "threshold": 0.2849999999999999,
+     "nested_training_gain": 0.017177483219761116,
+     "saved_oof_max_abs_error": 0.0
+    }
+   },
+   "LSO": {
+    "threshold": 0.020000000000000018,
+    "training_gain": 0.022438236322620538,
+    "exact_saved_actions_match": true
+   },
+   "training_selected_input_only": "relational"
+  },
+  {
+   "fold": 3,
+   "train_patients": [
+    "BraTS-MEN-00025-000",
+    "BraTS-MEN-00026-000",
+    "BraTS-MEN-00138-000",
+    "BraTS-MEN-00140-000",
+    "BraTS-MEN-00170-000",
+    "BraTS-MEN-00192-000",
+    "BraTS-MEN-00199-000",
+    "BraTS-MEN-00200-000",
+    "BraTS-MEN-00223-000",
+    "BraTS-MEN-00238-000",
+    "BraTS-MEN-00243-000",
+    "BraTS-MEN-00278-000",
+    "BraTS-MEN-00293-000",
+    "BraTS-MEN-00298-000",
+    "BraTS-MEN-00319-000",
+    "BraTS-MEN-00354-000",
+    "BraTS-MEN-00398-000",
+    "BraTS-MEN-00415-000",
+    "BraTS-MEN-00416-000",
+    "BraTS-MEN-00444-000",
+    "BraTS-MEN-00466-000",
+    "BraTS-MEN-00472-000",
+    "BraTS-MEN-00476-000",
+    "BraTS-MEN-00505-000",
+    "BraTS-MEN-00512-000",
+    "BraTS-MEN-00517-000",
+    "BraTS-MEN-00521-000",
+    "BraTS-MEN-00563-000",
+    "BraTS-MEN-00571-000",
+    "BraTS-MEN-00575-000",
+    "BraTS-MEN-00606-000",
+    "BraTS-MEN-00613-000",
+    "BraTS-MEN-00615-000",
+    "BraTS-MEN-00616-000",
+    "BraTS-MEN-00637-000",
+    "BraTS-MEN-00645-000",
+    "BraTS-MEN-00650-000",
+    "BraTS-MEN-00663-000",
+    "BraTS-MEN-00677-000",
+    "BraTS-MEN-00693-000",
+    "BraTS-MEN-00697-000",
+    "BraTS-MEN-00705-000",
+    "BraTS-MEN-00708-000",
+    "BraTS-MEN-00709-000",
+    "BraTS-MEN-00719-000",
+    "BraTS-MEN-00725-000",
+    "BraTS-MEN-00739-000",
+    "BraTS-MEN-00766-000",
+    "BraTS-MEN-00768-000",
+    "BraTS-MEN-00790-000",
+    "BraTS-MEN-00798-000",
+    "BraTS-MEN-00818-000",
+    "BraTS-MEN-00835-000",
+    "BraTS-MEN-00894-000",
+    "BraTS-MEN-00898-000",
+    "BraTS-MEN-00909-000",
+    "BraTS-MEN-00911-000",
+    "BraTS-MEN-00921-000",
+    "BraTS-MEN-00989-000",
+    "BraTS-MEN-01005-000",
+    "BraTS-MEN-01015-000",
+    "BraTS-MEN-01030-000",
+    "BraTS-MEN-01031-000",
+    "BraTS-MEN-01034-000",
+    "BraTS-MEN-01036-000",
+    "BraTS-MEN-01044-000",
+    "BraTS-MEN-01055-000",
+    "BraTS-MEN-01061-000",
+    "BraTS-MEN-01062-000",
+    "BraTS-MEN-01066-000",
+    "BraTS-MEN-01076-000",
+    "BraTS-MEN-01113-000",
+    "BraTS-MEN-01117-000",
+    "BraTS-MEN-01129-000",
+    "BraTS-MEN-01140-000",
+    "BraTS-MEN-01147-000",
+    "BraTS-MEN-01165-000",
+    "BraTS-MEN-01194-000",
+    "BraTS-MEN-01214-000",
+    "BraTS-MEN-01226-000",
+    "BraTS-MEN-01247-000",
+    "BraTS-MEN-01252-000",
+    "BraTS-MEN-01266-000",
+    "BraTS-MEN-01275-000",
+    "BraTS-MEN-01282-000",
+    "BraTS-MEN-01303-000",
+    "BraTS-MEN-01308-000",
+    "BraTS-MEN-01327-000",
+    "BraTS-MEN-01330-000",
+    "BraTS-MEN-01338-000",
+    "BraTS-MEN-01367-000",
+    "BraTS-MEN-01371-000",
+    "BraTS-MEN-01375-000",
+    "BraTS-MEN-01416-000",
+    "BraTS-MET-00002-000",
+    "BraTS-MET-00003-000",
+    "BraTS-MET-00005-000",
+    "BraTS-MET-00007-000",
+    "BraTS-MET-00010-000",
+    "BraTS-MET-00014-000",
+    "BraTS-MET-00015-000",
+    "BraTS-MET-00017-000",
+    "BraTS-MET-00021-000",
+    "BraTS-MET-00025-000",
+    "BraTS-MET-00027-000",
+    "BraTS-MET-00032-000",
+    "BraTS-MET-00036-000",
+    "BraTS-MET-00086-000",
+    "BraTS-MET-00089-000",
+    "BraTS-MET-00090-000",
+    "BraTS-MET-00096-000",
+    "BraTS-MET-00098-000",
+    "BraTS-MET-00104-000",
+    "BraTS-MET-00108-000",
+    "BraTS-MET-00109-000",
+    "BraTS-MET-00113-000",
+    "BraTS-MET-00114-000",
+    "BraTS-MET-00115-000",
+    "BraTS-MET-00116-000",
+    "BraTS-MET-00118-000",
+    "BraTS-MET-00119-000",
+    "BraTS-MET-00120-000",
+    "BraTS-MET-00121-000",
+    "BraTS-MET-00126-000",
+    "BraTS-MET-00133-000",
+    "BraTS-MET-00135-000",
+    "BraTS-MET-00138-000",
+    "BraTS-MET-00149-000",
+    "BraTS-MET-00155-000",
+    "BraTS-MET-00164-000",
+    "BraTS-MET-00171-000",
+    "BraTS-MET-00202-000",
+    "BraTS-MET-00211-000",
+    "BraTS-MET-00214-000",
+    "BraTS-MET-00215-000",
+    "BraTS-MET-00220-000",
+    "BraTS-MET-00227-000",
+    "BraTS-MET-00231-000",
+    "BraTS-MET-00238-000",
+    "BraTS-MET-00247-000",
+    "BraTS-MET-00264-000",
+    "BraTS-MET-00268-000",
+    "BraTS-MET-00269-000",
+    "BraTS-MET-00273-000",
+    "BraTS-MET-00275-000",
+    "BraTS-MET-00277-000",
+    "BraTS-MET-00280-000",
+    "BraTS-MET-00286-000",
+    "BraTS-MET-00288-000",
+    "BraTS-MET-00292-000",
+    "BraTS-MET-00293-000",
+    "BraTS-MET-00295-000",
+    "BraTS-MET-00296-000",
+    "BraTS-MET-00299-000",
+    "BraTS-MET-00301-000",
+    "BraTS-MET-00304-000",
+    "BraTS-MET-00305-000",
+    "BraTS-MET-00307-000",
+    "BraTS-MET-00348-000",
+    "BraTS-MET-00375-000",
+    "BraTS-MET-00376-000",
+    "BraTS-MET-00378-000",
+    "BraTS-MET-00380-000",
+    "BraTS-MET-00410-000",
+    "BraTS-MET-00413-000",
+    "BraTS-MET-00529-000",
+    "BraTS-MET-00531-000",
+    "BraTS-MET-00534-000",
+    "BraTS-MET-00539-000",
+    "BraTS-MET-00544-000",
+    "BraTS-MET-00546-000",
+    "BraTS-MET-00549-000",
+    "BraTS-MET-00788-000",
+    "BraTS-MET-00793-000",
+    "BraTS-MET-00797-000",
+    "BraTS-MET-00799-000",
+    "BraTS-MET-00803-000",
+    "BraTS-MET-00805-000",
+    "BraTS-MET-00808-000"
+   ],
+   "test_patients": [
+    "BraTS-MEN-00123-000",
+    "BraTS-MEN-00194-000",
+    "BraTS-MEN-00313-000",
+    "BraTS-MEN-00534-000",
+    "BraTS-MEN-00542-000",
+    "BraTS-MEN-00590-000",
+    "BraTS-MEN-00628-000",
+    "BraTS-MEN-00685-000",
+    "BraTS-MEN-00737-000",
+    "BraTS-MEN-00794-000",
+    "BraTS-MEN-00861-000",
+    "BraTS-MEN-00985-000",
+    "BraTS-MEN-01038-000",
+    "BraTS-MEN-01051-000",
+    "BraTS-MEN-01241-000",
+    "BraTS-MEN-01363-000",
+    "BraTS-MEN-01365-000",
+    "BraTS-MEN-01403-000",
+    "BraTS-MET-00004-000",
+    "BraTS-MET-00016-000",
+    "BraTS-MET-00024-000",
+    "BraTS-MET-00031-000",
+    "BraTS-MET-00035-000",
+    "BraTS-MET-00102-000",
+    "BraTS-MET-00106-000",
+    "BraTS-MET-00110-000",
+    "BraTS-MET-00111-000",
+    "BraTS-MET-00132-000",
+    "BraTS-MET-00140-000",
+    "BraTS-MET-00151-000",
+    "BraTS-MET-00159-000",
+    "BraTS-MET-00166-000",
+    "BraTS-MET-00172-000",
+    "BraTS-MET-00173-000",
+    "BraTS-MET-00182-000",
+    "BraTS-MET-00193-000",
+    "BraTS-MET-00240-000",
+    "BraTS-MET-00271-000",
+    "BraTS-MET-00283-000",
+    "BraTS-MET-00303-000",
+    "BraTS-MET-00411-000",
+    "BraTS-MET-00540-000",
+    "BraTS-MET-00545-000",
+    "BraTS-MET-00551-000",
+    "BraTS-MET-00791-000"
+   ],
+   "policies": {
+    "unary": {
+     "threshold": 0.30499999999999994,
+     "nested_training_gain": 0.002327315913661554,
+     "saved_oof_max_abs_error": 0.0
+    },
+    "relational": {
+     "threshold": 0.28,
+     "nested_training_gain": 0.017070069617864298,
+     "saved_oof_max_abs_error": 0.0
+    },
+    "combined": {
+     "threshold": 0.28,
+     "nested_training_gain": 0.01673521056752587,
+     "saved_oof_max_abs_error": 0.0
+    }
+   },
+   "LSO": {
+    "threshold": 0.015000000000000124,
+    "training_gain": 0.02257620105100061,
+    "exact_saved_actions_match": true
+   },
+   "training_selected_input_only": "relational"
+  },
+  {
+   "fold": 4,
+   "train_patients": [
+    "BraTS-MEN-00025-000",
+    "BraTS-MEN-00026-000",
+    "BraTS-MEN-00123-000",
+    "BraTS-MEN-00138-000",
+    "BraTS-MEN-00170-000",
+    "BraTS-MEN-00194-000",
+    "BraTS-MEN-00199-000",
+    "BraTS-MEN-00223-000",
+    "BraTS-MEN-00238-000",
+    "BraTS-MEN-00243-000",
+    "BraTS-MEN-00278-000",
+    "BraTS-MEN-00293-000",
+    "BraTS-MEN-00313-000",
+    "BraTS-MEN-00319-000",
+    "BraTS-MEN-00354-000",
+    "BraTS-MEN-00415-000",
+    "BraTS-MEN-00416-000",
+    "BraTS-MEN-00444-000",
+    "BraTS-MEN-00472-000",
+    "BraTS-MEN-00505-000",
+    "BraTS-MEN-00521-000",
+    "BraTS-MEN-00534-000",
+    "BraTS-MEN-00542-000",
+    "BraTS-MEN-00563-000",
+    "BraTS-MEN-00571-000",
+    "BraTS-MEN-00575-000",
+    "BraTS-MEN-00590-000",
+    "BraTS-MEN-00606-000",
+    "BraTS-MEN-00613-000",
+    "BraTS-MEN-00616-000",
+    "BraTS-MEN-00628-000",
+    "BraTS-MEN-00645-000",
+    "BraTS-MEN-00650-000",
+    "BraTS-MEN-00663-000",
+    "BraTS-MEN-00685-000",
+    "BraTS-MEN-00697-000",
+    "BraTS-MEN-00708-000",
+    "BraTS-MEN-00709-000",
+    "BraTS-MEN-00719-000",
+    "BraTS-MEN-00725-000",
+    "BraTS-MEN-00737-000",
+    "BraTS-MEN-00739-000",
+    "BraTS-MEN-00768-000",
+    "BraTS-MEN-00790-000",
+    "BraTS-MEN-00794-000",
+    "BraTS-MEN-00798-000",
+    "BraTS-MEN-00818-000",
+    "BraTS-MEN-00835-000",
+    "BraTS-MEN-00861-000",
+    "BraTS-MEN-00894-000",
+    "BraTS-MEN-00911-000",
+    "BraTS-MEN-00921-000",
+    "BraTS-MEN-00985-000",
+    "BraTS-MEN-00989-000",
+    "BraTS-MEN-01005-000",
+    "BraTS-MEN-01015-000",
+    "BraTS-MEN-01030-000",
+    "BraTS-MEN-01031-000",
+    "BraTS-MEN-01034-000",
+    "BraTS-MEN-01036-000",
+    "BraTS-MEN-01038-000",
+    "BraTS-MEN-01051-000",
+    "BraTS-MEN-01066-000",
+    "BraTS-MEN-01076-000",
+    "BraTS-MEN-01113-000",
+    "BraTS-MEN-01129-000",
+    "BraTS-MEN-01147-000",
+    "BraTS-MEN-01165-000",
+    "BraTS-MEN-01194-000",
+    "BraTS-MEN-01226-000",
+    "BraTS-MEN-01241-000",
+    "BraTS-MEN-01247-000",
+    "BraTS-MEN-01252-000",
+    "BraTS-MEN-01266-000",
+    "BraTS-MEN-01275-000",
+    "BraTS-MEN-01282-000",
+    "BraTS-MEN-01308-000",
+    "BraTS-MEN-01327-000",
+    "BraTS-MEN-01338-000",
+    "BraTS-MEN-01363-000",
+    "BraTS-MEN-01365-000",
+    "BraTS-MEN-01375-000",
+    "BraTS-MEN-01403-000",
+    "BraTS-MEN-01416-000",
+    "BraTS-MET-00002-000",
+    "BraTS-MET-00003-000",
+    "BraTS-MET-00004-000",
+    "BraTS-MET-00010-000",
+    "BraTS-MET-00015-000",
+    "BraTS-MET-00016-000",
+    "BraTS-MET-00017-000",
+    "BraTS-MET-00021-000",
+    "BraTS-MET-00024-000",
+    "BraTS-MET-00025-000",
+    "BraTS-MET-00027-000",
+    "BraTS-MET-00031-000",
+    "BraTS-MET-00032-000",
+    "BraTS-MET-00035-000",
+    "BraTS-MET-00036-000",
+    "BraTS-MET-00086-000",
+    "BraTS-MET-00089-000",
+    "BraTS-MET-00090-000",
+    "BraTS-MET-00096-000",
+    "BraTS-MET-00098-000",
+    "BraTS-MET-00102-000",
+    "BraTS-MET-00104-000",
+    "BraTS-MET-00106-000",
+    "BraTS-MET-00108-000",
+    "BraTS-MET-00109-000",
+    "BraTS-MET-00110-000",
+    "BraTS-MET-00111-000",
+    "BraTS-MET-00113-000",
+    "BraTS-MET-00114-000",
+    "BraTS-MET-00116-000",
+    "BraTS-MET-00118-000",
+    "BraTS-MET-00120-000",
+    "BraTS-MET-00121-000",
+    "BraTS-MET-00126-000",
+    "BraTS-MET-00132-000",
+    "BraTS-MET-00133-000",
+    "BraTS-MET-00135-000",
+    "BraTS-MET-00138-000",
+    "BraTS-MET-00140-000",
+    "BraTS-MET-00151-000",
+    "BraTS-MET-00155-000",
+    "BraTS-MET-00159-000",
+    "BraTS-MET-00164-000",
+    "BraTS-MET-00166-000",
+    "BraTS-MET-00171-000",
+    "BraTS-MET-00172-000",
+    "BraTS-MET-00173-000",
+    "BraTS-MET-00182-000",
+    "BraTS-MET-00193-000",
+    "BraTS-MET-00202-000",
+    "BraTS-MET-00211-000",
+    "BraTS-MET-00214-000",
+    "BraTS-MET-00215-000",
+    "BraTS-MET-00220-000",
+    "BraTS-MET-00227-000",
+    "BraTS-MET-00231-000",
+    "BraTS-MET-00238-000",
+    "BraTS-MET-00240-000",
+    "BraTS-MET-00264-000",
+    "BraTS-MET-00268-000",
+    "BraTS-MET-00269-000",
+    "BraTS-MET-00271-000",
+    "BraTS-MET-00273-000",
+    "BraTS-MET-00275-000",
+    "BraTS-MET-00277-000",
+    "BraTS-MET-00280-000",
+    "BraTS-MET-00283-000",
+    "BraTS-MET-00286-000",
+    "BraTS-MET-00288-000",
+    "BraTS-MET-00292-000",
+    "BraTS-MET-00293-000",
+    "BraTS-MET-00295-000",
+    "BraTS-MET-00296-000",
+    "BraTS-MET-00299-000",
+    "BraTS-MET-00301-000",
+    "BraTS-MET-00303-000",
+    "BraTS-MET-00348-000",
+    "BraTS-MET-00375-000",
+    "BraTS-MET-00380-000",
+    "BraTS-MET-00410-000",
+    "BraTS-MET-00411-000",
+    "BraTS-MET-00413-000",
+    "BraTS-MET-00529-000",
+    "BraTS-MET-00531-000",
+    "BraTS-MET-00539-000",
+    "BraTS-MET-00540-000",
+    "BraTS-MET-00544-000",
+    "BraTS-MET-00545-000",
+    "BraTS-MET-00549-000",
+    "BraTS-MET-00551-000",
+    "BraTS-MET-00791-000",
+    "BraTS-MET-00793-000",
+    "BraTS-MET-00797-000",
+    "BraTS-MET-00799-000",
+    "BraTS-MET-00805-000",
+    "BraTS-MET-00808-000"
+   ],
+   "test_patients": [
+    "BraTS-MEN-00140-000",
+    "BraTS-MEN-00192-000",
+    "BraTS-MEN-00200-000",
+    "BraTS-MEN-00298-000",
+    "BraTS-MEN-00398-000",
+    "BraTS-MEN-00466-000",
+    "BraTS-MEN-00476-000",
+    "BraTS-MEN-00512-000",
+    "BraTS-MEN-00517-000",
+    "BraTS-MEN-00615-000",
+    "BraTS-MEN-00637-000",
+    "BraTS-MEN-00677-000",
+    "BraTS-MEN-00693-000",
+    "BraTS-MEN-00705-000",
+    "BraTS-MEN-00766-000",
+    "BraTS-MEN-00898-000",
+    "BraTS-MEN-00909-000",
+    "BraTS-MEN-01044-000",
+    "BraTS-MEN-01055-000",
+    "BraTS-MEN-01061-000",
+    "BraTS-MEN-01062-000",
+    "BraTS-MEN-01117-000",
+    "BraTS-MEN-01140-000",
+    "BraTS-MEN-01214-000",
+    "BraTS-MEN-01303-000",
+    "BraTS-MEN-01330-000",
+    "BraTS-MEN-01367-000",
+    "BraTS-MEN-01371-000",
+    "BraTS-MET-00005-000",
+    "BraTS-MET-00007-000",
+    "BraTS-MET-00014-000",
+    "BraTS-MET-00115-000",
+    "BraTS-MET-00119-000",
+    "BraTS-MET-00149-000",
+    "BraTS-MET-00247-000",
+    "BraTS-MET-00304-000",
+    "BraTS-MET-00305-000",
+    "BraTS-MET-00307-000",
+    "BraTS-MET-00376-000",
+    "BraTS-MET-00378-000",
+    "BraTS-MET-00534-000",
+    "BraTS-MET-00546-000",
+    "BraTS-MET-00788-000",
+    "BraTS-MET-00803-000"
+   ],
+   "policies": {
+    "unary": {
+     "threshold": 0.31000000000000005,
+     "nested_training_gain": 0.002259693593487912,
+     "saved_oof_max_abs_error": 0.0
+    },
+    "relational": {
+     "threshold": 0.2849999999999999,
+     "nested_training_gain": 0.016899056317315978,
+     "saved_oof_max_abs_error": 0.0
+    },
+    "combined": {
+     "threshold": 0.2849999999999999,
+     "nested_training_gain": 0.016533867082816376,
+     "saved_oof_max_abs_error": 0.0
+    }
+   },
+   "LSO": {
+    "threshold": 0.015000000000000124,
+    "training_gain": 0.022329653919148183,
+    "exact_saved_actions_match": true
+   },
+   "training_selected_input_only": "relational"
+  }
+ ],
+ "saved_oof_reproduction_max_error": 0.0,
+ "sources_sha256": {
+  "<server_path>": "fac7b16c4168f3f0406cf68067294afeab0d6759e465409bfb4376f2fd911686"
+ },
+ "groups": {
+  "overall": {
+   "n_patients": 224,
+   "n_cases": 153216,
+   "policies": {
+    "LSO": {
+     "gain": {
+      "mean": 0.02255476229104699,
+      "ci95": [
+       0.020833892147808057,
+       0.024231364986321148
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_rate": {
+      "mean": 0.08094454887218046,
+      "ci95": [
+       0.07211371527777777,
+       0.09076809863199664
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "deletion_rate": {
+      "mean": 0.4410635964912281,
+      "ci95": [
+       0.4236696885442774,
+       0.4591566807644111
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.18352126431678947,
+      "ci95": [
+       0.16572746944687236,
+       0.20337224015693633
+      ],
+      "n_patients": 224,
+      "n_rows": 153216,
+      "n_acted": 67578,
+      "n_harmful_actions": 12402,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "deletion_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_conditional_on_acting": {
+      "mean": null,
+      "ci95": null,
+      "n_patients": 224,
+      "n_rows": 153216,
+      "n_acted": 0,
+      "n_harmful_actions": 0,
+      "valid_draws": 0,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "undefined_no_actions"
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "mean": 0.013329652647230806,
+      "ci95": [
+       0.011603102733907229,
+       0.015084816318865006
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_rate": {
+      "mean": 0.43999973893066,
+      "ci95": [
+       0.42932852965747703,
+       0.45068432800751884
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "deletion_rate": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.43999973893066,
+      "ci95": [
+       0.42932852965747703,
+       0.45068432800751884
+      ],
+      "n_patients": 224,
+      "n_rows": 153216,
+      "n_acted": 153216,
+      "n_harmful_actions": 67415,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "mean": 0.03421756844558489,
+      "ci95": [
+       0.032735690577357514,
+       0.03577551892562073
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "deletion_rate": {
+      "mean": 0.7594572368421052,
+      "ci95": [
+       0.7433035714285714,
+       0.7759114583333334
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 153216,
+      "n_acted": 116361,
+      "n_harmful_actions": 0,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "unary": {
+     "gain": {
+      "mean": 0.0023165447452039843,
+      "ci95": [
+       0.0020822451004362326,
+       0.002553467013304149
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_rate": {
+      "mean": 0.02454704469507101,
+      "ci95": [
+       0.02227557826858814,
+       0.02682487468671679
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "deletion_rate": {
+      "mean": 0.07274044486215538,
+      "ci95": [
+       0.07013627819548875,
+       0.07532503132832079
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.3374607447285779,
+      "ci95": [
+       0.31531213235090283,
+       0.35844856552080645
+      ],
+      "n_patients": 224,
+      "n_rows": 153216,
+      "n_acted": 11145,
+      "n_harmful_actions": 3761,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "relational": {
+     "gain": {
+      "mean": 0.01730527666686407,
+      "ci95": [
+       0.015360086977221353,
+       0.019170484100124976
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_rate": {
+      "mean": 0.11808166248955722,
+      "ci95": [
+       0.10126210709064329,
+       0.13594631109022554
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "deletion_rate": {
+      "mean": 0.44338711361737676,
+      "ci95": [
+       0.42130717418546365,
+       0.4661657398705096
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.2663173079753879,
+      "ci95": [
+       0.23754422565619024,
+       0.2951855417462679
+      ],
+      "n_patients": 224,
+      "n_rows": 153216,
+      "n_acted": 67934,
+      "n_harmful_actions": 18092,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "combined": {
+     "gain": {
+      "mean": 0.01695241989744937,
+      "ci95": [
+       0.015036112726710347,
+       0.018782058264453713
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_rate": {
+      "mean": 0.12412541771094403,
+      "ci95": [
+       0.10780858395989974,
+       0.14153874269005845
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "deletion_rate": {
+      "mean": 0.44988774018379285,
+      "ci95": [
+       0.42814686455722645,
+       0.47214504359857984
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.2759030900913971,
+      "ci95": [
+       0.24890501514897778,
+       0.30322562310169604
+      ],
+      "n_patients": 224,
+      "n_rows": 153216,
+      "n_acted": 68930,
+      "n_harmful_actions": 19018,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "input_only_selected_on_training": {
+     "gain": {
+      "mean": 0.01730527666686407,
+      "ci95": [
+       0.015360086977221353,
+       0.019170484100124976
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_rate": {
+      "mean": 0.11808166248955722,
+      "ci95": [
+       0.10126210709064329,
+       0.13594631109022554
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "deletion_rate": {
+      "mean": 0.44338711361737676,
+      "ci95": [
+       0.42130717418546365,
+       0.4661657398705096
+      ],
+      "n_patients": 224,
+      "n_rows": 153216
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.2663173079753879,
+      "ci95": [
+       0.23754422565619024,
+       0.2951855417462679
+      ],
+      "n_patients": 224,
+      "n_rows": 153216,
+      "n_acted": 67934,
+      "n_harmful_actions": 18092,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    }
+   },
+   "LSO_minus_relational": {
+    "gain": {
+     "mean": 0.005249485624182924,
+     "ci95": [
+      0.0043368396651548005,
+      0.006191245923419111
+     ],
+     "n_patients": 224,
+     "n_rows": 153216
+    },
+    "harm_rate": {
+     "mean": -0.037137113617376774,
+     "ci95": [
+      -0.0558298415309106,
+      -0.01916885312238931
+     ],
+     "n_patients": 224,
+     "n_rows": 153216
+    }
+   },
+   "LSO_minus_input_only_selected_on_training": {
+    "gain": {
+     "mean": 0.005249485624182924,
+     "ci95": [
+      0.0043368396651548005,
+      0.006191245923419111
+     ],
+     "n_patients": 224,
+     "n_rows": 153216
+    },
+    "harm_rate": {
+     "mean": -0.037137113617376774,
+     "ci95": [
+      -0.0558298415309106,
+      -0.01916885312238931
+     ],
+     "n_patients": 224,
+     "n_rows": 153216
+    }
+   },
+   "designated_source_benefit_auroc": {
+    "n_patients": 224,
+    "n_rows": 153216,
+    "n_positive": 79499,
+    "n_negative": 73717,
+    "auc": 0.8310190612923043,
+    "ci95": [
+     0.8186211681867176,
+     0.8424433436046509
+    ],
+    "valid_draws": 10000
+   },
+   "case_source_spearman": {
+    "ci95": [
+     0.5496402894209664,
+     0.6080685268320348
+    ],
+    "n_patients": 224,
+    "n_rows": 459648,
+    "ranks_recomputed": true,
+    "rho": 0.5795201840401387,
+    "valid_draws": 10000
+   },
+   "case_source_spearman_record": "M1_method/results/mria_lso_evaluation.json#/groups/overall/spearman",
+   "designated_case_spearman": {
+    "rho": 0.6952582692362754,
+    "n_rows": 153216,
+    "n_patients": 224,
+    "ci95": [
+     0.6713244338837612,
+     0.7170025015816607
+    ],
+    "valid_draws": 10000,
+    "ranks_recomputed": true
+   }
+  },
+  "bias": {
+   "n_patients": 224,
+   "n_cases": 32256,
+   "policies": {
+    "LSO": {
+     "gain": {
+      "mean": -0.0007319585735619253,
+      "ci95": [
+       -0.0023174799230860133,
+       0.00077268219910547
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.10295758928571429,
+      "ci95": [
+       0.0880766369047619,
+       0.11904761904761904
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.20141989087301587,
+      "ci95": [
+       0.1776095920138889,
+       0.22643849206349206
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.5111589964599046,
+      "ci95": [
+       0.4522243584011447,
+       0.5722633901211966
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 6497,
+      "n_harmful_actions": 3321,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": null,
+      "ci95": null,
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 0,
+      "n_harmful_actions": 0,
+      "valid_draws": 0,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "undefined_no_actions"
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "mean": -0.019539560214698857,
+      "ci95": [
+       -0.02048281338452067,
+       -0.01859381871910459
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.6822916666666669,
+      "ci95": [
+       0.6696118551587301,
+       0.6947854662698412
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.6822916666666669,
+      "ci95": [
+       0.6696118551587301,
+       0.6947854662698412
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 32256,
+      "n_harmful_actions": 22008,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "mean": 0.014291337900088035,
+      "ci95": [
+       0.012988557699341322,
+       0.015731657698284107
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.6570870535714286,
+      "ci95": [
+       0.6323769221230159,
+       0.6823846726190477
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 21195,
+      "n_harmful_actions": 0,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "unary": {
+     "gain": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": null,
+      "ci95": null,
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 0,
+      "n_harmful_actions": 0,
+      "valid_draws": 0,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "undefined_no_actions"
+     }
+    },
+    "relational": {
+     "gain": {
+      "mean": -0.006441456074388035,
+      "ci95": [
+       -0.00798510860673487,
+       -0.004913789364616223
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.17742435515873017,
+      "ci95": [
+       0.15600120907738096,
+       0.19959154885912694
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.24249751984126983,
+      "ci95": [
+       0.21388113839285713,
+       0.27263144841269843
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.7316543083610331,
+      "ci95": [
+       0.6905376075488086,
+       0.770368756152136
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 7822,
+      "n_harmful_actions": 5723,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "combined": {
+     "gain": {
+      "mean": -0.0063405429324554586,
+      "ci95": [
+       -0.007884600449043211,
+       -0.004826960599068468
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.17537822420634921,
+      "ci95": [
+       0.15420309399801588,
+       0.19742063492063494
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.23952132936507936,
+      "ci95": [
+       0.21112273685515873,
+       0.26925223214285715
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.7322029510742946,
+      "ci95": [
+       0.6913270468972841,
+       0.770816308970625
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 7726,
+      "n_harmful_actions": 5657,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "input_only_selected_on_training": {
+     "gain": {
+      "mean": -0.006441456074388035,
+      "ci95": [
+       -0.00798510860673487,
+       -0.004913789364616223
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.17742435515873017,
+      "ci95": [
+       0.15600120907738096,
+       0.19959154885912694
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.24249751984126983,
+      "ci95": [
+       0.21388113839285713,
+       0.27263144841269843
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.7316543083610331,
+      "ci95": [
+       0.6905376075488086,
+       0.770368756152136
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 7822,
+      "n_harmful_actions": 5723,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    }
+   },
+   "LSO_minus_relational": {
+    "gain": {
+     "mean": 0.00570949750082611,
+     "ci95": [
+      0.004233713153351605,
+      0.007238255913850067
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    },
+    "harm_rate": {
+     "mean": -0.07446676587301586,
+     "ci95": [
+      -0.10165550595238095,
+      -0.04743226066468255
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    }
+   },
+   "LSO_minus_input_only_selected_on_training": {
+    "gain": {
+     "mean": 0.00570949750082611,
+     "ci95": [
+      0.004233713153351605,
+      0.007238255913850067
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    },
+    "harm_rate": {
+     "mean": -0.07446676587301586,
+     "ci95": [
+      -0.10165550595238095,
+      -0.04743226066468255
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    }
+   },
+   "designated_source_benefit_auroc": {
+    "n_patients": 224,
+    "n_rows": 32256,
+    "n_positive": 8488,
+    "n_negative": 23768,
+    "auc": 0.6499674704598108,
+    "ci95": [
+     0.6242716970046506,
+     0.6757405759906712
+    ],
+    "valid_draws": 10000
+   },
+   "case_source_spearman": {
+    "ci95": [
+     0.2585773848906675,
+     0.359130519929225
+    ],
+    "n_patients": 224,
+    "n_rows": 96768,
+    "ranks_recomputed": true,
+    "rho": 0.3095113144098487,
+    "valid_draws": 10000
+   },
+   "case_source_spearman_record": "M1_method/results/mria_lso_evaluation.json#/groups/bias/spearman",
+   "designated_case_spearman": {
+    "rho": 0.30099635006915143,
+    "n_rows": 32256,
+    "n_patients": 224,
+    "ci95": [
+     0.2510833467060244,
+     0.34951328451110847
+    ],
+    "valid_draws": 10000,
+    "ranks_recomputed": true
+   }
+  },
+  "misregistration": {
+   "n_patients": 224,
+   "n_cases": 24192,
+   "policies": {
+    "LSO": {
+     "gain": {
+      "mean": 0.0631960033992119,
+      "ci95": [
+       0.05962575584574577,
+       0.06681387838686392
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.04034391534391534,
+      "ci95": [
+       0.03414351851851852,
+       0.04704034391534392
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.8885995370370371,
+      "ci95": [
+       0.8682622354497352,
+       0.908028480489418
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.045401683955900815,
+      "ci95": [
+       0.03785342580330389,
+       0.05381894654828592
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 21497,
+      "n_harmful_actions": 976,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": null,
+      "ci95": null,
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 0,
+      "n_harmful_actions": 0,
+      "valid_draws": 0,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "undefined_no_actions"
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "mean": 0.06580382210870576,
+      "ci95": [
+       0.06247626264970267,
+       0.06917192564878161
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.06473214285714286,
+      "ci95": [
+       0.05344742063492063,
+       0.07667824074074073
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.06473214285714286,
+      "ci95": [
+       0.05344742063492063,
+       0.07667824074074073
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 24192,
+      "n_harmful_actions": 1566,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "mean": 0.06785255516674922,
+      "ci95": [
+       0.0648668061919731,
+       0.07092234855750425
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.9463872354497355,
+      "ci95": [
+       0.9368386243386243,
+       0.9553984788359787
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 22895,
+      "n_harmful_actions": 0,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "unary": {
+     "gain": {
+      "mean": 0.016424155230589335,
+      "ci95": [
+       0.015291579855118143,
+       0.017575839984856362
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.021164021164021163,
+      "ci95": [
+       0.016865079365079368,
+       0.025669642857142856
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.25,
+      "ci95": [
+       0.25,
+       0.25
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.08465608465608465,
+      "ci95": [
+       0.06746031746031747,
+       0.10267857142857142
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 6048,
+      "n_harmful_actions": 512,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "relational": {
+     "gain": {
+      "mean": 0.06002402741585717,
+      "ci95": [
+       0.05654501589980894,
+       0.06349597279144886
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.06241732804232804,
+      "ci95": [
+       0.05063657407407408,
+       0.07481915509259258
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.906167328042328,
+      "ci95": [
+       0.8864500661375662,
+       0.9247271825396826
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.06888057658972721,
+      "ci95": [
+       0.0559156055332073,
+       0.08271980114931904
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 21922,
+      "n_harmful_actions": 1510,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "combined": {
+     "gain": {
+      "mean": 0.060290344059833564,
+      "ci95": [
+       0.05679283981613563,
+       0.06375822317788893
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.0630787037037037,
+      "ci95": [
+       0.051215277777777776,
+       0.07552186673280423
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.91025958994709,
+      "ci95": [
+       0.8914920221560846,
+       0.9280753968253966
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.0692974887607284,
+      "ci95": [
+       0.05631959273778104,
+       0.08312421145273996
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 22021,
+      "n_harmful_actions": 1526,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "input_only_selected_on_training": {
+     "gain": {
+      "mean": 0.06002402741585717,
+      "ci95": [
+       0.05654501589980894,
+       0.06349597279144886
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.06241732804232804,
+      "ci95": [
+       0.05063657407407408,
+       0.07481915509259258
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.906167328042328,
+      "ci95": [
+       0.8864500661375662,
+       0.9247271825396826
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.06888057658972721,
+      "ci95": [
+       0.0559156055332073,
+       0.08271980114931904
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 21922,
+      "n_harmful_actions": 1510,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    }
+   },
+   "LSO_minus_relational": {
+    "gain": {
+     "mean": 0.003171975983354741,
+     "ci95": [
+      0.0019176581821156453,
+      0.004507935102591228
+     ],
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "harm_rate": {
+     "mean": -0.022073412698412696,
+     "ci95": [
+      -0.030299272486772482,
+      -0.014260912698412695
+     ],
+     "n_patients": 224,
+     "n_rows": 24192
+    }
+   },
+   "LSO_minus_input_only_selected_on_training": {
+    "gain": {
+     "mean": 0.003171975983354741,
+     "ci95": [
+      0.0019176581821156453,
+      0.004507935102591228
+     ],
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "harm_rate": {
+     "mean": -0.022073412698412696,
+     "ci95": [
+      -0.030299272486772482,
+      -0.014260912698412695
+     ],
+     "n_patients": 224,
+     "n_rows": 24192
+    }
+   },
+   "designated_source_benefit_auroc": {
+    "n_patients": 224,
+    "n_rows": 24192,
+    "n_positive": 22285,
+    "n_negative": 1907,
+    "auc": 0.7940810864263882,
+    "ci95": [
+     0.7706432374568448,
+     0.8150787041116683
+    ],
+    "valid_draws": 10000
+   },
+   "case_source_spearman": {
+    "ci95": [
+     0.7294434060269345,
+     0.7528278486318954
+    ],
+    "n_patients": 224,
+    "n_rows": 72576,
+    "ranks_recomputed": true,
+    "rho": 0.7416927690469163,
+    "valid_draws": 10000
+   },
+   "case_source_spearman_record": "M1_method/results/mria_lso_evaluation.json#/groups/misregistration/spearman",
+   "designated_case_spearman": {
+    "rho": 0.5880184355712788,
+    "n_rows": 24192,
+    "n_patients": 224,
+    "ci95": [
+     0.5599568823297589,
+     0.6131160815087043
+    ],
+    "valid_draws": 10000,
+    "ranks_recomputed": true
+   }
+  },
+  "motion": {
+   "n_patients": 224,
+   "n_cases": 32256,
+   "policies": {
+    "LSO": {
+     "gain": {
+      "mean": 0.0006083398047450676,
+      "ci95": [
+       -0.000801837594191254,
+       0.0019656518299430714
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.10556175595238095,
+      "ci95": [
+       0.09309818328373015,
+       0.11907862103174605
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.24572172619047622,
+      "ci95": [
+       0.22361653645833335,
+       0.26863296750992066
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.4295987887963663,
+      "ci95": [
+       0.3898800077349835,
+       0.4718941939772433
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 7926,
+      "n_harmful_actions": 3405,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": null,
+      "ci95": null,
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 0,
+      "n_harmful_actions": 0,
+      "valid_draws": 0,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "undefined_no_actions"
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "mean": -0.010650206374408302,
+      "ci95": [
+       -0.01211792718003649,
+       -0.00920889511752363
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.5810081845238095,
+      "ci95": [
+       0.564639136904762,
+       0.5976252480158731
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.5810081845238095,
+      "ci95": [
+       0.564639136904762,
+       0.5976252480158731
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 32256,
+      "n_harmful_actions": 18741,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "mean": 0.015383007107363863,
+      "ci95": [
+       0.014138087148356352,
+       0.01673107517089715
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.6659536210317459,
+      "ci95": [
+       0.6445002480158731,
+       0.687903800843254
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 21481,
+      "n_harmful_actions": 0,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "unary": {
+     "gain": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": null,
+      "ci95": null,
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 0,
+      "n_harmful_actions": 0,
+      "valid_draws": 0,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "undefined_no_actions"
+     }
+    },
+    "relational": {
+     "gain": {
+      "mean": -0.0027261451396039366,
+      "ci95": [
+       -0.004263839227363621,
+       -0.0012282154479017987
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.12310887896825398,
+      "ci95": [
+       0.10184151785714286,
+       0.14533807663690476
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.22504340277777776,
+      "ci95": [
+       0.19568452380952378,
+       0.2556733630952381
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.5470450475272077,
+      "ci95": [
+       0.5015530907863147,
+       0.5889978720574545
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 7259,
+      "n_harmful_actions": 3971,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "combined": {
+     "gain": {
+      "mean": -0.0026250709329702746,
+      "ci95": [
+       -0.004148646507637197,
+       -0.0011401097129308617
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.11929563492063491,
+      "ci95": [
+       0.0984925285218254,
+       0.14124581473214284
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.21875,
+      "ci95": [
+       0.18973136780753969,
+       0.24894593253968256
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.5453514739229025,
+      "ci95": [
+       0.49940469517403363,
+       0.5876905543104247
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 7056,
+      "n_harmful_actions": 3848,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "input_only_selected_on_training": {
+     "gain": {
+      "mean": -0.0027261451396039366,
+      "ci95": [
+       -0.004263839227363621,
+       -0.0012282154479017987
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.12310887896825398,
+      "ci95": [
+       0.10184151785714286,
+       0.14533807663690476
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.22504340277777776,
+      "ci95": [
+       0.19568452380952378,
+       0.2556733630952381
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.5470450475272077,
+      "ci95": [
+       0.5015530907863147,
+       0.5889978720574545
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 7259,
+      "n_harmful_actions": 3971,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    }
+   },
+   "LSO_minus_relational": {
+    "gain": {
+     "mean": 0.0033344849443490043,
+     "ci95": [
+      0.002076827266234128,
+      0.004585657826044684
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    },
+    "harm_rate": {
+     "mean": -0.017547123015873013,
+     "ci95": [
+      -0.043309771825396824,
+      0.0071622333829365
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    }
+   },
+   "LSO_minus_input_only_selected_on_training": {
+    "gain": {
+     "mean": 0.0033344849443490043,
+     "ci95": [
+      0.002076827266234128,
+      0.004585657826044684
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    },
+    "harm_rate": {
+     "mean": -0.017547123015873013,
+     "ci95": [
+      -0.043309771825396824,
+      0.0071622333829365
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    }
+   },
+   "designated_source_benefit_auroc": {
+    "n_patients": 224,
+    "n_rows": 32256,
+    "n_positive": 11739,
+    "n_negative": 20517,
+    "auc": 0.6690346974694271,
+    "ci95": [
+     0.6481706506430711,
+     0.6887135032375779
+    ],
+    "valid_draws": 10000
+   },
+   "case_source_spearman": {
+    "ci95": [
+     0.3058074173821269,
+     0.39475298618829524
+    ],
+    "n_patients": 224,
+    "n_rows": 96768,
+    "ranks_recomputed": true,
+    "rho": 0.3507045876900973,
+    "valid_draws": 10000
+   },
+   "case_source_spearman_record": "M1_method/results/mria_lso_evaluation.json#/groups/motion/spearman",
+   "designated_case_spearman": {
+    "rho": 0.35414208768172584,
+    "n_rows": 32256,
+    "n_patients": 224,
+    "ci95": [
+     0.31248088005305674,
+     0.3937598424210592
+    ],
+    "valid_draws": 10000,
+    "ranks_recomputed": true
+   }
+  },
+  "noise": {
+   "n_patients": 224,
+   "n_cases": 32256,
+   "policies": {
+    "LSO": {
+     "gain": {
+      "mean": -0.00039166583690600877,
+      "ci95": [
+       -0.001713419797105905,
+       0.0008484596031997569
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.09427703373015874,
+      "ci95": [
+       0.08289930555555555,
+       0.10714285714285714
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.18737599206349206,
+      "ci95": [
+       0.167223152281746,
+       0.2088921440972222
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.5031436135009928,
+      "ci95": [
+       0.45376106942845224,
+       0.5547040039961124
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 6044,
+      "n_harmful_actions": 3041,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": null,
+      "ci95": null,
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 0,
+      "n_harmful_actions": 0,
+      "valid_draws": 0,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "undefined_no_actions"
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "mean": -0.01787406780651531,
+      "ci95": [
+       -0.01904182813890398,
+       -0.016702744608008496
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.6515066964285714,
+      "ci95": [
+       0.6371210007440476,
+       0.6658303881448413
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.6515066964285714,
+      "ci95": [
+       0.6371210007440476,
+       0.6658303881448413
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 32256,
+      "n_harmful_actions": 21015,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "mean": 0.014837210063003894,
+      "ci95": [
+       0.013532561285729633,
+       0.016281123898316825
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.6542038690476192,
+      "ci95": [
+       0.6306718129960317,
+       0.6781374007936508
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 21102,
+      "n_harmful_actions": 0,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "unary": {
+     "gain": {
+      "mean": -0.004564203807884815,
+      "ci95": [
+       -0.005282936570409078,
+       -0.003870521621980041
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.08144221230158731,
+      "ci95": [
+       0.07065274677579364,
+       0.09226190476190475
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.09551711309523811,
+      "ci95": [
+       0.08314732142857142,
+       0.10779389880952381
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.8526452450503084,
+      "ci95": [
+       0.8168453661034306,
+       0.8864857922512894
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 3081,
+      "n_harmful_actions": 2627,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "relational": {
+     "gain": {
+      "mean": -0.0034325858426101914,
+      "ci95": [
+       -0.005032413706377012,
+       -0.0018620359358700108
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.1331845238095238,
+      "ci95": [
+       0.11303323412698414,
+       0.15466967385912697
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.21754092261904762,
+      "ci95": [
+       0.1901336185515873,
+       0.2466215587797619
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.6122274476271912,
+      "ci95": [
+       0.5693392551758782,
+       0.6521640873041535
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 7017,
+      "n_harmful_actions": 4296,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "combined": {
+     "gain": {
+      "mean": -0.005528778737586387,
+      "ci95": [
+       -0.0070574116375709435,
+       -0.004052061272275067
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.16669766865079366,
+      "ci95": [
+       0.14682539682539683,
+       0.1876860119047619
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.2549913194444445,
+      "ci95": [
+       0.22811259920634921,
+       0.28323490203373014
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.6537386018237082,
+      "ci95": [
+       0.6194512957904444,
+       0.6858044413510548
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 8225,
+      "n_harmful_actions": 5377,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "input_only_selected_on_training": {
+     "gain": {
+      "mean": -0.0034325858426101914,
+      "ci95": [
+       -0.005032413706377012,
+       -0.0018620359358700108
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_rate": {
+      "mean": 0.1331845238095238,
+      "ci95": [
+       0.11303323412698414,
+       0.15466967385912697
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "deletion_rate": {
+      "mean": 0.21754092261904762,
+      "ci95": [
+       0.1901336185515873,
+       0.2466215587797619
+      ],
+      "n_patients": 224,
+      "n_rows": 32256
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.6122274476271912,
+      "ci95": [
+       0.5693392551758782,
+       0.6521640873041535
+      ],
+      "n_patients": 224,
+      "n_rows": 32256,
+      "n_acted": 7017,
+      "n_harmful_actions": 4296,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    }
+   },
+   "LSO_minus_relational": {
+    "gain": {
+     "mean": 0.0030409200057041827,
+     "ci95": [
+      0.0018622769345604398,
+      0.004240289829073403
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    },
+    "harm_rate": {
+     "mean": -0.03890749007936508,
+     "ci95": [
+      -0.062841796875,
+      -0.01584201388888889
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    }
+   },
+   "LSO_minus_input_only_selected_on_training": {
+    "gain": {
+     "mean": 0.0030409200057041827,
+     "ci95": [
+      0.0018622769345604398,
+      0.004240289829073403
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    },
+    "harm_rate": {
+     "mean": -0.03890749007936508,
+     "ci95": [
+      -0.062841796875,
+      -0.01584201388888889
+     ],
+     "n_patients": 224,
+     "n_rows": 32256
+    }
+   },
+   "designated_source_benefit_auroc": {
+    "n_patients": 224,
+    "n_rows": 32256,
+    "n_positive": 9468,
+    "n_negative": 22788,
+    "auc": 0.6477917097614877,
+    "ci95": [
+     0.6241727156879333,
+     0.6710069569767042
+    ],
+    "valid_draws": 10000
+   },
+   "case_source_spearman": {
+    "ci95": [
+     0.2805716620991902,
+     0.37048604862689255
+    ],
+    "n_patients": 224,
+    "n_rows": 96768,
+    "ranks_recomputed": true,
+    "rho": 0.3257703332766744,
+    "valid_draws": 10000
+   },
+   "case_source_spearman_record": "M1_method/results/mria_lso_evaluation.json#/groups/noise/spearman",
+   "designated_case_spearman": {
+    "rho": 0.31734118717915977,
+    "n_rows": 32256,
+    "n_patients": 224,
+    "ci95": [
+     0.26984685074707543,
+     0.36316682426669133
+    ],
+    "valid_draws": 10000,
+    "ranks_recomputed": true
+   }
+  },
+  "regional_dropout": {
+   "n_patients": 224,
+   "n_cases": 8064,
+   "policies": {
+    "LSO": {
+     "gain": {
+      "mean": 0.03628389880834235,
+      "ci95": [
+       0.033655466107465684,
+       0.03889975795359153
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_rate": {
+      "mean": 0.09312996031746032,
+      "ci95": [
+       0.08221726190476188,
+       0.10466269841269839
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "deletion_rate": {
+      "mean": 0.581845238095238,
+      "ci95": [
+       0.5596478174603174,
+       0.6046626984126985
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.1600596760443308,
+      "ci95": [
+       0.1419952604085731,
+       0.1784308342690611
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "n_acted": 4692,
+      "n_harmful_actions": 751,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "deletion_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_conditional_on_acting": {
+      "mean": null,
+      "ci95": null,
+      "n_patients": 224,
+      "n_rows": 8064,
+      "n_acted": 0,
+      "n_harmful_actions": 0,
+      "valid_draws": 0,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "undefined_no_actions"
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "mean": 0.03616727780957098,
+      "ci95": [
+       0.033443046126379834,
+       0.03893033682086024
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_rate": {
+      "mean": 0.29749503968253965,
+      "ci95": [
+       0.28224206349206354,
+       0.31349206349206343
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "deletion_rate": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.29749503968253965,
+      "ci95": [
+       0.28224206349206354,
+       0.31349206349206343
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "n_acted": 8064,
+      "n_harmful_actions": 2399,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "mean": 0.050412495483488175,
+      "ci95": [
+       0.04809031942391648,
+       0.05273218028470226
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "deletion_rate": {
+      "mean": 0.8607390873015872,
+      "ci95": [
+       0.8483382936507936,
+       0.8728918650793648
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "n_acted": 6941,
+      "n_harmful_actions": 0,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "unary": {
+     "gain": {
+      "mean": 0.012998699698646957,
+      "ci95": [
+       0.011292963298307302,
+       0.014661999123045326
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_rate": {
+      "mean": 0.07713293650793651,
+      "ci95": [
+       0.06857638888888888,
+       0.08569258432539677
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "deletion_rate": {
+      "mean": 0.25,
+      "ci95": [
+       0.25,
+       0.25
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.30853174603174605,
+      "ci95": [
+       0.2743055555555555,
+       0.34277033730158707
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "n_acted": 2016,
+      "n_harmful_actions": 622,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "relational": {
+     "gain": {
+      "mean": 0.01364604120637083,
+      "ci95": [
+       0.011642167471953607,
+       0.015648685071372077
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_rate": {
+      "mean": 0.12872023809523808,
+      "ci95": [
+       0.11085999503968252,
+       0.14794146825396823
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "deletion_rate": {
+      "mean": 0.36656746031746035,
+      "ci95": [
+       0.33457341269841273,
+       0.399680679563492
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.3511502029769959,
+      "ci95": [
+       0.3204982968176336,
+       0.38165127413037236
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "n_acted": 2956,
+      "n_harmful_actions": 1038,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "combined": {
+     "gain": {
+      "mean": 0.014672585323051279,
+      "ci95": [
+       0.012659948480170827,
+       0.016692138112140917
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_rate": {
+      "mean": 0.13355654761904762,
+      "ci95": [
+       0.11594742063492063,
+       0.15252976190476192
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "deletion_rate": {
+      "mean": 0.3826884920634921,
+      "ci95": [
+       0.35218253968253965,
+       0.4144345238095238
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.34899546338302007,
+      "ci95": [
+       0.31895850647560925,
+       0.3788492136122195
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "n_acted": 3086,
+      "n_harmful_actions": 1077,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "input_only_selected_on_training": {
+     "gain": {
+      "mean": 0.01364604120637083,
+      "ci95": [
+       0.011642167471953607,
+       0.015648685071372077
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_rate": {
+      "mean": 0.12872023809523808,
+      "ci95": [
+       0.11085999503968252,
+       0.14794146825396823
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "deletion_rate": {
+      "mean": 0.36656746031746035,
+      "ci95": [
+       0.33457341269841273,
+       0.399680679563492
+      ],
+      "n_patients": 224,
+      "n_rows": 8064
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.3511502029769959,
+      "ci95": [
+       0.3204982968176336,
+       0.38165127413037236
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "n_acted": 2956,
+      "n_harmful_actions": 1038,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    }
+   },
+   "LSO_minus_relational": {
+    "gain": {
+     "mean": 0.022637857601971522,
+     "ci95": [
+      0.02052703464510222,
+      0.0248168387947858
+     ],
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "harm_rate": {
+     "mean": -0.035590277777777776,
+     "ci95": [
+      -0.0546875,
+      -0.016617063492063495
+     ],
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "LSO_minus_input_only_selected_on_training": {
+    "gain": {
+     "mean": 0.022637857601971522,
+     "ci95": [
+      0.02052703464510222,
+      0.0248168387947858
+     ],
+     "n_patients": 224,
+     "n_rows": 8064
+    },
+    "harm_rate": {
+     "mean": -0.035590277777777776,
+     "ci95": [
+      -0.0546875,
+      -0.016617063492063495
+     ],
+     "n_patients": 224,
+     "n_rows": 8064
+    }
+   },
+   "designated_source_benefit_auroc": {
+    "n_patients": 224,
+    "n_rows": 8064,
+    "n_positive": 5395,
+    "n_negative": 2669,
+    "auc": 0.8288551039619758,
+    "ci95": [
+     0.8132695342480251,
+     0.8440516285650099
+    ],
+    "valid_draws": 10000
+   },
+   "case_source_spearman": {
+    "ci95": [
+     0.5350671348613356,
+     0.596140447741291
+    ],
+    "n_patients": 224,
+    "n_rows": 24192,
+    "ranks_recomputed": true,
+    "rho": 0.5660886385928198,
+    "valid_draws": 10000
+   },
+   "case_source_spearman_record": "M1_method/results/mria_lso_evaluation.json#/groups/regional_dropout/spearman",
+   "designated_case_spearman": {
+    "rho": 0.7014361796052848,
+    "n_rows": 8064,
+    "n_patients": 224,
+    "ci95": [
+     0.6774245225816903,
+     0.7235285566524258
+    ],
+    "valid_draws": 10000,
+    "ranks_recomputed": true
+   }
+  },
+  "subject_swap": {
+   "n_patients": 224,
+   "n_cases": 24192,
+   "policies": {
+    "LSO": {
+     "gain": {
+      "mean": 0.0682432376489354,
+      "ci95": [
+       0.06367757623698561,
+       0.07280373455386863
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.037533068783068786,
+      "ci95": [
+       0.031332671957671955,
+       0.04406415343915344
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.8648313492063492,
+      "ci95": [
+       0.8386233052248677,
+       0.8896329365079365
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.04339929261064908,
+      "ci95": [
+       0.035538137867005555,
+       0.051913156765219085
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 20922,
+      "n_harmful_actions": 908,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "keep_all": {
+     "gain": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": null,
+      "ci95": null,
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 0,
+      "n_harmful_actions": 0,
+      "valid_draws": 0,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "undefined_no_actions"
+     }
+    },
+    "label_informed": {
+     "gain": {
+      "mean": 0.07064666458139564,
+      "ci95": [
+       0.06634686879595442,
+       0.07495958520857074
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.0696924603174603,
+      "ci95": [
+       0.056050553902116405,
+       0.0844080687830688
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.0696924603174603,
+      "ci95": [
+       0.056050553902116405,
+       0.0844080687830688
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 24192,
+      "n_harmful_actions": 1686,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "single_deletion_oracle": {
+     "gain": {
+      "mean": 0.07270580640018462,
+      "ci95": [
+       0.06872045702883849,
+       0.07677250089598597
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.9402695105820105,
+      "ci95": [
+       0.9284060846560847,
+       0.9515128968253966
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 22747,
+      "n_harmful_actions": 0,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "unary": {
+     "gain": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": null,
+      "ci95": null,
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 0,
+      "n_harmful_actions": 0,
+      "valid_draws": 0,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "undefined_no_actions"
+     }
+    },
+    "relational": {
+     "gain": {
+      "mean": 0.06182762714762787,
+      "ci95": [
+       0.05715883772448424,
+       0.06656694718682662
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.06423611111111112,
+      "ci95": [
+       0.051587301587301584,
+       0.07795965608465608
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.8663194444444444,
+      "ci95": [
+       0.8399884259259258,
+       0.8911210317460316
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.07414829659318638,
+      "ci95": [
+       0.059437705040764476,
+       0.08994142525710017
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 20958,
+      "n_harmful_actions": 1554,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "combined": {
+     "gain": {
+      "mean": 0.061509976987011536,
+      "ci95": [
+       0.056823542160603015,
+       0.06625012504042115
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.06336805555555555,
+      "ci95": [
+       0.05084325396825397,
+       0.0769272900132275
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.8604497354497355,
+      "ci95": [
+       0.8334966104497354,
+       0.8857897238756612
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.07364527286702537,
+      "ci95": [
+       0.05902236778366266,
+       0.08936531597739114
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 20816,
+      "n_harmful_actions": 1533,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    },
+    "input_only_selected_on_training": {
+     "gain": {
+      "mean": 0.06182762714762787,
+      "ci95": [
+       0.05715883772448424,
+       0.06656694718682662
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_rate": {
+      "mean": 0.06423611111111112,
+      "ci95": [
+       0.051587301587301584,
+       0.07795965608465608
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "deletion_rate": {
+      "mean": 0.8663194444444444,
+      "ci95": [
+       0.8399884259259258,
+       0.8911210317460316
+      ],
+      "n_patients": 224,
+      "n_rows": 24192
+     },
+     "harm_conditional_on_acting": {
+      "mean": 0.07414829659318638,
+      "ci95": [
+       0.059437705040764476,
+       0.08994142525710017
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "n_acted": 20958,
+      "n_harmful_actions": 1554,
+      "valid_draws": 10000,
+      "estimand": "ratio of patient-macro harmful-action fraction to patient-macro action fraction",
+      "status": "defined"
+     }
+    }
+   },
+   "LSO_minus_relational": {
+    "gain": {
+     "mean": 0.006415610501307541,
+     "ci95": [
+      0.00471662064167762,
+      0.008228311896201098
+     ],
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "harm_rate": {
+     "mean": -0.026703042328042326,
+     "ci95": [
+      -0.03678902116402116,
+      -0.017401413690476205
+     ],
+     "n_patients": 224,
+     "n_rows": 24192
+    }
+   },
+   "LSO_minus_input_only_selected_on_training": {
+    "gain": {
+     "mean": 0.006415610501307541,
+     "ci95": [
+      0.00471662064167762,
+      0.008228311896201098
+     ],
+     "n_patients": 224,
+     "n_rows": 24192
+    },
+    "harm_rate": {
+     "mean": -0.026703042328042326,
+     "ci95": [
+      -0.03678902116402116,
+      -0.017401413690476205
+     ],
+     "n_patients": 224,
+     "n_rows": 24192
+    }
+   },
+   "designated_source_benefit_auroc": {
+    "n_patients": 224,
+    "n_rows": 24192,
+    "n_positive": 22124,
+    "n_negative": 2068,
+    "auc": 0.8353324911777368,
+    "ci95": [
+     0.8112585261171029,
+     0.8565861808768045
+    ],
+    "valid_draws": 10000
+   },
+   "case_source_spearman": {
+    "ci95": [
+     0.7554533299131326,
+     0.7776044334902483
+    ],
+    "n_patients": 224,
+    "n_rows": 72576,
+    "ranks_recomputed": true,
+    "rho": 0.7669046122433113,
+    "valid_draws": 10000
+   },
+   "case_source_spearman_record": "M1_method/results/mria_lso_evaluation.json#/groups/subject_swap/spearman",
+   "designated_case_spearman": {
+    "rho": 0.6903328316135297,
+    "n_rows": 24192,
+    "n_patients": 224,
+    "ci95": [
+     0.6593597809971828,
+     0.7165956743038736
+    ],
+    "valid_draws": 10000,
+    "ranks_recomputed": true
+   }
+  }
+ },
+ "best_input_only_by_observed_oof_gain": "relational",
+ "best_input_only_note": "Descriptive winner among three held-out mean gains; paired CI holds this selected policy fixed and does not remove winner-selection optimism. The training-selected input-only portfolio is additionally reported.",
+ "actions_sha256": "8ff1a5aa85585580ab979e8a6c8b725a245f51aade48a900ca56a4f7d8136d93",
+ "elapsed_seconds": 229.66737008094788
+}

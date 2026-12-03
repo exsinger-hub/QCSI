@@ -1,0 +1,1040 @@
+{
+ "bootstrap": {
+  "draws": 10000,
+  "ranks_recomputed": true,
+  "seed": 2027,
+  "unit": "patient"
+ },
+ "elapsed_seconds": 1092.8214479563758,
+ "eta_seconds": 0.0,
+ "groups": {
+  "bias": {
+   "psnr_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.1139798407393712,
+       0.18195272760394834
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.14786907201418095,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.08081109515616283,
+       -0.023985617606171343
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.05244927690119025,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.12909347032915602,
+       0.18566647255221913
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.15706330448583872,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       -0.11418315063678927,
+       -0.0445728552388548
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.07946967426464108,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.04774042424502533,
+       0.01479078819868353
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.01614155660216359,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       -0.05506941241005853,
+       0.005174869534375307
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.02551385316199079,
+      "valid_draws": 10000
+     }
+    }
+   },
+   "ssim_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.17846329706440053,
+       0.2597939232995652
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.218818553290404,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.2584438184782907,
+       -0.19809884068053843
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.2288561817972678,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.27678683430130435,
+       0.34295678589424194
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.30997089226532454,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       -0.050742984167634515,
+       0.02641974122846155
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.012422952061484607,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.021254701513314093,
+       0.04801169835342314
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.014172036751558892,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       -0.04345430440715884,
+       0.0286563763736569
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.007931781812021617,
+      "valid_draws": 10000
+     }
+    }
+   }
+  },
+  "misregistration": {
+   "psnr_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.0616883690011919,
+       0.12796879145631507
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.09534678457373817,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.038092812288480195,
+       0.10314564737617812
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.0708602937089327,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.011684749771356672,
+       0.05538669956006863
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.03375113612522424,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       -0.2524063683004022,
+       -0.18253745130977198
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": -0.2182862562401362,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.28864703293463556,
+       -0.2187374303244442
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": -0.25485921982376536,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.04364909551040015,
+       0.09617265437709774
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.06958063360681287,
+      "valid_draws": 10000
+     }
+    }
+   },
+   "ssim_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.24792889734022555,
+       0.315981097533812
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.2823401785821264,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.16251202971109527,
+       0.2419888140465681
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.2021737357117583,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.12650442125253947,
+       0.1766924185923639
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.15140231880738902,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       0.10151145285138762,
+       0.1805733195836738
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.1405983859786736,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.10731806428515889,
+       -0.02368796641739986
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": -0.06627415122292037,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.2594263026183508,
+       0.3196866937180538
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.2901322565626775,
+      "valid_draws": 10000
+     }
+    }
+   }
+  },
+  "motion": {
+   "psnr_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       -0.04252085372528022,
+       0.05730320324863344
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.006887938983838265,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.07057162831955782,
+       0.012409588444103848
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.02876806725030231,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       -0.0013501517746008801,
+       0.05689521654614208
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.02798579779339259,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       0.055913060005430074,
+       0.12440751479170727
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.0907825372266095,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.035959488723718555,
+       0.09767559644263106
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.06710361324324049,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       -0.048900241846233046,
+       0.0061814782815393515
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.021441045191342992,
+      "valid_draws": 10000
+     }
+    }
+   },
+   "ssim_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       -0.03017702364746935,
+       0.06644995655784249
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.01728356401274747,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.10633001665348804,
+       -0.00017184829511781378
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.05434237068993026,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.03109148779939574,
+       0.08091500914166373
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.05611823042098372,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       -0.08045516609572803,
+       -0.0036065665265537484
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.0419873133675787,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.023674771238233187,
+       0.1202850378171057
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.0727894847846119,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       -0.12159574992674137,
+       -0.05377600885983563
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.08811384887529292,
+      "valid_draws": 10000
+     }
+    }
+   }
+  },
+  "noise": {
+   "psnr_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       -0.08707633130746176,
+       -0.02957483122068146
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.058104155124723215,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.1249685836743791,
+       -0.08160941277737874
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.10359997834214507,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.04635510302010105,
+       0.08843295763741578
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.0675486017675459,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       -0.05613787136876061,
+       0.0037201692657230037
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.026428378605310353,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.11497413508796157,
+       -0.051002043165270274
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.08298763474827708,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.03723870914624387,
+       0.10183630341849075
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.06932260017718465,
+      "valid_draws": 10000
+     }
+    }
+   },
+   "ssim_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.05696836934276274,
+       0.11790269323590563
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.08804964958113215,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.05548193642351844,
+       -0.00561315511980797
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.03030377698120877,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.052320757203413865,
+       0.09239732664646667
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.07247721171792856,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       -0.11213369790418207,
+       -0.032564667659030204
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.07215913894152971,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.47105751209409524,
+       -0.40128993097214
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": -0.43734672455137313,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.3507488770316753,
+       0.42595569988132626
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.38877674144591784,
+      "valid_draws": 10000
+     }
+    }
+   }
+  },
+  "overall": {
+   "psnr_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.3329464168532286,
+       0.37801125664325996
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": 0.3557225699221042,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.28187499728086035,
+       0.3312205356133727
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": 0.30671604900965416,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.028362052582257227,
+       0.058461342599506534
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": 0.04338211385045545,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       -0.2716111567334739,
+       -0.22998934096416637
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": -0.2512299027279426,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.26715061118064154,
+       -0.22174765948381517
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": -0.24504315770119023,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.006554516118519536,
+       0.03478521913294212
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": 0.02047545715185729,
+      "valid_draws": 10000
+     }
+    }
+   },
+   "ssim_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.46786635699333756,
+       0.5199270925107675
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": 0.49418560286032004,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.3994807263469472,
+       0.45837689269122533
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": 0.4290421123262763,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.10472869310820047,
+       0.13860059431300908
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": 0.12167455331990606,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       -0.21470671047446763,
+       -0.17404013349148512
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": -0.19442670078363825,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.27294749271842755,
+       -0.22334711186839037
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": -0.24848329529175933,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.08783338938880468,
+       0.12003088923464578
+      ],
+      "n_patients": 224,
+      "n_rows": 80640,
+      "ranks_recomputed": true,
+      "rho": 0.1036892390367687,
+      "valid_draws": 10000
+     }
+    }
+   }
+  },
+  "regional_dropout": {
+   "psnr_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.27281736365880266,
+       0.34855750442747024
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.31059691505148906,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.21084113507042143,
+       0.2919519770512885
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.2507317292140457,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.11065262622176253,
+       0.16984973143156773
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.14017596252874567,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       0.17682523079710694,
+       0.2526440042594564
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.21351401411382231,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.15903812056367686,
+       0.23910466005252065
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.1982476711161746,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.030235282023938447,
+       0.08944657254552998
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.0595613428089447,
+      "valid_draws": 10000
+     }
+    }
+   },
+   "ssim_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.38112834620834046,
+       0.4604933096754545
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.42114076209212575,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.17764549828633572,
+       0.25962131756590945
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.21808952103336116,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.257982594979104,
+       0.3262296827438267
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.29237805535932476,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       0.31421504431088404,
+       0.3866587220754393
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.3495616672122108,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.15929737578160968,
+       0.2387263925589474
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.19840926917137439,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.21674276022819217,
+       0.2800143151506555
+      ],
+      "n_patients": 224,
+      "n_rows": 8064,
+      "ranks_recomputed": true,
+      "rho": 0.24890284935542314,
+      "valid_draws": 10000
+     }
+    }
+   }
+  },
+  "subject_swap": {
+   "psnr_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.21139236946889128,
+       0.31402030389170904
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.2632492329825383,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.20653823468508395,
+       0.31601850311807295
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.2619490952582937,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       -0.017190074697745417,
+       0.024291298621603685
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.0036622355943949623,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       -0.13989233100558482,
+       -0.03702715483926042
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": -0.09007528130163509,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.13544516704651408,
+       -0.028481472305866472
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": -0.08406113888887562,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       -0.03565708242329305,
+       0.009406188763447027
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": -0.013144931029524711,
+      "valid_draws": 10000
+     }
+    }
+   },
+   "ssim_brain": {
+    "relational": {
+     "H": {
+      "ci95": [
+       0.28709839512774404,
+       0.3812636145951139
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.33511854969225774,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       0.27968530205825587,
+       0.39637417505657346
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.3394655390894172,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       0.044741471732656794,
+       0.08737233303702235
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": 0.06613637454294288,
+      "valid_draws": 10000
+     }
+    },
+    "unary": {
+     "H": {
+      "ci95": [
+       -0.14930053942148658,
+       -0.04245836712137256
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": -0.09689018415110778,
+      "valid_draws": 10000
+     },
+     "U": {
+      "ci95": [
+       -0.13289373246806865,
+       -0.010357422838075897
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": -0.0728134197260729,
+      "valid_draws": 10000
+     },
+     "V": {
+      "ci95": [
+       -0.09536964146799749,
+       -0.041088154871823414
+      ],
+      "n_patients": 224,
+      "n_rows": 24192,
+      "ranks_recomputed": true,
+      "rho": -0.06882662670592334,
+      "valid_draws": 10000
+     }
+    }
+   }
+  }
+ },
+ "pid": 653796,
+ "source_sha256": "1c954d12efdd2a60616f149649f191640f980b23056d8a1e29d835ae21cca4a0",
+ "statistics_done": 84,
+ "statistics_total": 84,
+ "status": "COMPLETE",
+ "utc": "2026-10-26T03:42:06.403230+00:00"
+}

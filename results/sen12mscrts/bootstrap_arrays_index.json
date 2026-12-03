@@ -1,0 +1,17 @@
+{
+ "auc_0": "/E5_harm_detection_and_benefit_prediction/optical_raw_scores/unary",
+ "auc_1": "/E5_harm_detection_and_benefit_prediction/optical_raw_scores/relational",
+ "auc_2": "/E5_harm_detection_and_benefit_prediction/optical_by_date/opt1/unary",
+ "auc_3": "/E5_harm_detection_and_benefit_prediction/optical_by_date/opt1/relational",
+ "auc_4": "/E5_harm_detection_and_benefit_prediction/optical_by_date/opt2/unary",
+ "auc_5": "/E5_harm_detection_and_benefit_prediction/optical_by_date/opt2/relational",
+ "auc_6": "/E5_harm_detection_and_benefit_prediction/optical_by_date/opt3/unary",
+ "auc_7": "/E5_harm_detection_and_benefit_prediction/optical_by_date/opt3/relational",
+ "auc_8": "/E5_harm_detection_and_benefit_prediction/SAR_relational_only",
+ "auc_9": "/E5_harm_detection_and_benefit_prediction/all_four_relational_only",
+ "auc_10": "/E5_harm_detection_and_benefit_prediction/useful_optical_negative_scores/unary",
+ "auc_11": "/E5_harm_detection_and_benefit_prediction/useful_optical_negative_scores/relational",
+ "auc_12": "/E5_harm_detection_and_benefit_prediction/benefit_prediction/models/unary",
+ "auc_13": "/E5_harm_detection_and_benefit_prediction/benefit_prediction/models/relational",
+ "auc_14": "/E5_harm_detection_and_benefit_prediction/benefit_prediction/models/combined"
+}

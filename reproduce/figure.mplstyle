@@ -1,0 +1,30 @@
+# Shared matplotlib style for our CVPR 2027 papers (palette: Teal / Sand / Coral)
+# Usage: plt.style.use(r"H:\yf\paper-ctl\template\house-style\paper-house.mplstyle")
+# Size figures to the final width: single column 3.25 in, full width 6.875 in. Never rely on LaTeX scaling to shrink text.
+font.family: serif
+font.serif: Times New Roman, Times, Nimbus Roman, DejaVu Serif
+font.size: 8
+axes.titlesize: 8.5
+axes.labelsize: 8
+xtick.labelsize: 7.5
+ytick.labelsize: 7.5
+legend.fontsize: 7.5
+axes.prop_cycle: cycler('color', ['1F8A85', 'D2604F', 'D9902B', '4A5A6B', '7FA98A', '9C6F9E'])
+axes.facecolor: F7FBFA
+axes.edgecolor: 9AA5B1
+axes.linewidth: 0.6
+axes.grid: True
+grid.color: E3E8EC
+grid.linewidth: 0.5
+axes.spines.top: False
+axes.spines.right: False
+lines.linewidth: 1.4
+lines.markersize: 4
+scatter.marker: o
+legend.frameon: False
+figure.dpi: 150
+savefig.dpi: 300
+savefig.bbox: tight
+savefig.pad_inches: 0.02
+pdf.fonttype: 42
+ps.fonttype: 42

@@ -1,0 +1,4426 @@
+[
+ {
+  "context": "Table S1 MRI-A Bias ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/mean",
+  "value": 0.00799181210397146,
+  "display": "0.008"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/ci95/0",
+  "value": 0.007382283189640405,
+  "display": "0.007"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/ci95/1",
+  "value": 0.008606091933257913,
+  "display": "0.009"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/V/mean",
+  "value": 0.02346318893608984,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/V/ci95/0",
+  "value": 0.022493473615510788,
+  "display": "0.022"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/V/ci95/1",
+  "value": 0.024413616394272655,
+  "display": "0.024"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/mean",
+  "value": -0.01547137683211838,
+  "display": "-0.015"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/ci95/0",
+  "value": -0.01644136344953793,
+  "display": "-0.016"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/ci95/1",
+  "value": -0.014457118956188593,
+  "display": "-0.014"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/mean",
+  "value": 0.0892440590106667,
+  "display": "0.089"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/ci95/0",
+  "value": 0.08636523254142048,
+  "display": "0.086"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/ci95/1",
+  "value": 0.09214017269405232,
+  "display": "0.092"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/V/mean",
+  "value": 0.02344023690196093,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/V/ci95/0",
+  "value": 0.022533966219772685,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/V/ci95/1",
+  "value": 0.02434540451200165,
+  "display": "0.024"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/mean",
+  "value": 0.06580382210870576,
+  "display": "0.066"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/ci95/0",
+  "value": 0.06258398676947122,
+  "display": "0.063"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/ci95/1",
+  "value": 0.06902648618584412,
+  "display": "0.069"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/mean",
+  "value": 0.026210339112082006,
+  "display": "0.026"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/ci95/0",
+  "value": 0.024784728734851758,
+  "display": "0.025"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/ci95/1",
+  "value": 0.027641591471855687,
+  "display": "0.028"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/V/mean",
+  "value": 0.02346318893608984,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/V/ci95/0",
+  "value": 0.022493473615510788,
+  "display": "0.022"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/V/ci95/1",
+  "value": 0.024413616394272655,
+  "display": "0.024"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/mean",
+  "value": 0.0027471501759921643,
+  "display": "0.003"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/ci95/0",
+  "value": 0.0008134453163918622,
+  "display": "0.001"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/ci95/1",
+  "value": 0.004757686852419351,
+  "display": "0.005"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/mean",
+  "value": 0.009865369276666829,
+  "display": "0.010"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/ci95/0",
+  "value": 0.009252317978896297,
+  "display": "0.009"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/ci95/1",
+  "value": 0.01050893066191626,
+  "display": "0.011"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/V/mean",
+  "value": 0.02346318893608984,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/V/ci95/0",
+  "value": 0.022493473615510788,
+  "display": "0.022"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/V/ci95/1",
+  "value": 0.024413616394272655,
+  "display": "0.024"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/mean",
+  "value": -0.013597819659423012,
+  "display": "-0.014"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/ci95/0",
+  "value": -0.014842391947248897,
+  "display": "-0.015"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/ci95/1",
+  "value": -0.01228102962107595,
+  "display": "-0.012"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/mean",
+  "value": 0.06536908687204508,
+  "display": "0.065"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/ci95/0",
+  "value": 0.06314973770634376,
+  "display": "0.063"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/ci95/1",
+  "value": 0.06760882899427706,
+  "display": "0.068"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/mean",
+  "value": 0.023449417715612493,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/ci95/0",
+  "value": 0.022527390834209966,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/ci95/1",
+  "value": 0.024367385373123565,
+  "display": "0.024"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/mean",
+  "value": 0.04191966915643259,
+  "display": "0.042"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/ci95/0",
+  "value": 0.039428500453181976,
+  "display": "0.039"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/ci95/1",
+  "value": 0.0444790456096301,
+  "display": "0.044"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_brain/H/mean",
+  "value": 0.059630466745660825,
+  "display": "0.060"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_brain/H/ci95/0",
+  "value": 0.05710750157363568,
+  "display": "0.057"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_brain/H/ci95/1",
+  "value": 0.06214316430087199,
+  "display": "0.062"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_brain/V/mean",
+  "value": 0.02346318893608984,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_brain/V/ci95/0",
+  "value": 0.022493473615510788,
+  "display": "0.022"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_brain/V/ci95/1",
+  "value": 0.024413616394272655,
+  "display": "0.024"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_brain/U/mean",
+  "value": 0.03616727780957098,
+  "display": "0.036"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_brain/U/ci95/0",
+  "value": 0.03348809699399352,
+  "display": "0.033"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_brain/U/ci95/1",
+  "value": 0.03889698000102698,
+  "display": "0.039"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_brain/H/mean",
+  "value": 0.09408690148335655,
+  "display": "0.094"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_brain/H/ci95/0",
+  "value": 0.09017610218658713,
+  "display": "0.090"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_brain/H/ci95/1",
+  "value": 0.09808633125761856,
+  "display": "0.098"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_brain/V/mean",
+  "value": 0.02344023690196093,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_brain/V/ci95/0",
+  "value": 0.022533966219772685,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_brain/V/ci95/1",
+  "value": 0.02434540451200165,
+  "display": "0.024"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_brain/U/mean",
+  "value": 0.07064666458139564,
+  "display": "0.071"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_brain/U/ci95/0",
+  "value": 0.0665215731334992,
+  "display": "0.067"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_brain/U/ci95/1",
+  "value": 0.07482864464577503,
+  "display": "0.075"
+ },
+ {
+  "context": "Table S1 MRI-A Bias psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/psnr_brain/H/mean",
+  "value": 0.14222152241685185,
+  "display": "0.14"
+ },
+ {
+  "context": "Table S1 MRI-A Bias psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/psnr_brain/H/ci95/0",
+  "value": 0.12906473845560254,
+  "display": "0.13"
+ },
+ {
+  "context": "Table S1 MRI-A Bias psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/psnr_brain/H/ci95/1",
+  "value": 0.15599318687615266,
+  "display": "0.16"
+ },
+ {
+  "context": "Table S1 MRI-A Bias psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/psnr_brain/V/mean",
+  "value": 0.3335617841863084,
+  "display": "0.33"
+ },
+ {
+  "context": "Table S1 MRI-A Bias psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/psnr_brain/V/ci95/0",
+  "value": 0.318535277414906,
+  "display": "0.32"
+ },
+ {
+  "context": "Table S1 MRI-A Bias psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/psnr_brain/V/ci95/1",
+  "value": 0.3483916346721619,
+  "display": "0.35"
+ },
+ {
+  "context": "Table S1 MRI-A Bias psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/psnr_brain/U/mean",
+  "value": -0.19134026176945657,
+  "display": "-0.19"
+ },
+ {
+  "context": "Table S1 MRI-A Bias psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/psnr_brain/U/ci95/0",
+  "value": -0.20942583527560912,
+  "display": "-0.21"
+ },
+ {
+  "context": "Table S1 MRI-A Bias psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/psnr_brain/U/ci95/1",
+  "value": -0.1733386118043335,
+  "display": "-0.17"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/psnr_brain/H/mean",
+  "value": 1.5316941788404161,
+  "display": "1.53"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/psnr_brain/H/ci95/0",
+  "value": 1.4605934621614562,
+  "display": "1.46"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/psnr_brain/H/ci95/1",
+  "value": 1.6033013707062582,
+  "display": "1.60"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/psnr_brain/V/mean",
+  "value": 0.331855094061113,
+  "display": "0.33"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/psnr_brain/V/ci95/0",
+  "value": 0.31822970683667295,
+  "display": "0.32"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/psnr_brain/V/ci95/1",
+  "value": 0.3455590694929215,
+  "display": "0.35"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/psnr_brain/U/mean",
+  "value": 1.199839084779303,
+  "display": "1.20"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/psnr_brain/U/ci95/0",
+  "value": 1.1269878531124298,
+  "display": "1.13"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/psnr_brain/U/ci95/1",
+  "value": 1.2730339586233257,
+  "display": "1.27"
+ },
+ {
+  "context": "Table S1 MRI-A Motion psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/psnr_brain/H/mean",
+  "value": 0.133651660254636,
+  "display": "0.13"
+ },
+ {
+  "context": "Table S1 MRI-A Motion psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/psnr_brain/H/ci95/0",
+  "value": 0.11495163864974332,
+  "display": "0.11"
+ },
+ {
+  "context": "Table S1 MRI-A Motion psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/psnr_brain/H/ci95/1",
+  "value": 0.15216282173290852,
+  "display": "0.15"
+ },
+ {
+  "context": "Table S1 MRI-A Motion psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/psnr_brain/V/mean",
+  "value": 0.3335617841863084,
+  "display": "0.33"
+ },
+ {
+  "context": "Table S1 MRI-A Motion psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/psnr_brain/V/ci95/0",
+  "value": 0.318535277414906,
+  "display": "0.32"
+ },
+ {
+  "context": "Table S1 MRI-A Motion psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/psnr_brain/V/ci95/1",
+  "value": 0.3483916346721619,
+  "display": "0.35"
+ },
+ {
+  "context": "Table S1 MRI-A Motion psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/psnr_brain/U/mean",
+  "value": -0.19991012393167237,
+  "display": "-0.20"
+ },
+ {
+  "context": "Table S1 MRI-A Motion psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/psnr_brain/U/ci95/0",
+  "value": -0.2214741471113505,
+  "display": "-0.22"
+ },
+ {
+  "context": "Table S1 MRI-A Motion psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/psnr_brain/U/ci95/1",
+  "value": -0.1777260897233589,
+  "display": "-0.18"
+ },
+ {
+  "context": "Table S1 MRI-A Noise psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/psnr_brain/H/mean",
+  "value": 0.037502304218198716,
+  "display": "0.04"
+ },
+ {
+  "context": "Table S1 MRI-A Noise psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/psnr_brain/H/ci95/0",
+  "value": 0.026942478814994945,
+  "display": "0.03"
+ },
+ {
+  "context": "Table S1 MRI-A Noise psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/psnr_brain/H/ci95/1",
+  "value": 0.048551446349588766,
+  "display": "0.05"
+ },
+ {
+  "context": "Table S1 MRI-A Noise psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/psnr_brain/V/mean",
+  "value": 0.3335617841863084,
+  "display": "0.33"
+ },
+ {
+  "context": "Table S1 MRI-A Noise psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/psnr_brain/V/ci95/0",
+  "value": 0.318535277414906,
+  "display": "0.32"
+ },
+ {
+  "context": "Table S1 MRI-A Noise psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/psnr_brain/V/ci95/1",
+  "value": 0.3483916346721619,
+  "display": "0.35"
+ },
+ {
+  "context": "Table S1 MRI-A Noise psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/psnr_brain/U/mean",
+  "value": -0.2960594799681097,
+  "display": "-0.30"
+ },
+ {
+  "context": "Table S1 MRI-A Noise psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/psnr_brain/U/ci95/0",
+  "value": -0.31433468060975855,
+  "display": "-0.31"
+ },
+ {
+  "context": "Table S1 MRI-A Noise psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/psnr_brain/U/ci95/1",
+  "value": -0.2771157033064961,
+  "display": "-0.28"
+ },
+ {
+  "context": "Table S1 MRI-A All psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/psnr_brain/H/mean",
+  "value": 1.2837660986358108,
+  "display": "1.28"
+ },
+ {
+  "context": "Table S1 MRI-A All psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/psnr_brain/H/ci95/0",
+  "value": 1.2204434783403908,
+  "display": "1.22"
+ },
+ {
+  "context": "Table S1 MRI-A All psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/psnr_brain/H/ci95/1",
+  "value": 1.3479562467346695,
+  "display": "1.35"
+ },
+ {
+  "context": "Table S1 MRI-A All psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/psnr_brain/V/mean",
+  "value": 0.33253777011119123,
+  "display": "0.33"
+ },
+ {
+  "context": "Table S1 MRI-A All psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/psnr_brain/V/ci95/0",
+  "value": 0.3184871957059938,
+  "display": "0.32"
+ },
+ {
+  "context": "Table S1 MRI-A All psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/psnr_brain/V/ci95/1",
+  "value": 0.34657093054381405,
+  "display": "0.35"
+ },
+ {
+  "context": "Table S1 MRI-A All psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/psnr_brain/U/mean",
+  "value": 0.95122832852462,
+  "display": "0.95"
+ },
+ {
+  "context": "Table S1 MRI-A All psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/psnr_brain/U/ci95/0",
+  "value": 0.8860193109833243,
+  "display": "0.89"
+ },
+ {
+  "context": "Table S1 MRI-A All psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/psnr_brain/U/ci95/1",
+  "value": 1.0176655316695786,
+  "display": "1.02"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/psnr_brain/H/mean",
+  "value": 2.8473238609852864,
+  "display": "2.85"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/psnr_brain/H/ci95/0",
+  "value": 2.709841955540755,
+  "display": "2.71"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/psnr_brain/H/ci95/1",
+  "value": 2.98866781089003,
+  "display": "2.99"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/psnr_brain/V/mean",
+  "value": 0.3335617841863084,
+  "display": "0.33"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/psnr_brain/V/ci95/0",
+  "value": 0.318535277414906,
+  "display": "0.32"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/psnr_brain/V/ci95/1",
+  "value": 0.3483916346721619,
+  "display": "0.35"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/psnr_brain/U/mean",
+  "value": 2.5137620767989772,
+  "display": "2.51"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/psnr_brain/U/ci95/0",
+  "value": 2.377771047290159,
+  "display": "2.38"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/psnr_brain/U/ci95/1",
+  "value": 2.654553426321752,
+  "display": "2.65"
+ },
+ {
+  "context": "Table S1 MRI-A Swap psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/psnr_brain/H/mean",
+  "value": 1.6939597006539633,
+  "display": "1.69"
+ },
+ {
+  "context": "Table S1 MRI-A Swap psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/psnr_brain/H/ci95/0",
+  "value": 1.5751412863324903,
+  "display": "1.58"
+ },
+ {
+  "context": "Table S1 MRI-A Swap psnr_brain H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/psnr_brain/H/ci95/1",
+  "value": 1.8215527634222208,
+  "display": "1.82"
+ },
+ {
+  "context": "Table S1 MRI-A Swap psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/psnr_brain/V/mean",
+  "value": 0.331855094061113,
+  "display": "0.33"
+ },
+ {
+  "context": "Table S1 MRI-A Swap psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/psnr_brain/V/ci95/0",
+  "value": 0.31822970683667295,
+  "display": "0.32"
+ },
+ {
+  "context": "Table S1 MRI-A Swap psnr_brain V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/psnr_brain/V/ci95/1",
+  "value": 0.3455590694929215,
+  "display": "0.35"
+ },
+ {
+  "context": "Table S1 MRI-A Swap psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/psnr_brain/U/mean",
+  "value": 1.3621046065928506,
+  "display": "1.36"
+ },
+ {
+  "context": "Table S1 MRI-A Swap psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/psnr_brain/U/ci95/0",
+  "value": 1.2384964419092739,
+  "display": "1.24"
+ },
+ {
+  "context": "Table S1 MRI-A Swap psnr_brain U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/psnr_brain/U/ci95/1",
+  "value": 1.4914387246293843,
+  "display": "1.49"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_whole/H/mean",
+  "value": 0.001816825593963198,
+  "display": "0.002"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_whole/H/ci95/0",
+  "value": 0.001585316044352105,
+  "display": "0.002"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_whole/H/ci95/1",
+  "value": 0.002059767671947053,
+  "display": "0.002"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_whole/V/mean",
+  "value": 0.005613205668201525,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_whole/V/ci95/0",
+  "value": 0.005303916022138495,
+  "display": "0.005"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_whole/V/ci95/1",
+  "value": 0.005916876165058155,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_whole/U/mean",
+  "value": -0.003796380074238328,
+  "display": "-0.004"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_whole/U/ci95/0",
+  "value": -0.004160079738462448,
+  "display": "-0.004"
+ },
+ {
+  "context": "Table S1 MRI-A Bias ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/bias/metrics/ssim_whole/U/ci95/1",
+  "value": -0.0034322188414692666,
+  "display": "-0.003"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_whole/H/mean",
+  "value": 0.028088974874796686,
+  "display": "0.028"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_whole/H/ci95/0",
+  "value": 0.0271432003068253,
+  "display": "0.027"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_whole/H/ci95/1",
+  "value": 0.029044445410399276,
+  "display": "0.029"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_whole/V/mean",
+  "value": 0.005969673811436883,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_whole/V/ci95/0",
+  "value": 0.005689835701719617,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_whole/V/ci95/1",
+  "value": 0.00624904266448058,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_whole/U/mean",
+  "value": 0.022119301063359798,
+  "display": "0.022"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_whole/U/ci95/0",
+  "value": 0.021104180972966822,
+  "display": "0.021"
+ },
+ {
+  "context": "Table S1 MRI-A Misreg. ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/misregistration/metrics/ssim_whole/U/ci95/1",
+  "value": 0.023137022204424047,
+  "display": "0.023"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_whole/H/mean",
+  "value": 0.008304922312415603,
+  "display": "0.008"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_whole/H/ci95/0",
+  "value": 0.007445518984335546,
+  "display": "0.007"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_whole/H/ci95/1",
+  "value": 0.00914932514166809,
+  "display": "0.009"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_whole/V/mean",
+  "value": 0.005613205668201525,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_whole/V/ci95/0",
+  "value": 0.005303916022138495,
+  "display": "0.005"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_whole/V/ci95/1",
+  "value": 0.005916876165058155,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_whole/U/mean",
+  "value": 0.0026917166442140777,
+  "display": "0.003"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_whole/U/ci95/0",
+  "value": 0.0017065998083540992,
+  "display": "0.002"
+ },
+ {
+  "context": "Table S1 MRI-A Motion ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/motion/metrics/ssim_whole/U/ci95/1",
+  "value": 0.003685827869041837,
+  "display": "0.004"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_whole/H/mean",
+  "value": 0.0026846688046588993,
+  "display": "0.003"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_whole/H/ci95/0",
+  "value": 0.0022695911352658706,
+  "display": "0.002"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_whole/H/ci95/1",
+  "value": 0.003082467185825531,
+  "display": "0.003"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_whole/V/mean",
+  "value": 0.005613205668201525,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_whole/V/ci95/0",
+  "value": 0.005303916022138495,
+  "display": "0.005"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_whole/V/ci95/1",
+  "value": 0.005916876165058155,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_whole/U/mean",
+  "value": -0.0029285368635426257,
+  "display": "-0.003"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_whole/U/ci95/0",
+  "value": -0.003438270122149562,
+  "display": "-0.003"
+ },
+ {
+  "context": "Table S1 MRI-A Noise ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/noise/metrics/ssim_whole/U/ci95/1",
+  "value": -0.0024104324753564817,
+  "display": "-0.002"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_whole/H/mean",
+  "value": 0.020030974447393046,
+  "display": "0.020"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_whole/H/ci95/0",
+  "value": 0.0192420893110089,
+  "display": "0.019"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_whole/H/ci95/1",
+  "value": 0.02080607929629922,
+  "display": "0.021"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_whole/V/mean",
+  "value": 0.005827086554142741,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_whole/V/ci95/0",
+  "value": 0.005536854072197789,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_whole/V/ci95/1",
+  "value": 0.006114015737010173,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_whole/U/mean",
+  "value": 0.014203887893250307,
+  "display": "0.014"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_whole/U/ci95/0",
+  "value": 0.013339842888614522,
+  "display": "0.013"
+ },
+ {
+  "context": "Table S1 MRI-A All ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_whole/U/ci95/1",
+  "value": 0.015064962361270987,
+  "display": "0.015"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_whole/H/mean",
+  "value": 0.014818986613892112,
+  "display": "0.015"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_whole/H/ci95/0",
+  "value": 0.014113486688256745,
+  "display": "0.014"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_whole/H/ci95/1",
+  "value": 0.015534282396503613,
+  "display": "0.016"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_whole/V/mean",
+  "value": 0.005613205668201525,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_whole/V/ci95/0",
+  "value": 0.005303916022138495,
+  "display": "0.005"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_whole/V/ci95/1",
+  "value": 0.005916876165058155,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_whole/U/mean",
+  "value": 0.009205780945690587,
+  "display": "0.009"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_whole/U/ci95/0",
+  "value": 0.008522133929393456,
+  "display": "0.009"
+ },
+ {
+  "context": "Table S1 MRI-A Dropout ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/regional_dropout/metrics/ssim_whole/U/ci95/1",
+  "value": 0.00989355470804642,
+  "display": "0.010"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_whole/H/mean",
+  "value": 0.0294724721748702,
+  "display": "0.029"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_whole/H/ci95/0",
+  "value": 0.02805168016492094,
+  "display": "0.028"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_whole H",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_whole/H/ci95/1",
+  "value": 0.030901151623144003,
+  "display": "0.031"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_whole/V/mean",
+  "value": 0.005969673811436883,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_whole/V/ci95/0",
+  "value": 0.005689835701719617,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_whole V",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_whole/V/ci95/1",
+  "value": 0.00624904266448058,
+  "display": "0.006"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_whole/U/mean",
+  "value": 0.023502798363433323,
+  "display": "0.024"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_whole/U/ci95/0",
+  "value": 0.02203204097825058,
+  "display": "0.022"
+ },
+ {
+  "context": "Table S1 MRI-A Swap ssim_whole U",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/subject_swap/metrics/ssim_whole/U/ci95/1",
+  "value": 0.024971873193769065,
+  "display": "0.025"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/H/auc",
+  "value": 0.8630504967375436,
+  "display": "0.863"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/H/ci95/0",
+  "value": 0.8523422026123882,
+  "display": "0.852"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/H/ci95/1",
+  "value": 0.8732936259347747,
+  "display": "0.873"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/minus_V/auc",
+  "value": 0.7024725545898283,
+  "display": "0.702"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/minus_V/ci95/0",
+  "value": 0.6946273581682928,
+  "display": "0.695"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/minus_V/ci95/1",
+  "value": 0.7101060002027936,
+  "display": "0.710"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/relational/auc",
+  "value": 0.7103795506237163,
+  "display": "0.710"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/relational/ci95/0",
+  "value": 0.6962268980341066,
+  "display": "0.696"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/relational/ci95/1",
+  "value": 0.7250989628778683,
+  "display": "0.725"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/unary/auc",
+  "value": 0.35139387004065575,
+  "display": "0.351"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/unary/ci95/0",
+  "value": 0.34068372932289426,
+  "display": "0.341"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/benefit_auc/unary/ci95/1",
+  "value": 0.3623163524998126,
+  "display": "0.362"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/repair_minus_any_single_deletion_oracle/mean",
+  "value": 0.013256703455687987,
+  "display": "0.013"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/repair_minus_any_single_deletion_oracle/ci95/0",
+  "value": 0.012311378661289138,
+  "display": "0.012"
+ },
+ {
+  "context": "Supplement repair/ranking figure",
+  "file": "policy/mria_decomposition_stratified.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/repair_minus_any_single_deletion_oracle/ci95/1",
+  "value": 0.0141418051230554,
+  "display": "0.014"
+ },
+ {
+  "context": "mria repeated pooled LSO family row",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/gain/mean",
+  "value": 0.022554762291047,
+  "display": "+22.6"
+ },
+ {
+  "context": "mria repeated pooled LSO family row",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/gain/ci95/0",
+  "value": 0.02087997168631553,
+  "display": "20.9"
+ },
+ {
+  "context": "mria repeated pooled LSO family row",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/gain/ci95/1",
+  "value": 0.02419773542329447,
+  "display": "24.2"
+ },
+ {
+  "context": "mria repeated pooled LSO family row",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/overall_harm/mean",
+  "value": 0.08094454887218042,
+  "display": "8.1"
+ },
+ {
+  "context": "mria repeated pooled LSO family row",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/overall_harm/ci95/0",
+  "value": 0.07189833307226393,
+  "display": "7.2"
+ },
+ {
+  "context": "mria repeated pooled LSO family row",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/overall_harm/ci95/1",
+  "value": 0.09118532007101075,
+  "display": "9.1"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/gain/mean",
+  "value": 0.017342012173417583,
+  "display": "17.3"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/gain/ci95/0",
+  "value": 0.0154777317580876,
+  "display": "15.5"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/gain/ci95/1",
+  "value": 0.01914681115179516,
+  "display": "19.1"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/overall_harm/mean",
+  "value": 0.1200331558061818,
+  "display": "12.0"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/overall_harm/ci95/0",
+  "value": 0.10424400845864636,
+  "display": "10.4"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/overall_harm/ci95/1",
+  "value": 0.13667648940058447,
+  "display": "13.7"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/gain/mean",
+  "value": 0.01683136078471598,
+  "display": "16.8"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/gain/ci95/0",
+  "value": 0.015004274569681182,
+  "display": "15.0"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/gain/ci95/1",
+  "value": 0.018584777127540683,
+  "display": "18.6"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/overall_harm/mean",
+  "value": 0.1201571637426898,
+  "display": "12.0"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/overall_harm/ci95/0",
+  "value": 0.105230361058897,
+  "display": "10.5"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/overall_harm/ci95/1",
+  "value": 0.13558717757936464,
+  "display": "13.6"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/gain/mean",
+  "value": 0.0023148641241686548,
+  "display": "2.3"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/gain/ci95/0",
+  "value": 0.0020833453350160465,
+  "display": "2.1"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/gain/ci95/1",
+  "value": 0.0025553626946926934,
+  "display": "2.6"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/overall_harm/mean",
+  "value": 0.024605785296574766,
+  "display": "2.5"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/overall_harm/ci95/0",
+  "value": 0.022341008771929825,
+  "display": "2.2"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/overall_harm/ci95/1",
+  "value": 0.02689683192355891,
+  "display": "2.7"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/gain/mean",
+  "value": 0.013329652647230794,
+  "display": "13.3"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/gain/ci95/0",
+  "value": 0.011669088679078635,
+  "display": "11.7"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/gain/ci95/1",
+  "value": 0.015054738308207314,
+  "display": "15.1"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/overall_harm/mean",
+  "value": 0.43999973893065747,
+  "display": "44.0"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/overall_harm/ci95/0",
+  "value": 0.42977185803049023,
+  "display": "43.0"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/overall_harm/ci95/1",
+  "value": 0.45023365705931245,
+  "display": "45.0"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/gain/mean",
+  "value": 0.034217568445584885,
+  "display": "34.2"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/gain/ci95/0",
+  "value": 0.03280027872161514,
+  "display": "32.8"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/gain/ci95/1",
+  "value": 0.03564914591601351,
+  "display": "35.6"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/overall_harm/mean",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/overall_harm/ci95/0",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "mria supplemental policy intervals",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/overall_harm/ci95/1",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "mria all-candidate sign figure",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/all/midpoint_median/agreement/mean",
+  "value": 0.7920843776106933,
+  "display": "79.2"
+ },
+ {
+  "context": "mria all-candidate sign figure",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/all/midpoint_median/agreement/ci95/0",
+  "value": 0.7824943761313007,
+  "display": "78.2"
+ },
+ {
+  "context": "mria all-candidate sign figure",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/all/midpoint_median/agreement/ci95/1",
+  "value": 0.8010434615183794,
+  "display": "80.1"
+ },
+ {
+  "context": "codebrain repeated pooled LSO family row",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/gain/mean",
+  "value": 0.00489391974754152,
+  "display": "+4.9"
+ },
+ {
+  "context": "codebrain repeated pooled LSO family row",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/gain/ci95/0",
+  "value": 0.003919292333587563,
+  "display": "3.9"
+ },
+ {
+  "context": "codebrain repeated pooled LSO family row",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/gain/ci95/1",
+  "value": 0.0058455667749844975,
+  "display": "5.8"
+ },
+ {
+  "context": "codebrain repeated pooled LSO family row",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/overall_harm/mean",
+  "value": 0.06117466517857143,
+  "display": "6.1"
+ },
+ {
+  "context": "codebrain repeated pooled LSO family row",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/overall_harm/ci95/0",
+  "value": 0.05161830357142857,
+  "display": "5.2"
+ },
+ {
+  "context": "codebrain repeated pooled LSO family row",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/overall_harm/ci95/1",
+  "value": 0.07156982421874998,
+  "display": "7.2"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/gain/mean",
+  "value": -0.00038730802662538863,
+  "display": "-0.4"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/gain/ci95/0",
+  "value": -0.001021812671775464,
+  "display": "-1.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/gain/ci95/1",
+  "value": 0.000212891430808942,
+  "display": "0.2"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/overall_harm/mean",
+  "value": 0.07826450892857142,
+  "display": "7.8"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/overall_harm/ci95/0",
+  "value": 0.06326729910714286,
+  "display": "6.3"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/overall_harm/ci95/1",
+  "value": 0.09479631696428571,
+  "display": "9.5"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/gain/mean",
+  "value": 3.265681985414157e-06,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/gain/ci95/0",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/gain/ci95/1",
+  "value": 9.797045956242471e-06,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/overall_harm/mean",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/overall_harm/ci95/0",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/overall_harm/ci95/1",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/gain/mean",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/gain/ci95/0",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/gain/ci95/1",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/overall_harm/mean",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/overall_harm/ci95/0",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/overall_harm/ci95/1",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/gain/mean",
+  "value": -0.008781037694942529,
+  "display": "-8.8"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/gain/ci95/0",
+  "value": -0.011195172638312108,
+  "display": "-11.2"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/gain/ci95/1",
+  "value": -0.006385331262002842,
+  "display": "-6.4"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/overall_harm/mean",
+  "value": 0.55419921875,
+  "display": "55.4"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/overall_harm/ci95/0",
+  "value": 0.53125,
+  "display": "53.1"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/overall_harm/ci95/1",
+  "value": 0.57666015625,
+  "display": "57.7"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/gain/mean",
+  "value": 0.014639215120087376,
+  "display": "14.6"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/gain/ci95/0",
+  "value": 0.013715899771476255,
+  "display": "13.7"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/gain/ci95/1",
+  "value": 0.015594961374512524,
+  "display": "15.6"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/overall_harm/mean",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/overall_harm/ci95/0",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain supplemental policy intervals",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/overall_harm/ci95/1",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "codebrain all-candidate sign figure",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/all/midpoint_median/agreement/mean",
+  "value": 0.80712890625,
+  "display": "80.7"
+ },
+ {
+  "context": "codebrain all-candidate sign figure",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/all/midpoint_median/agreement/ci95/0",
+  "value": 0.7939447312127975,
+  "display": "79.4"
+ },
+ {
+  "context": "codebrain all-candidate sign figure",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/all/midpoint_median/agreement/ci95/1",
+  "value": 0.8196620396205357,
+  "display": "82.0"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/deletion_rate/mean",
+  "value": 0.44106359649122623,
+  "display": "44.1"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/conditional_harm/mean",
+  "value": 0.18352126431679017,
+  "display": "18.4"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/deletion_rate/mean",
+  "value": 0.4477861319966569,
+  "display": "44.8"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/conditional_harm/mean",
+  "value": 0.2680591184701494,
+  "display": "26.8"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/deletion_rate/mean",
+  "value": 0.440711152882204,
+  "display": "44.1"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/conditional_harm/mean",
+  "value": 0.27264380072270633,
+  "display": "27.3"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/deletion_rate/mean",
+  "value": 0.07279918546365909,
+  "display": "7.3"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/conditional_harm/mean",
+  "value": 0.3379953379953382,
+  "display": "33.8"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/deletion_rate/mean",
+  "value": 1.0,
+  "display": "100.0"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/conditional_harm/mean",
+  "value": 0.43999973893065747,
+  "display": "44.0"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/deletion_rate/mean",
+  "value": 0.7594572368421098,
+  "display": "75.9"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/conditional_harm/mean",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/deletion_rate/mean",
+  "value": 0.22467912946428573,
+  "display": "22.5"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/LSO/conditional_harm/mean",
+  "value": 0.2722756907792611,
+  "display": "27.2"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/deletion_rate/mean",
+  "value": 0.15883091517857142,
+  "display": "15.9"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/relational/conditional_harm/mean",
+  "value": 0.49275362318840576,
+  "display": "49.3"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/deletion_rate/mean",
+  "value": 6.975446428571428e-05,
+  "display": "0.0"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/combined/conditional_harm/mean",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/unary/deletion_rate/mean",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/deletion_rate/mean",
+  "value": 1.0,
+  "display": "100.0"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/label_informed/conditional_harm/mean",
+  "value": 0.55419921875,
+  "display": "55.4"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/deletion_rate/mean",
+  "value": 0.5899832589285714,
+  "display": "59.0"
+ },
+ {
+  "context": "Main matched policies",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/policies/single_deletion_oracle/conditional_harm/mean",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/agreement/mean",
+  "value": 0.7463254490392648,
+  "display": "74.6"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/agreement/ci95/0",
+  "value": 0.7359999934732666,
+  "display": "73.6"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/agreement/ci95/1",
+  "value": 0.7562725172305763,
+  "display": "75.6"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/always_negative_agreement/mean",
+  "value": 0.46061116332497914,
+  "display": "46.1"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/always_negative_agreement/ci95/0",
+  "value": 0.45016822655597327,
+  "display": "45.0"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/always_negative_agreement/ci95/1",
+  "value": 0.4709369452276525,
+  "display": "47.1"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/agreement/mean",
+  "value": 0.8149638418964076,
+  "display": "81.5"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/agreement/ci95/0",
+  "value": 0.8051378446115288,
+  "display": "80.5"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/agreement/ci95/1",
+  "value": 0.8239740790779031,
+  "display": "82.4"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/always_negative_agreement/mean",
+  "value": 0.832984153091061,
+  "display": "83.3"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/always_negative_agreement/ci95/0",
+  "value": 0.8245906106411863,
+  "display": "82.5"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/mria_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/always_negative_agreement/ci95/1",
+  "value": 0.8412146903717627,
+  "display": "84.1"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/agreement/mean",
+  "value": 0.6983816964285714,
+  "display": "69.8"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/agreement/ci95/0",
+  "value": 0.6790597098214286,
+  "display": "67.9"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/agreement/ci95/1",
+  "value": 0.7170078822544642,
+  "display": "71.7"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/always_negative_agreement/mean",
+  "value": 0.5793805803571429,
+  "display": "57.9"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/always_negative_agreement/ci95/0",
+  "value": 0.556640625,
+  "display": "55.7"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/designated/midpoint_median/always_negative_agreement/ci95/1",
+  "value": 0.6014247349330357,
+  "display": "60.1"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/agreement/mean",
+  "value": 0.8615025111607143,
+  "display": "86.2"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/agreement/ci95/0",
+  "value": 0.8465750558035714,
+  "display": "84.7"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/agreement/ci95/1",
+  "value": 0.8756975446428571,
+  "display": "87.6"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/always_negative_agreement/mean",
+  "value": 0.8839983258928571,
+  "display": "88.4"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/always_negative_agreement/ci95/0",
+  "value": 0.8710231236049107,
+  "display": "87.1"
+ },
+ {
+  "context": "LSO sign diagnostics",
+  "file": "policy/codebrain_sign_diagnostics.json",
+  "pointer": "/aggregate_variants/clean/midpoint_median/always_negative_agreement/ci95/1",
+  "value": 0.8966238839285714,
+  "display": "89.7"
+ },
+ {
+  "context": "\u00a75.2 stable CodeBrain V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/mean",
+  "value": 0.042355192581677414,
+  "display": "0.042"
+ },
+ {
+  "context": "\u00a75.2 position-0 overall H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/mean",
+  "value": 0.028196877235029116,
+  "display": "0.0282"
+ },
+ {
+  "context": "\u00a75.2 position-0 noise H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/mean",
+  "value": 0.012941070675601365,
+  "display": "0.0129"
+ },
+ {
+  "context": "\u00a75.2 stable IXI V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/mean",
+  "value": 0.12050805172724632,
+  "display": "0.121"
+ },
+ {
+  "context": "\u00a75.2 severity-pooled IXI H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/mean",
+  "value": 0.4193179002259329,
+  "display": "0.419"
+ },
+ {
+  "context": "\u00a75.2 severity-pooled IXI V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/V/mean",
+  "value": 0.12050805172724638,
+  "display": "0.121"
+ },
+ {
+  "context": "\u00a75.2 severity-pooled IXI U",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/mean",
+  "value": 0.29880984849868647,
+  "display": "0.299"
+ },
+ {
+  "context": "\u00a75.2 IXI severity-pooled ranking H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/overall/benefit_auc/H/auc",
+  "value": 0.6789884990657541,
+  "display": "0.679"
+ },
+ {
+  "context": "\u00a75.2 IXI severity-pooled ranking minus_V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/overall/benefit_auc/minus_V/auc",
+  "value": 0.726192634055281,
+  "display": "0.726"
+ },
+ {
+  "context": "\u00a75.2 CodeBrain K=3 designated full-grid ranking H",
+  "file": "review_checks/e2_codebrain_designated_oracles.json",
+  "pointer": "/groups/full_matched_grid/benefit_auroc/H/auc",
+  "value": 0.6933144202562915,
+  "display": "0.693"
+ },
+ {
+  "context": "\u00a75.2 CodeBrain K=3 designated full-grid ranking minus_V",
+  "file": "review_checks/e2_codebrain_designated_oracles.json",
+  "pointer": "/groups/full_matched_grid/benefit_auroc/minus_V/auc",
+  "value": 0.833424343628873,
+  "display": "0.833"
+ },
+ {
+  "context": "\u00a75.2 CodeBrain K=3 designated full-grid ranking LSO",
+  "file": "review_checks/e2_codebrain_designated_oracles.json",
+  "pointer": "/groups/full_matched_grid/benefit_auroc/LSO/auc",
+  "value": 0.7360526315789474,
+  "display": "0.736"
+ },
+ {
+  "context": "\u00a76 paired LSO minus relational mria",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/paired_LSO_minus/relational/gain/mean",
+  "value": 0.005212750117629419,
+  "display": "0.0052"
+ },
+ {
+  "context": "\u00a76 paired LSO minus relational mria",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/paired_LSO_minus/relational/gain/ci95/0",
+  "value": 0.0043059620239517,
+  "display": "0.0043"
+ },
+ {
+  "context": "\u00a76 paired LSO minus relational mria",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/groups/overall/paired_LSO_minus/relational/gain/ci95/1",
+  "value": 0.006122999580851235,
+  "display": "0.0061"
+ },
+ {
+  "context": "\u00a76 held-family equal-family/severity gain mria",
+  "file": "policy/mria_leave_one_family_out.json",
+  "pointer": "/cross_family_summary/overall/policies/LSO/gain/mean",
+  "value": 0.027659850018617593,
+  "display": "0.0277"
+ },
+ {
+  "context": "\u00a76 held-family equal-family/severity gain mria",
+  "file": "policy/mria_leave_one_family_out.json",
+  "pointer": "/cross_family_summary/overall/policies/LSO/gain/ci95/0",
+  "value": 0.025758524622561722,
+  "display": "0.0258"
+ },
+ {
+  "context": "\u00a76 held-family equal-family/severity gain mria",
+  "file": "policy/mria_leave_one_family_out.json",
+  "pointer": "/cross_family_summary/overall/policies/LSO/gain/ci95/1",
+  "value": 0.02952890040124845,
+  "display": "0.0295"
+ },
+ {
+  "context": "\u00a76/supplement designated-row Spearman mria",
+  "file": "review_checks/e2_mria.json",
+  "pointer": "/groups/overall/designated_case_spearman/rho",
+  "value": 0.6952582692362754,
+  "display": "0.695"
+ },
+ {
+  "context": "\u00a76/supplement designated-row Spearman mria",
+  "file": "review_checks/e2_mria.json",
+  "pointer": "/groups/overall/designated_case_spearman/ci95/0",
+  "value": 0.6713244338837612,
+  "display": "0.671"
+ },
+ {
+  "context": "\u00a76/supplement designated-row Spearman mria",
+  "file": "review_checks/e2_mria.json",
+  "pointer": "/groups/overall/designated_case_spearman/ci95/1",
+  "value": 0.7170025015816607,
+  "display": "0.717"
+ },
+ {
+  "context": "Supplement all-candidate Spearman mria",
+  "file": "lso_decomposition/mria_lso_evaluation.json",
+  "pointer": "/groups/overall/spearman/rho",
+  "value": 0.5795201840401387,
+  "display": "0.580"
+ },
+ {
+  "context": "Supplement all-candidate Spearman mria",
+  "file": "lso_decomposition/mria_lso_evaluation.json",
+  "pointer": "/groups/overall/spearman/ci95/0",
+  "value": 0.5496402894209664,
+  "display": "0.550"
+ },
+ {
+  "context": "Supplement all-candidate Spearman mria",
+  "file": "lso_decomposition/mria_lso_evaluation.json",
+  "pointer": "/groups/overall/spearman/ci95/1",
+  "value": 0.6080685268320348,
+  "display": "0.608"
+ },
+ {
+  "context": "Matched LSO policy population mria",
+  "file": "policy/mria_nested_policies.json",
+  "pointer": "/n_patients",
+  "value": 224,
+  "display": "224"
+ },
+ {
+  "context": "\u00a76 paired LSO minus relational codebrain",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/paired_LSO_minus/relational/gain/mean",
+  "value": 0.005281227774166909,
+  "display": "0.0053"
+ },
+ {
+  "context": "\u00a76 paired LSO minus relational codebrain",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/paired_LSO_minus/relational/gain/ci95/0",
+  "value": 0.004286435603614868,
+  "display": "0.0043"
+ },
+ {
+  "context": "\u00a76 paired LSO minus relational codebrain",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/groups/overall/paired_LSO_minus/relational/gain/ci95/1",
+  "value": 0.006254994617101385,
+  "display": "0.0063"
+ },
+ {
+  "context": "\u00a76 held-family equal-family/severity gain codebrain",
+  "file": "policy/codebrain_leave_one_family_out.json",
+  "pointer": "/cross_family_summary/overall/policies/LSO/gain/mean",
+  "value": 0.006828051551341404,
+  "display": "0.0068"
+ },
+ {
+  "context": "\u00a76 held-family equal-family/severity gain codebrain",
+  "file": "policy/codebrain_leave_one_family_out.json",
+  "pointer": "/cross_family_summary/overall/policies/LSO/gain/ci95/0",
+  "value": 0.005541441615497645,
+  "display": "0.0055"
+ },
+ {
+  "context": "\u00a76 held-family equal-family/severity gain codebrain",
+  "file": "policy/codebrain_leave_one_family_out.json",
+  "pointer": "/cross_family_summary/overall/policies/LSO/gain/ci95/1",
+  "value": 0.008043764255365718,
+  "display": "0.0080"
+ },
+ {
+  "context": "\u00a76/supplement designated-row Spearman codebrain",
+  "file": "review_checks/e2_codebrain.json",
+  "pointer": "/groups/overall/designated_case_spearman/rho",
+  "value": 0.43702939868765267,
+  "display": "0.437"
+ },
+ {
+  "context": "\u00a76/supplement designated-row Spearman codebrain",
+  "file": "review_checks/e2_codebrain.json",
+  "pointer": "/groups/overall/designated_case_spearman/ci95/0",
+  "value": 0.38334487491179897,
+  "display": "0.383"
+ },
+ {
+  "context": "\u00a76/supplement designated-row Spearman codebrain",
+  "file": "review_checks/e2_codebrain.json",
+  "pointer": "/groups/overall/designated_case_spearman/ci95/1",
+  "value": 0.48761433988302316,
+  "display": "0.488"
+ },
+ {
+  "context": "Supplement all-candidate Spearman codebrain",
+  "file": "lso_decomposition/codebrain_lso_evaluation.json",
+  "pointer": "/groups/overall/spearman/rho",
+  "value": 0.2603544567859345,
+  "display": "0.260"
+ },
+ {
+  "context": "Supplement all-candidate Spearman codebrain",
+  "file": "lso_decomposition/codebrain_lso_evaluation.json",
+  "pointer": "/groups/overall/spearman/ci95/0",
+  "value": 0.21380359040727961,
+  "display": "0.214"
+ },
+ {
+  "context": "Supplement all-candidate Spearman codebrain",
+  "file": "lso_decomposition/codebrain_lso_evaluation.json",
+  "pointer": "/groups/overall/spearman/ci95/1",
+  "value": 0.3046272101159034,
+  "display": "0.305"
+ },
+ {
+  "context": "Matched LSO policy population codebrain",
+  "file": "policy/codebrain_nested_policies.json",
+  "pointer": "/n_patients",
+  "value": 224,
+  "display": "224"
+ },
+ {
+  "context": "Supplement calibrated MRI-A gain",
+  "file": "policy/mria_calibration_sensitivity.json",
+  "pointer": "/groups/overall/policies/relational/gain/mean",
+  "value": 0.01668316769940721,
+  "display": "0.0167"
+ },
+ {
+  "context": "Supplement cloud orientation unet",
+  "file": "review_checks/e4_cloud_orientation.json",
+  "pointer": "/models/unet/raw_disagreement_auroc/auc",
+  "value": 0.27389532276704714,
+  "display": "0.274"
+ },
+ {
+  "context": "Supplement cloud orientation unet",
+  "file": "review_checks/e4_cloud_orientation.json",
+  "pointer": "/models/unet/posthoc_negative_disagreement_auroc/auc",
+  "value": 0.7261046772329528,
+  "display": "0.726"
+ },
+ {
+  "context": "Supplement cloud orientation transformer",
+  "file": "review_checks/e4_cloud_orientation.json",
+  "pointer": "/models/transformer/raw_disagreement_auroc/auc",
+  "value": 0.34704378966512367,
+  "display": "0.347"
+ },
+ {
+  "context": "Supplement cloud orientation transformer",
+  "file": "review_checks/e4_cloud_orientation.json",
+  "pointer": "/models/transformer/posthoc_negative_disagreement_auroc/auc",
+  "value": 0.6529562103348763,
+  "display": "0.653"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain bias H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/mean",
+  "value": 0.008791192829742797,
+  "display": "0.008791"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain bias H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/ci95/0",
+  "value": 0.008300003773588766,
+  "display": "0.008300"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain bias H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/ci95/1",
+  "value": 0.009283554010749663,
+  "display": "0.009284"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain bias V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/V/mean",
+  "value": 0.04235519258167741,
+  "display": "0.042355"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain bias V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/V/ci95/0",
+  "value": 0.03914777748026695,
+  "display": "0.039148"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain bias V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/V/ci95/1",
+  "value": 0.04554396760480198,
+  "display": "0.045544"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain ghost H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/ghost/metrics/ssim_brain/H/mean",
+  "value": 0.060427359868094284,
+  "display": "0.060427"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain ghost H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/ghost/metrics/ssim_brain/H/ci95/0",
+  "value": 0.05851431893697412,
+  "display": "0.058514"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain ghost H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/ghost/metrics/ssim_brain/H/ci95/1",
+  "value": 0.06232991080083746,
+  "display": "0.062330"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain ghost V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/ghost/metrics/ssim_brain/V/mean",
+  "value": 0.042355192581677414,
+  "display": "0.042355"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain ghost V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/ghost/metrics/ssim_brain/V/ci95/0",
+  "value": 0.03914777748026696,
+  "display": "0.039148"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain ghost V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/ghost/metrics/ssim_brain/V/ci95/1",
+  "value": 0.04554396760480198,
+  "display": "0.045544"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain motion H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/mean",
+  "value": 0.031061557696918922,
+  "display": "0.031062"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain motion H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/ci95/0",
+  "value": 0.029125009725096452,
+  "display": "0.029125"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain motion H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/ci95/1",
+  "value": 0.03297470741109443,
+  "display": "0.032975"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain motion V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/V/mean",
+  "value": 0.04235519258167741,
+  "display": "0.042355"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain motion V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/V/ci95/0",
+  "value": 0.03914777748026695,
+  "display": "0.039148"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain motion V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/V/ci95/1",
+  "value": 0.04554396760480198,
+  "display": "0.045544"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain noise H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/ci95/0",
+  "value": 0.012446500462168652,
+  "display": "0.012447"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain noise H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/ci95/1",
+  "value": 0.013425582497595243,
+  "display": "0.013426"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain noise V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/V/mean",
+  "value": 0.04235519258167741,
+  "display": "0.042355"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain noise V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/V/ci95/0",
+  "value": 0.03914777748026695,
+  "display": "0.039148"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain noise V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/V/ci95/1",
+  "value": 0.04554396760480198,
+  "display": "0.045544"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain resolution H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/mean",
+  "value": 0.059560015607612496,
+  "display": "0.059560"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain resolution H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/ci95/0",
+  "value": 0.0564301105747961,
+  "display": "0.056430"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain resolution H",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/ci95/1",
+  "value": 0.06263292523639209,
+  "display": "0.062633"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain resolution V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/V/mean",
+  "value": 0.042355192581677414,
+  "display": "0.042355"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain resolution V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/V/ci95/0",
+  "value": 0.03914777748026696,
+  "display": "0.039148"
+ },
+ {
+  "context": "Figure 4 plotted interval codebrain resolution V",
+  "file": "review_checks/e4_codebrain_position0.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/V/ci95/1",
+  "value": 0.04554396760480198,
+  "display": "0.045544"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi bias H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/mean",
+  "value": 0.04497092200771514,
+  "display": "0.044971"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi bias H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/ci95/0",
+  "value": 0.04371634743768426,
+  "display": "0.043716"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi bias H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/ci95/1",
+  "value": 0.046214474219056584,
+  "display": "0.046214"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi bias V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/V/mean",
+  "value": 0.12050805172724638,
+  "display": "0.120508"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi bias V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/V/ci95/0",
+  "value": 0.11399815944813137,
+  "display": "0.113998"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi bias V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/V/ci95/1",
+  "value": 0.1273513976454349,
+  "display": "0.127351"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi dropout H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/mean",
+  "value": 0.20975251475298404,
+  "display": "0.209753"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi dropout H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/ci95/0",
+  "value": 0.20527144304519532,
+  "display": "0.205271"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi dropout H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/ci95/1",
+  "value": 0.21422471145699007,
+  "display": "0.214225"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi dropout V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/V/mean",
+  "value": 0.12050805172724638,
+  "display": "0.120508"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi dropout V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/V/ci95/0",
+  "value": 0.11399815944813137,
+  "display": "0.113998"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi dropout V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/V/ci95/1",
+  "value": 0.1273513976454349,
+  "display": "0.127351"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi ghosting H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/mean",
+  "value": 0.0405529634474,
+  "display": "0.040553"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi ghosting H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/ci95/0",
+  "value": 0.03901493591462617,
+  "display": "0.039015"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi ghosting H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/ci95/1",
+  "value": 0.042208207503938444,
+  "display": "0.042208"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi ghosting V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/V/mean",
+  "value": 0.12050805172724638,
+  "display": "0.120508"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi ghosting V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/V/ci95/0",
+  "value": 0.11399815944813137,
+  "display": "0.113998"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi ghosting V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/V/ci95/1",
+  "value": 0.1273513976454349,
+  "display": "0.127351"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi misregistration H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/mean",
+  "value": 0.29864742000117406,
+  "display": "0.298647"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi misregistration H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/ci95/0",
+  "value": 0.2950515150002613,
+  "display": "0.295052"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi misregistration H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/ci95/1",
+  "value": 0.302087202120592,
+  "display": "0.302087"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi misregistration V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/V/mean",
+  "value": 0.12050805172724638,
+  "display": "0.120508"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi misregistration V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/V/ci95/0",
+  "value": 0.11399815944813137,
+  "display": "0.113998"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi misregistration V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/V/ci95/1",
+  "value": 0.1273513976454349,
+  "display": "0.127351"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi motion H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/mean",
+  "value": 0.2087974217912562,
+  "display": "0.208797"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi motion H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/ci95/0",
+  "value": 0.20618946821628184,
+  "display": "0.206189"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi motion H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/ci95/1",
+  "value": 0.21150150814310525,
+  "display": "0.211502"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi motion V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/V/mean",
+  "value": 0.12050805172724638,
+  "display": "0.120508"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi motion V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/V/ci95/0",
+  "value": 0.11399815944813137,
+  "display": "0.113998"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi motion V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/V/ci95/1",
+  "value": 0.1273513976454349,
+  "display": "0.127351"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi noise H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/ci95/0",
+  "value": 0.4145673587627153,
+  "display": "0.414567"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi noise H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/ci95/1",
+  "value": 0.4239888392591108,
+  "display": "0.423989"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi noise V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/V/ci95/0",
+  "value": 0.11399815944813137,
+  "display": "0.113998"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi noise V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/V/ci95/1",
+  "value": 0.1273513976454349,
+  "display": "0.127351"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi resolution H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/mean",
+  "value": 0.2251736883913864,
+  "display": "0.225174"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi resolution H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/ci95/0",
+  "value": 0.22093581538685572,
+  "display": "0.220936"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi resolution H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/ci95/1",
+  "value": 0.22933890318505287,
+  "display": "0.229339"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi resolution V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/V/mean",
+  "value": 0.12050805172724638,
+  "display": "0.120508"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi resolution V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/V/ci95/0",
+  "value": 0.11399815944813137,
+  "display": "0.113998"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi resolution V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/V/ci95/1",
+  "value": 0.1273513976454349,
+  "display": "0.127351"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi swap H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/mean",
+  "value": 0.17163905144597089,
+  "display": "0.171639"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi swap H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/ci95/0",
+  "value": 0.16854205818743628,
+  "display": "0.168542"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi swap H",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/ci95/1",
+  "value": 0.1747295298187543,
+  "display": "0.174730"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi swap V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/V/mean",
+  "value": 0.12050805172724638,
+  "display": "0.120508"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi swap V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/V/ci95/0",
+  "value": 0.11399815944813137,
+  "display": "0.113998"
+ },
+ {
+  "context": "Figure 4 plotted interval ixi swap V",
+  "file": "lso_decomposition/ixi_decomposition.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/V/ci95/1",
+  "value": 0.1273513976454349,
+  "display": "0.127351"
+ },
+ {
+  "context": "\u00a74 shared patients",
+  "file": "detection_verification.json",
+  "pointer": "/N3_brats_large/patient_overlap_between_models",
+  "value": 139,
+  "display": "139"
+ },
+ {
+  "context": "\u00a74 unique patients",
+  "file": "detection_verification.json",
+  "pointer": "/N3_brats_large/unique_patients_union",
+  "value": 309,
+  "display": "309"
+ },
+ {
+  "context": "Utility diagnostics: recall K=2",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/all_bad_recall/by_K/2/recall_registered_macro",
+  "value": 0.8978174603174602,
+  "display": "0.898"
+ },
+ {
+  "context": "Utility diagnostics: recall K=2",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/all_bad_recall/by_K/2/recall_registered_macro_ci95/0",
+  "value": 0.7971825396825397,
+  "display": "0.797"
+ },
+ {
+  "context": "Utility diagnostics: recall K=2",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/all_bad_recall/by_K/2/recall_registered_macro_ci95/1",
+  "value": 0.9748604910714284,
+  "display": "0.975"
+ },
+ {
+  "context": "Utility diagnostics: recall K=3",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/all_bad_recall/by_K/3/recall_registered_macro",
+  "value": 0.3283730158730159,
+  "display": "0.328"
+ },
+ {
+  "context": "Utility diagnostics: recall K=3",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/all_bad_recall/by_K/3/recall_registered_macro_ci95/0",
+  "value": 0.22395833333333331,
+  "display": "0.224"
+ },
+ {
+  "context": "Utility diagnostics: recall K=3",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/all_bad_recall/by_K/3/recall_registered_macro_ci95/1",
+  "value": 0.4385106646825396,
+  "display": "0.439"
+ },
+ {
+  "context": "Utility diagnostics: clean abstention",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/clean_abstention/overall/recall_registered_macro",
+  "value": 0.03125,
+  "display": "3.1"
+ },
+ {
+  "context": "Utility diagnostics: clean abstention",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/clean_abstention/overall/recall_registered_macro_ci95/0",
+  "value": 0.0,
+  "display": "0.0"
+ },
+ {
+  "context": "Utility diagnostics: clean abstention",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/clean_abstention/overall/recall_registered_macro_ci95/1",
+  "value": 0.0625,
+  "display": "6.3"
+ },
+ {
+  "context": "Utility diagnostics: recall target",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/reproduction/record/recall_min",
+  "value": 0.9,
+  "display": "90"
+ },
+ {
+  "context": "Utility diagnostics: clean-abstention maximum",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/reproduction/record/clean_abstain_max",
+  "value": 0.05,
+  "display": "5"
+ },
+ {
+  "context": "Utility diagnostics: validation cohort",
+  "file": "mria/utility_diagnostics.json",
+  "pointer": "/all_bad_recall/overall/n_patients",
+  "value": 9,
+  "display": "9"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/original/mean",
+  "value": 0.4193179002259329,
+  "display": "0.419"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/original/ci95/0",
+  "value": 0.4145673587627153,
+  "display": "0.419"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/original/ci95/1",
+  "value": 0.4239888392591108,
+  "display": "0.419"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/augmented/mean",
+  "value": 0.42434509250147484,
+  "display": "0.424"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/augmented/ci95/0",
+  "value": 0.4188350433358804,
+  "display": "0.424"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/augmented/ci95/1",
+  "value": 0.4298810081332293,
+  "display": "0.424"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/aug_minus_original/mean",
+  "value": 0.005027192275541908,
+  "display": "+0.005$\\;{\\scriptsize$[0.001,0.009]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/aug_minus_original/ci95/0",
+  "value": 0.000967188569891857,
+  "display": "+0.005$\\;{\\scriptsize$[0.001,0.009]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/H/aug_minus_original/ci95/1",
+  "value": 0.008931777593217432,
+  "display": "+0.005$\\;{\\scriptsize$[0.001,0.009]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/original/mean",
+  "value": 0.29880984849868647,
+  "display": "0.299"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/original/ci95/0",
+  "value": 0.28978290187690825,
+  "display": "0.299"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/original/ci95/1",
+  "value": 0.307594036254252,
+  "display": "0.299"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/augmented/mean",
+  "value": 0.30612439372722655,
+  "display": "0.306"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/augmented/ci95/0",
+  "value": 0.2974105687804747,
+  "display": "0.306"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/augmented/ci95/1",
+  "value": 0.3149052163602606,
+  "display": "0.306"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/aug_minus_original/mean",
+  "value": 0.00731454522854014,
+  "display": "+0.007$\\;{\\scriptsize$[0.003,0.011]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/aug_minus_original/ci95/0",
+  "value": 0.0031181274345945913,
+  "display": "+0.007$\\;{\\scriptsize$[0.003,0.011]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/noise/metrics/ssim_brain/U/aug_minus_original/ci95/1",
+  "value": 0.011373621674167205,
+  "display": "+0.007$\\;{\\scriptsize$[0.003,0.011]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/original/mean",
+  "value": 0.04497092200771514,
+  "display": "0.045"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/original/ci95/0",
+  "value": 0.04371634743768426,
+  "display": "0.045"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/original/ci95/1",
+  "value": 0.046214474219056584,
+  "display": "0.045"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/augmented/mean",
+  "value": 0.03292989465563677,
+  "display": "0.033"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/augmented/ci95/0",
+  "value": 0.031657795411511216,
+  "display": "0.033"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/augmented/ci95/1",
+  "value": 0.034276586768521126,
+  "display": "0.033"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/aug_minus_original/mean",
+  "value": -0.012041027352078366,
+  "display": "-0.012$\\;{\\scriptsize$[-0.013,-0.011]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/aug_minus_original/ci95/0",
+  "value": -0.012868444243472615,
+  "display": "-0.012$\\;{\\scriptsize$[-0.013,-0.011]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/H/aug_minus_original/ci95/1",
+  "value": -0.011174253881076845,
+  "display": "-0.012$\\;{\\scriptsize$[-0.013,-0.011]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/original/mean",
+  "value": -0.07553712971953125,
+  "display": "-0.076"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/original/ci95/0",
+  "value": -0.08281380697337322,
+  "display": "-0.076"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/original/ci95/1",
+  "value": -0.06866825615742057,
+  "display": "-0.076"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/augmented/mean",
+  "value": -0.08529080411861138,
+  "display": "-0.085"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/augmented/ci95/0",
+  "value": -0.09270392011180595,
+  "display": "-0.085"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/augmented/ci95/1",
+  "value": -0.07802519898263778,
+  "display": "-0.085"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/aug_minus_original/mean",
+  "value": -0.009753674399080151,
+  "display": "-0.010$\\;{\\scriptsize$[-0.012,-0.007]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/aug_minus_original/ci95/0",
+  "value": -0.01183054238794628,
+  "display": "-0.010$\\;{\\scriptsize$[-0.012,-0.007]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/bias/metrics/ssim_brain/U/aug_minus_original/ci95/1",
+  "value": -0.007241263684293094,
+  "display": "-0.010$\\;{\\scriptsize$[-0.012,-0.007]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/original/mean",
+  "value": 0.2087974217912562,
+  "display": "0.209"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/original/ci95/0",
+  "value": 0.20618946821628184,
+  "display": "0.209"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/original/ci95/1",
+  "value": 0.21150150814310525,
+  "display": "0.209"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/augmented/mean",
+  "value": 0.22415904267604067,
+  "display": "0.224"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/augmented/ci95/0",
+  "value": 0.22067931903233404,
+  "display": "0.224"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/augmented/ci95/1",
+  "value": 0.22769130411846622,
+  "display": "0.224"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/aug_minus_original/mean",
+  "value": 0.015361620884784512,
+  "display": "+0.015$\\;{\\scriptsize$[0.012,0.018]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/aug_minus_original/ci95/0",
+  "value": 0.012322494705560398,
+  "display": "+0.015$\\;{\\scriptsize$[0.012,0.018]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/H/aug_minus_original/ci95/1",
+  "value": 0.018463474536374258,
+  "display": "+0.015$\\;{\\scriptsize$[0.012,0.018]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/original/mean",
+  "value": 0.0882893700640098,
+  "display": "0.088"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/original/ci95/0",
+  "value": 0.08081348256165767,
+  "display": "0.088"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/original/ci95/1",
+  "value": 0.09529646577677625,
+  "display": "0.088"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/augmented/mean",
+  "value": 0.10593834390179253,
+  "display": "0.106"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/augmented/ci95/0",
+  "value": 0.09747517011311055,
+  "display": "0.106"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/augmented/ci95/1",
+  "value": 0.11410942771506268,
+  "display": "0.106"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/aug_minus_original/mean",
+  "value": 0.017648973837782727,
+  "display": "+0.018$\\;{\\scriptsize$[0.014,0.021]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/aug_minus_original/ci95/0",
+  "value": 0.014108717215737022,
+  "display": "+0.018$\\;{\\scriptsize$[0.014,0.021]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/motion/metrics/ssim_brain/U/aug_minus_original/ci95/1",
+  "value": 0.02131999012255944,
+  "display": "+0.018$\\;{\\scriptsize$[0.014,0.021]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/original/mean",
+  "value": 0.17163905144597089,
+  "display": "0.172"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/original/ci95/0",
+  "value": 0.16854205818743628,
+  "display": "0.172"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/original/ci95/1",
+  "value": 0.1747295298187543,
+  "display": "0.172"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/augmented/mean",
+  "value": 0.1698464408595005,
+  "display": "0.170"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/augmented/ci95/0",
+  "value": 0.1664837260133508,
+  "display": "0.170"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/augmented/ci95/1",
+  "value": 0.173206916668057,
+  "display": "0.170"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/aug_minus_original/mean",
+  "value": -0.0017926105864703547,
+  "display": "-0.002$\\;{\\scriptsize$[-0.003,-0.001]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/aug_minus_original/ci95/0",
+  "value": -0.0030648696286318614,
+  "display": "-0.002$\\;{\\scriptsize$[-0.003,-0.001]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/H/aug_minus_original/ci95/1",
+  "value": -0.0006226974873566534,
+  "display": "-0.002$\\;{\\scriptsize$[-0.003,-0.001]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/U/original/mean",
+  "value": 0.051130999718724486,
+  "display": "0.051"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/U/original/ci95/0",
+  "value": 0.04288561257788837,
+  "display": "0.051"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/U/original/ci95/1",
+  "value": 0.0591706088857339,
+  "display": "0.051"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/U/augmented/mean",
+  "value": 0.05162574208525237,
+  "display": "0.052"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/U/augmented/ci95/0",
+  "value": 0.04337414041115727,
+  "display": "0.052"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/U/augmented/ci95/1",
+  "value": 0.05962967007003607,
+  "display": "0.052"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/U/aug_minus_original/mean",
+  "value": 0.0004947423665278592,
+  "display": "0.000$\\;{\\scriptsize$[-0.001,0.002]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/U/aug_minus_original/ci95/0",
+  "value": -0.0011958974712258875,
+  "display": "0.000$\\;{\\scriptsize$[-0.001,0.002]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/swap/metrics/ssim_brain/U/aug_minus_original/ci95/1",
+  "value": 0.0022211267152940873,
+  "display": "0.000$\\;{\\scriptsize$[-0.001,0.002]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/original/mean",
+  "value": 0.29864742000117406,
+  "display": "0.299"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/original/ci95/0",
+  "value": 0.2950515150002613,
+  "display": "0.299"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/original/ci95/1",
+  "value": 0.302087202120592,
+  "display": "0.299"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/augmented/mean",
+  "value": 0.30920221560335903,
+  "display": "0.309"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/augmented/ci95/0",
+  "value": 0.30489430985910604,
+  "display": "0.309"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/augmented/ci95/1",
+  "value": 0.31324824632700216,
+  "display": "0.309"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/aug_minus_original/mean",
+  "value": 0.010554795602184903,
+  "display": "+0.011$\\;{\\scriptsize$[0.009,0.012]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/aug_minus_original/ci95/0",
+  "value": 0.009063898466856325,
+  "display": "+0.011$\\;{\\scriptsize$[0.009,0.012]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/H/aug_minus_original/ci95/1",
+  "value": 0.011972021902423434,
+  "display": "+0.011$\\;{\\scriptsize$[0.009,0.012]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/original/mean",
+  "value": 0.17813936827392773,
+  "display": "0.178"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/original/ci95/0",
+  "value": 0.16943443888353302,
+  "display": "0.178"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/original/ci95/1",
+  "value": 0.18642880965074343,
+  "display": "0.178"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/augmented/mean",
+  "value": 0.19098151682911085,
+  "display": "0.191"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/augmented/ci95/0",
+  "value": 0.18200525100642104,
+  "display": "0.191"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/augmented/ci95/1",
+  "value": 0.19971315451337193,
+  "display": "0.191"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/aug_minus_original/mean",
+  "value": 0.012842148555183132,
+  "display": "+0.013$\\;{\\scriptsize$[0.011,0.015]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/aug_minus_original/ci95/0",
+  "value": 0.010965160134832954,
+  "display": "+0.013$\\;{\\scriptsize$[0.011,0.015]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/misregistration/metrics/ssim_brain/U/aug_minus_original/ci95/1",
+  "value": 0.014729393143061044,
+  "display": "+0.013$\\;{\\scriptsize$[0.011,0.015]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/original/mean",
+  "value": 0.20975251475298404,
+  "display": "0.210"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/original/ci95/0",
+  "value": 0.20527144304519532,
+  "display": "0.210"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/original/ci95/1",
+  "value": 0.21422471145699007,
+  "display": "0.210"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/augmented/mean",
+  "value": 0.16979735180940952,
+  "display": "0.170"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/augmented/ci95/0",
+  "value": 0.16641667236606322,
+  "display": "0.170"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/augmented/ci95/1",
+  "value": 0.1731623839817781,
+  "display": "0.170"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/aug_minus_original/mean",
+  "value": -0.0399551629435745,
+  "display": "-0.040$\\;{\\scriptsize$[-0.042,-0.038]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/aug_minus_original/ci95/0",
+  "value": -0.04180918771076019,
+  "display": "-0.040$\\;{\\scriptsize$[-0.042,-0.038]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/H/aug_minus_original/ci95/1",
+  "value": -0.03816793557159832,
+  "display": "-0.040$\\;{\\scriptsize$[-0.042,-0.038]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/U/original/mean",
+  "value": 0.08924446302573767,
+  "display": "0.089"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/U/original/ci95/0",
+  "value": 0.08092599370813934,
+  "display": "0.089"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/U/original/ci95/1",
+  "value": 0.09747404781658037,
+  "display": "0.089"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/U/augmented/mean",
+  "value": 0.051576653035161416,
+  "display": "0.052"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/U/augmented/ci95/0",
+  "value": 0.043800537557829256,
+  "display": "0.052"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/U/augmented/ci95/1",
+  "value": 0.05937362233222795,
+  "display": "0.052"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/U/aug_minus_original/mean",
+  "value": -0.037667809990576256,
+  "display": "-0.038$\\;{\\scriptsize$[-0.040,-0.035]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/U/aug_minus_original/ci95/0",
+  "value": -0.04002913943306448,
+  "display": "-0.038$\\;{\\scriptsize$[-0.040,-0.035]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/dropout/metrics/ssim_brain/U/aug_minus_original/ci95/1",
+  "value": -0.03528159003798932,
+  "display": "-0.038$\\;{\\scriptsize$[-0.040,-0.035]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/original/mean",
+  "value": 0.0405529634474,
+  "display": "0.041"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/original/ci95/0",
+  "value": 0.03901493591462617,
+  "display": "0.041"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/original/ci95/1",
+  "value": 0.042208207503938444,
+  "display": "0.041"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/augmented/mean",
+  "value": 0.047652123945764596,
+  "display": "0.048"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/augmented/ci95/0",
+  "value": 0.04558931004299222,
+  "display": "0.048"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/augmented/ci95/1",
+  "value": 0.049852285128786845,
+  "display": "0.048"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/aug_minus_original/mean",
+  "value": 0.007099160498364592,
+  "display": "+0.007$\\;{\\scriptsize$[0.005,0.009]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/aug_minus_original/ci95/0",
+  "value": 0.005140813411808559,
+  "display": "+0.007$\\;{\\scriptsize$[0.005,0.009]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/H/aug_minus_original/ci95/1",
+  "value": 0.009065610210897891,
+  "display": "+0.007$\\;{\\scriptsize$[0.005,0.009]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/U/original/mean",
+  "value": -0.07995508827984636,
+  "display": "-0.080"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/U/original/ci95/0",
+  "value": -0.08709423623201168,
+  "display": "-0.080"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/U/original/ci95/1",
+  "value": -0.07317195964973856,
+  "display": "-0.080"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/U/augmented/mean",
+  "value": -0.07056857482848355,
+  "display": "-0.071"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/U/augmented/ci95/0",
+  "value": -0.07825617049370391,
+  "display": "-0.071"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/U/augmented/ci95/1",
+  "value": -0.06306736710836189,
+  "display": "-0.071"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/U/aug_minus_original/mean",
+  "value": 0.009386513451362807,
+  "display": "+0.009$\\;{\\scriptsize$[0.007,0.012]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/U/aug_minus_original/ci95/0",
+  "value": 0.006948765498312362,
+  "display": "+0.009$\\;{\\scriptsize$[0.007,0.012]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/ghosting/metrics/ssim_brain/U/aug_minus_original/ci95/1",
+  "value": 0.011988960781271185,
+  "display": "+0.009$\\;{\\scriptsize$[0.007,0.012]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/original/mean",
+  "value": 0.2251736883913864,
+  "display": "0.225"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/original/ci95/0",
+  "value": 0.22093581538685572,
+  "display": "0.225"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/original/ci95/1",
+  "value": 0.22933890318505287,
+  "display": "0.225"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/augmented/mean",
+  "value": 0.13482287251971056,
+  "display": "0.135"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/augmented/ci95/0",
+  "value": 0.13308367091237447,
+  "display": "0.135"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/augmented/ci95/1",
+  "value": 0.13662618021158676,
+  "display": "0.135"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/aug_minus_original/mean",
+  "value": -0.09035081587167587,
+  "display": "-0.090$\\;{\\scriptsize$[-0.094,-0.087]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/aug_minus_original/ci95/0",
+  "value": -0.09380008203724666,
+  "display": "-0.090$\\;{\\scriptsize$[-0.094,-0.087]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/H/aug_minus_original/ci95/1",
+  "value": -0.08676248019692868,
+  "display": "-0.090$\\;{\\scriptsize$[-0.094,-0.087]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/U/original/mean",
+  "value": 0.10466563666414004,
+  "display": "0.105"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/U/original/ci95/0",
+  "value": 0.09585014155631844,
+  "display": "0.105"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/U/original/ci95/1",
+  "value": 0.11301511441189101,
+  "display": "0.105"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/U/augmented/mean",
+  "value": 0.01660217374546238,
+  "display": "0.017"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/U/augmented/ci95/0",
+  "value": 0.009211136074206375,
+  "display": "0.017"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/U/augmented/ci95/1",
+  "value": 0.024036695999457548,
+  "display": "0.017"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/U/aug_minus_original/mean",
+  "value": -0.08806346291867767,
+  "display": "-0.088$\\;{\\scriptsize$[-0.092,-0.083]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/U/aug_minus_original/ci95/0",
+  "value": -0.09236497278213815,
+  "display": "-0.088$\\;{\\scriptsize$[-0.092,-0.083]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/resolution/metrics/ssim_brain/U/aug_minus_original/ci95/1",
+  "value": -0.08338385481784101,
+  "display": "-0.088$\\;{\\scriptsize$[-0.092,-0.083]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/original/mean",
+  "value": 0.2023564852579774,
+  "display": "0.202"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/original/ci95/0",
+  "value": 0.20008157220631517,
+  "display": "0.202"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/original/ci95/1",
+  "value": 0.20456886106850997,
+  "display": "0.202"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/augmented/mean",
+  "value": 0.18909437932136203,
+  "display": "0.189"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/augmented/ci95/0",
+  "value": 0.18681161328462,
+  "display": "0.189"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/augmented/ci95/1",
+  "value": 0.19135510634204753,
+  "display": "0.189"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/aug_minus_original/mean",
+  "value": -0.013262105936615417,
+  "display": "-0.013$\\;{\\scriptsize$[-0.014,-0.012]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/aug_minus_original/ci95/0",
+  "value": -0.01422561764574889,
+  "display": "-0.013$\\;{\\scriptsize$[-0.014,-0.012]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/H/aug_minus_original/ci95/1",
+  "value": -0.012301189728644033,
+  "display": "-0.013$\\;{\\scriptsize$[-0.014,-0.012]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/original/mean",
+  "value": 0.08184843353073108,
+  "display": "0.082"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/original/ci95/0",
+  "value": 0.0741545355260083,
+  "display": "0.082"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/original/ci95/1",
+  "value": 0.0892355033794512,
+  "display": "0.082"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/augmented/mean",
+  "value": 0.07087368054711392,
+  "display": "0.071"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/augmented/ci95/0",
+  "value": 0.06312297178228254,
+  "display": "0.071"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/augmented/ci95/1",
+  "value": 0.07840458789157095,
+  "display": "0.071"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/aug_minus_original/mean",
+  "value": -0.01097475298361717,
+  "display": "-0.011$\\;{\\scriptsize$[-0.013,-0.009]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/aug_minus_original/ci95/0",
+  "value": -0.012868681852958011,
+  "display": "-0.011$\\;{\\scriptsize$[-0.013,-0.009]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/U/aug_minus_original/ci95/1",
+  "value": -0.008885852201511779,
+  "display": "-0.011$\\;{\\scriptsize$[-0.013,-0.009]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/original/mean",
+  "value": 0.12050805172724632,
+  "display": "0.121"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/original/ci95/0",
+  "value": 0.11399815944813134,
+  "display": "0.121"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/original/ci95/1",
+  "value": 0.12735139764543477,
+  "display": "0.121"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/augmented/mean",
+  "value": 0.11822069877424823,
+  "display": "0.118"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/augmented/ci95/0",
+  "value": 0.11131028419452835,
+  "display": "0.118"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/augmented/ci95/1",
+  "value": 0.12522363420059274,
+  "display": "0.118"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/aug_minus_original/mean",
+  "value": -0.002287352952998093,
+  "display": "-0.002$\\;{\\scriptsize$[-0.004,-0.001]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/aug_minus_original/ci95/0",
+  "value": -0.004294026252333272,
+  "display": "-0.002$\\;{\\scriptsize$[-0.004,-0.001]$}"
+ },
+ {
+  "context": "Supplement",
+  "file": "review_checks/e1_paired.json",
+  "pointer": "/groups/overall/metrics/ssim_brain/V/aug_minus_original/ci95/1",
+  "value": -0.0006805792437764913,
+  "display": "-0.002$\\;{\\scriptsize$[-0.004,-0.001]$}"
+ }
+]

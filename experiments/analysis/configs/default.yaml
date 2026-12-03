@@ -1,0 +1,21 @@
+# Paths are resolved relative to data_root.  Experiment writers should place
+# the normalized JSONL tables here or override them on the command line.
+data_root: .
+out: experiments/analysis/outputs
+model: both
+inputs:
+  mria: experiments/analysis/data/mria_cases.jsonl
+  codebrain: experiments/analysis/data/codebrain_cases.jsonl
+analysis:
+  device: cpu
+  delta: 0.002
+  bootstrap_draws: 10000
+  bootstrap_seed: 2027
+  folds: 5
+  threshold_grid_points: 401
+  prevalences: [0.0, 0.1, 0.25, 0.5, 1.0]
+
+# Optional rows from other testbeds can be inserted by the cross-testbed step.
+cross_testbed:
+  rows: []
+  n_a: {}

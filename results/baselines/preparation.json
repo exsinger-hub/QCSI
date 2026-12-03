@@ -1,0 +1,26 @@
+{
+ "passed": true,
+ "cpu_only": true,
+ "counts": {
+  "mria": {
+   "n_patients": 224,
+   "n_original_cases": 26880,
+   "n_unique_clean_cases": 2688,
+   "n_input_files": 27552
+  },
+  "codebrain": {
+   "n_patients": 224,
+   "n_original_cases": 896,
+   "n_unique_clean_cases": 896,
+   "n_input_files": 896
+  }
+ },
+ "immutable_sha256": {
+  "<server_path>": "dbb073b0aaf086e1e5d4d66dddc4cf9634cafd807ba54ede7072f07e9832ee19"
+ },
+ "input_manifest_sha256": {
+  "<server_path>": "50da2fe920c6472b93746cc6144ffcd40f96475e750199b7175d51fd24d0d6ce"
+ },
+ "elapsed_seconds": 73.89899451425299,
+ "utc": "2026-10-26T16:52:32.278228+00:00"
+}

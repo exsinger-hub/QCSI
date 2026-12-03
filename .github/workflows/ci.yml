@@ -1,0 +1,31 @@
+name: tests and reproduction
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  library-and-paper-numbers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - run: pip install -e ".[reproduce,dev]"
+      - run: pytest tests
+      - run: python examples/quickstart.py
+      - run: python -m reproduce.verify_numbers
+      - run: python -m reproduce.lso_policies
+      - run: python -m reproduce.make_figures
+
+  experiment-smoke-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -e ".[reproduce,experiments,dev]"
+      - run: pytest experiments

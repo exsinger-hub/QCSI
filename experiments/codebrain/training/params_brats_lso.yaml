@@ -1,0 +1,30 @@
+# CodeBrain configuration used to train the frozen CodeBrain testbed generator.
+# Set DATA_PATH to the output of build_dataset.py (with trailing slash) and MODEL_DIR to a writable folder.
+DATA_PATH: '/path/to/codebrain_brats/'
+MODEL_DIR: '/path/to/codebrain_models/'
+DATASET: 'BRATS'
+MODALITY_LIST: ['flair', 't1', 't2', 't1ce']
+VISUALIZE: False
+TEST_SAVE: False
+INPUT_C: 4
+OUTPUT_C: 4
+IMPUTE_LIST:
+  - [0, 0, 0, 1]
+  - [0, 0, 1, 0]
+  - [0, 1, 0, 0]
+  - [1, 0, 0, 0]
+  - [0, 0, 1, 1]
+  - [0, 1, 1, 0]
+  - [0, 1, 0, 1]
+  - [1, 0, 0, 1]
+  - [1, 0, 1, 0]
+  - [1, 1, 0, 0]
+  - [1, 1, 1, 0]
+  - [1, 1, 0, 1]
+  - [1, 0, 1, 1]
+  - [0, 1, 1, 1]
+IMPUTE_VAL_LIST:
+  - [1, 0, 1, 1]
+  - [1, 1, 0, 1]
+  - [1, 1, 1, 0]
+  - [0, 1, 1, 1]

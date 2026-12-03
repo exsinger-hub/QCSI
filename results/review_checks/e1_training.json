@@ -1,0 +1,17 @@
+{
+ "best_validation_ssim": 0.6962643149777205,
+ "checkpoint_sha256": "dc1d8898036ebf90ee0fb5b3d157a024e0a160fd99dccb4f7bfa95f66655122f",
+ "effective_batch_size": 8,
+ "elapsed_seconds": 14142.882415294647,
+ "first50_loss": 0.6688948601484299,
+ "gradient_accumulation": 2,
+ "last50_loss": 0.14449005782604218,
+ "microbatch_size": 4,
+ "peak_gpu_allocated_bytes": 1723393024,
+ "peak_gpu_reserved_bytes": 2006974464,
+ "pilot": false,
+ "precision": "bf16",
+ "saturated": true,
+ "steps": 95000,
+ "stop_reason": "validation_saturated"
+}

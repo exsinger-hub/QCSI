@@ -1,0 +1,97 @@
+{
+ "K2": {
+  "gain": {
+   "mean": -0.0010409812052688983,
+   "source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K2/benefit-u/gain/mean"
+   },
+   "ci95": [
+    -0.003371747024149167,
+    0.0011691361894436481
+   ],
+   "ci_source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K2/benefit-u/gain/ci95"
+   }
+  },
+  "harm": {
+   "mean": 0.31272321428571426,
+   "source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K2/benefit-u/harm/mean"
+   },
+   "ci95": [
+    0.29062499999999997,
+    0.33549107142857143
+   ],
+   "ci_source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K2/benefit-u/harm/ci95"
+   }
+  },
+  "keep": {
+   "mean": 0.3345982142857143,
+   "source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K2/benefit-u/keep/mean"
+   },
+   "ci95": [
+    0.31361607142857145,
+    0.3549107142857143
+   ],
+   "ci_source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K2/benefit-u/keep/ci95"
+   }
+  }
+ },
+ "K3": {
+  "gain": {
+   "mean": 0.001848319937714468,
+   "source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K3/benefit-u/gain/mean"
+   },
+   "ci95": [
+    0.00017223853994510378,
+    0.003528216444950419
+   ],
+   "ci_source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K3/benefit-u/gain/ci95"
+   }
+  },
+  "harm": {
+   "mean": 0.29821428571428577,
+   "source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K3/benefit-u/harm/mean"
+   },
+   "ci95": [
+    0.2747767857142857,
+    0.3216573660714285
+   ],
+   "ci_source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K3/benefit-u/harm/ci95"
+   }
+  },
+  "keep": {
+   "mean": 0.3002232142857143,
+   "source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K3/benefit-u/keep/mean"
+   },
+   "ci95": [
+    0.2792410714285714,
+    0.32142857142857145
+   ],
+   "ci_source": {
+    "record": "N5_complete224/codebrain/new224.json",
+    "field": "/benefit_policy/0/policies/K3/benefit-u/keep/ci95"
+   }
+  }
+ },
+ "interpretation": "Unary policy gain CI excludes zero at K3, but not at K2. This is a measured cardinality boundary, not a proof that relational identifiability causes unary-policy gain."
+}

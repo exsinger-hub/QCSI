@@ -1,0 +1,1260 @@
+{
+ "MRI-A": {
+  "selected": "relational",
+  "mean": 0.7263763327777579,
+  "candidates": {
+   "unary": {
+    "mean": 0.6436701629707873,
+    "inputs": [
+     {
+      "mean": 0.617945249388818,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/bias/unary/auc"
+      },
+      "ci95": [
+       0.6049046834309896,
+       0.6329641329187925
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/bias/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.6688133695318405,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/misregistration/unary/auc"
+      },
+      "ci95": [
+       0.6622852224521536,
+       0.6758044957213569
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/misregistration/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.7006914826477466,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/motion/unary/auc"
+      },
+      "ci95": [
+       0.6735698051193133,
+       0.7299703688848586
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/motion/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.9995602977519132,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/noise/unary/auc"
+      },
+      "ci95": [
+       0.9988726972722684,
+       1.0
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/noise/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.7220888721699618,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/regional_dropout/unary/auc"
+      },
+      "ci95": [
+       0.7129221754009221,
+       0.7324544789839764
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/regional_dropout/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.4633252063846372,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/subject_swap/unary/auc"
+      },
+      "ci95": [
+       0.4519199224286069,
+       0.4741486426113414
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/subject_swap/unary/ci95"
+      }
+     }
+    ],
+    "weights": [
+     8064,
+     24192,
+     8064,
+     8064,
+     8064,
+     24192
+    ]
+   },
+   "relational": {
+    "mean": 0.7263763327777579,
+    "inputs": [
+     {
+      "mean": 0.5246689523248536,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/bias/relational/auc"
+      },
+      "ci95": [
+       0.5224228781817633,
+       0.5268946122150032
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/bias/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.7879905915334401,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/misregistration/relational/auc"
+      },
+      "ci95": [
+       0.7743212600493998,
+       0.8022737300735363
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/misregistration/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.6931424764458735,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/motion/relational/auc"
+      },
+      "ci95": [
+       0.6799214294618129,
+       0.7069624187904872
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/motion/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.6282370085078303,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/noise/relational/auc"
+      },
+      "ci95": [
+       0.6191878465117601,
+       0.637973576067797
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/noise/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.5584428921308107,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/regional_dropout/relational/auc"
+      },
+      "ci95": [
+       0.5543915832934736,
+       0.563171055131308
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/regional_dropout/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.8317667412559642,
+      "source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/subject_swap/relational/auc"
+      },
+      "ci95": [
+       0.8166282358423452,
+       0.8467949536381936
+      ],
+      "ci_source": {
+       "record": "N3_brats_large/G1_DETECTION_SEED_MACRO.json",
+       "field": "/groups/new224/subject_swap/relational/ci95"
+      }
+     }
+    ],
+    "weights": [
+     8064,
+     24192,
+     8064,
+     8064,
+     8064,
+     24192
+    ]
+   }
+  },
+  "estimand": "Weighted mean of stratum-specific AUROCs, not a pooled AUROC. No CI is synthesized from marginal intervals."
+ },
+ "IXI synthetic": {
+  "selected": "relational",
+  "mean": 0.9028997721104849,
+  "candidates": {
+   "unary": {
+    "mean": 0.7208807794052967,
+    "inputs": [
+     {
+      "mean": 0.5169556673230196,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/0/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.51358741118079,
+       0.5206405877815928
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/0/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.5697332456051235,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/1/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.5611008433180987,
+       0.5785674268574102
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/1/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.6360745036547758,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/2/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.6239488035184623,
+       0.6480967559322601
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/2/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.6988194157669569,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/3/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.6853979670642711,
+       0.7120336235309729
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/3/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.5083375788506785,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/4/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.5028141553465392,
+       0.5143210635388784
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/4/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.5580104121780262,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/5/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.5469940490440227,
+       0.5707112723721994
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/5/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.6321188784752259,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/6/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.6166953215708263,
+       0.6494154722174919
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/6/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.7212164523085746,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/7/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.7035411659013586,
+       0.7403626600703506
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/7/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.6282282452460255,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/8/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.608772880751218,
+       0.6479519805182573
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/8/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.6645238025770945,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/9/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.6425273463372155,
+       0.686922545741872
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/9/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.7332077321032533,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/10/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.7090499841401027,
+       0.7574709189855634
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/10/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.8054914363987937,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/11/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.7825162037244948,
+       0.8280611473569901
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/11/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.5022010607185157,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/12/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.4937472577137549,
+       0.5108343054071864
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/12/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.4917489835695492,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/13/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.48451405939535364,
+       0.4989741799917357
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/13/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.48270740318476296,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/14/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.47625031420569336,
+       0.4892448834658533
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/14/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.48000186777827103,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/15/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.4738911492684044,
+       0.4863820948143148
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/15/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.9274767762097467,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/16/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.9115833859503296,
+       0.9422740499517335
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/16/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.9193155016618043,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/17/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.9031881668766466,
+       0.9346019871140854
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/17/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.9134349302463428,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/18/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.8969144190985308,
+       0.9291382798348375
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/18/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.940270340329651,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/19/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.9258773087260513,
+       0.9535819690011273
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/19/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.9859888264966176,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/20/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.9817470652939488,
+       0.9896567282597207
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/20/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.999940026612723,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/21/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.9998617214432034,
+       1.000000000000012
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/21/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 1.0,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/22/case_detection/unary/auroc"
+      },
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/22/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 1.0,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/23/case_detection/unary/auroc"
+      },
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/23/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.8022905594656737,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/24/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.7687694952472749,
+       0.8340878852012222
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/24/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.8991858893217971,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/25/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.8732489617808812,
+       0.9230598040341625
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/25/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.9415170636131878,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/26/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.921664949757027,
+       0.9589194438334979
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/26/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.971208347796771,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/27/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.957664135222421,
+       0.9825873667930097
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/27/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.5182779495934388,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/28/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.5031683069263445,
+       0.5342794867699515
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/28/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.5612200793893125,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/29/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.5442450898191933,
+       0.5801694854470463
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/29/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.5275230155666586,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/30/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.5117740936849198,
+       0.5445604020847857
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/30/case_detection/unary/ci95"
+      }
+     },
+     {
+      "mean": 0.5311589489271241,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/31/case_detection/unary/auroc"
+      },
+      "ci95": [
+       0.516527251140372,
+       0.5472589037101765
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/31/case_detection/unary/ci95"
+      }
+     }
+    ],
+    "weights": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   },
+   "relational": {
+    "mean": 0.9028997721104849,
+    "inputs": [
+     {
+      "mean": 0.5564795945849016,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/0/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.5534936321604055,
+       0.5597772767942708
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/0/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.6546711787601087,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/1/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.6497936949766053,
+       0.6599146015123823
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/1/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.728591620383684,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/2/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.7228716788334185,
+       0.7347434653944903
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/2/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.7816932544527557,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/3/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.7750590055215488,
+       0.7888139081277619
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/3/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.7817066580684157,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/4/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.7772661181283769,
+       0.7867102200013416
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/4/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.8554994848024284,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/5/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.8479979237487685,
+       0.8636584339789067
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/5/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9036793112012895,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/6/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.8947352109492307,
+       0.9127735662370577
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/6/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9362226042564442,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/7/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9273917333855065,
+       0.944766947905693
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/7/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9279917244206696,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/8/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9189952814909029,
+       0.9371884937378345
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/8/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9788983449838824,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/9/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9733584326946488,
+       0.9839934380261717
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/9/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9867976879448763,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/10/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9825611292153498,
+       0.9905313414562973
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/10/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9901267096779348,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/11/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9866349586994105,
+       0.9931425793095062
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/11/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9383068353203143,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/12/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9301335193381176,
+       0.9455058378045349
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/12/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.968817890871878,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/13/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9635231743527423,
+       0.9734900936058654
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/13/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9802188816671468,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/14/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9764052490927962,
+       0.983615939218154
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/14/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.986371203597307,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/15/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9834526364226199,
+       0.9889737758571289
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/15/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9851451779900424,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/16/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9803002836953186,
+       0.9894830883152393
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/16/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9985685561899518,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/17/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9978286625785054,
+       0.9991928249136232
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/17/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9995332424630534,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/18/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9992135459682934,
+       0.999786664312618
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/18/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9807386302427478,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/19/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9769523129902624,
+       0.9840916397721526
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/19/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9961252952535993,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/20/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9941055090855319,
+       0.9978419664463241
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/20/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.999996571168087,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/21/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.999987904016146,
+       1.0000000000000009
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/21/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 1.0,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/22/case_detection/relational/auroc"
+      },
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/22/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 1.0,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/23/case_detection/relational/auroc"
+      },
+      "ci95": [
+       1.0,
+       1.0
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/23/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.7380913550544375,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/24/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.7322074452035312,
+       0.7443647131925528
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/24/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.8538878714609561,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/25/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.8436662476634145,
+       0.8642356560116095
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/25/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9063526779301985,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/26/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.8965691357248952,
+       0.9154610457264031
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/26/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9303410977050062,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/27/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9214017697635427,
+       0.9382954048415661
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/27/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.761599800703834,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/28/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.7490353230782641,
+       0.7750497289726628
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/28/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.8823442462454989,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/29/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.871669371391627,
+       0.8934650952392362
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/29/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9399362162453357,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/30/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9314423278576817,
+       0.9481415715446342
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/30/case_detection/relational/ci95"
+      }
+     },
+     {
+      "mean": 0.9640589838887317,
+      "source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/31/case_detection/relational/auroc"
+      },
+      "ci95": [
+       0.9578850073264785,
+       0.9698503573590943
+      ],
+      "ci_source": {
+       "record": "N2_ixi/analysis/detection.json",
+       "field": "/31/case_detection/relational/ci95"
+      }
+     }
+    ],
+    "weights": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  "estimand": "Weighted mean of stratum-specific AUROCs, not a pooled AUROC. No CI is synthesized from marginal intervals."
+ }
+}

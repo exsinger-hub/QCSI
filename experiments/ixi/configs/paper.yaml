@@ -1,0 +1,85 @@
+# Paths are relative to the repository root when using the documented commands.
+paths:
+  data_root: data/ixi
+  out: outputs/ixi/original
+  downloads: downloads
+  raw: raw
+  prepared: prepared
+  split: split.json
+  eligible: eligible.json
+  preprocessing_report: preprocessing.json
+  train: train
+  checkpoint: train/best.pt
+  evaluation: evaluation
+  analysis: analysis
+  budget: budget
+  baseline_evaluation: outputs/ixi/original/evaluation
+  short_budget: outputs/ixi/budget/budget/IXI_3000.jsonl
+  long_budget: outputs/ixi/budget/budget/IXI_74000.jsonl
+runtime:
+  device: cuda
+  precision: bf16
+  threads: 4
+  inference_batch: 4
+seed: 2027
+dataset:
+  minimum_test_subjects: 100
+  verify_archives: true
+  archives:
+    T1: IXI-T1.tar
+    T2: IXI-T2.tar
+    PD: IXI-PD.tar
+  sha256:
+    T1: 56bbe911fbe967f7d1b830a552995263bdba281e0a6eb78e62f1c38d88a946a9
+    T2: 39af50f87be8f7d0be2f166a64f5f59b5e43577255eb5613553dae37c348c2e4
+    PD: c00124d2409b68f9800938ede547cff71cafb0d51e19bd5138d85a4c4e144130
+preprocessing:
+  workers: 6
+  image_size: 256
+  minimum_mask_voxels: 1000
+  minimum_slice_pixels: 100
+  minimum_slices: 8
+training:
+  batch_size: 8
+  microbatch: 4
+  lr: 0.00028
+  max_steps: 100000
+  max_seconds: 345600
+  validation_every: 1000
+  validation_slices: 8
+  log_every: 20
+  minimum_steps: 10000
+  saturation_checks: 10
+  improvement: 0.0002
+  lr_factor: 0.5
+  lr_patience: 3
+  minimum_lr: 0.000001
+  gradient_clip: 5.0
+  fixed_endpoint: false
+  augmentation: false
+  augmentation_probability: 0.35
+evaluation:
+  split: test
+  slices: 8
+  calibration_slices: 8
+  targets: [0, 1, 2]
+  block_size: 8
+  families: [noise, bias, motion, swap, misregistration, dropout, ghosting, resolution]
+  severities: [0.25, 0.5, 0.75, 1.0]
+statistics:
+  draws: 10000
+  seed: 2027
+  delta: 0.002
+budget:
+  endpoint: '74000'
+  checkpoints:
+    '3000': outputs/ixi/short/train/latest.pt
+    '74000': outputs/ixi/original/train/best.pt
+  sigmas: [0.02, 0.03, 0.04, 0.05, 0.1, 0.15, 0.2]
+  snr_db: [12.0, 18.0, 24.0, 30.0]
+  families: [bias, ghosting]
+  severities: [0.25, 0.5, 0.75, 1.0]
+  timing: true
+  timing_patients: 16
+  warmup: 5
+  repetitions: 10

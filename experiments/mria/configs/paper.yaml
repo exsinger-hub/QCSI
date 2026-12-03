@@ -1,0 +1,78 @@
+seed: 21
+seeds:
+- 21
+- 22
+- 23
+device: cuda
+threads: 4
+out: experiments/mria/outputs
+endpoint: original
+data:
+  root: data/brats2023_slices
+  raw_root:
+  - data/BraTS2023/BraTS-MEN-Train
+  - data/BraTS2023/BraTS-MET-Train
+  patients: experiments/mria/configs/patients.json
+  modalities:
+  - t1n
+  - t1c
+  - t2w
+  - t2f
+  split: train
+  layout: mod_split
+  image_size: 256
+model:
+  encoder: conv
+  fusion_mode: hemis
+  exchange_mode: none
+  joint_target: true
+  token_dim: 128
+  token_dropout: 0.2
+  attention_dim: 64
+loss:
+  l1: 1.0
+  ssim: 1.0
+train:
+  n_cases: 12000
+  batch_size: 8
+  lr: 0.00028
+  max_steps: 3000
+  num_workers: 4
+  log_every: 20
+  original_steps: 3000
+  validate: true
+  continuation: false
+  fixed_steps: 74000
+  validate_every: 1000
+  minimum_selection_step: 10000
+  selection_max_steps: 100000
+  patience: 10
+  min_improvement: 0.0002
+cases:
+  additions_per_cohort: 100
+  k_inputs:
+  - 3
+  expected_roles: experiments/mria/configs/slice_roles.json
+  dropout_side: 64
+  salt_hex: 716373692d676174652d612d7631
+noise:
+  sigmas:
+  - 0.02
+  - 0.03
+  - 0.04
+  - 0.05
+  - 0.1
+  - 0.15
+  - 0.2
+  snr_db:
+  - 12.0
+  - 18.0
+  - 24.0
+  - 30.0
+latency:
+  patients: 16
+  warmup: 5
+  repetitions: 10
+bootstrap:
+  draws: 10000
+  seed: 2027
