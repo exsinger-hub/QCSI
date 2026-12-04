@@ -24,7 +24,7 @@
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Venue-AAAI%202027-1F7A74" alt="AAAI 2027">
+<img src="https://img.shields.io/badge/Venue-AAAI%202027-26466D" alt="AAAI 2027">
 <img src="https://img.shields.io/badge/Python-3.10%2B-2E6DA4?logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
 <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License">
@@ -56,13 +56,13 @@
 
 <table>
 <tr>
-<td width="42%" align="center" valign="top">
+<td width="55%" align="center" valign="middle">
   <img src="docs/assets/qcsi_vipr.png" width="100%" alt="VIPR 训练框架"><br>
   <sub><b>VIPR 训练。</b>仅在 MRI 训练阶段利用冻结 BiomedCLIP 图像编码器与文本锚点进行 InfoNCE（&tau;=0.07）对齐，不改变 QCSI 推理证据与动作机制。</sub>
 </td>
-<td width="58%" align="center" valign="top">
-  <img src="docs/assets/qcsi_radar.png" width="100%" alt="双雷达图定量结果"><br>
-  <sub><b>(a)</b> 6 类污染族上关系证据相对一元证据的 &Delta;AUROC 雷达图（<i>n</i> = 480 患者）；<b>(b)</b> 锁定 90 例患者测试集上的 5 契约策略对比雷达图，QCSI 与 QCSI+VIPR 在遗憾降幅、有害源召回和 BADE 上全面领先。</sub>
+<td width="45%" align="center" valign="middle">
+  <img src="docs/assets/qcsi_radar.png" width="94%" alt="定量证据合图"><br>
+  <sub><b>定量证据合图。</b><b>(a)</b> 6 类污染族上关系证据相对一元证据的 &Delta;AUROC 对比（<i>n</i> = 480 患者）；<b>(b)</b> 锁定 90 例患者测试集上的 5 契约策略对比雷达图，QCSI 与 QCSI+VIPR 在遗憾降幅、有害源召回和 BADE 上全面领先。</sub>
 </td>
 </tr>
 </table>

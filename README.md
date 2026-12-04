@@ -24,7 +24,7 @@
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Venue-AAAI%202027-1F7A74" alt="AAAI 2027">
+<img src="https://img.shields.io/badge/Venue-AAAI%202027-26466D" alt="AAAI 2027">
 <img src="https://img.shields.io/badge/Python-3.10%2B-2E6DA4?logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
 <img src="https://img.shields.io/badge/License-MIT-lightgrey" alt="License">
@@ -60,13 +60,13 @@ The formulation is made falsifiable through **four contracts**:
 
 <table>
 <tr>
-<td width="42%" align="center" valign="top">
+<td width="55%" align="center" valign="middle">
   <img src="docs/assets/qcsi_vipr.png" width="100%" alt="VIPR Training"><br>
-  <sub><b>VIPR training.</b> MRI-only InfoNCE (&tau; = 0.07) aligns 2-D generated slices with frozen BiomedCLIP image and MRI-text anchors during training without altering QCSI evidence or inference actions.</sub>
+  <sub><b>VIPR training.</b> MRI-only InfoNCE (&tau; = 0.07) aligns synthesized 2-D slices with frozen BiomedCLIP image and MRI-text anchors during training without altering QCSI evidence or inference actions.</sub>
 </td>
-<td width="58%" align="center" valign="top">
-  <img src="docs/assets/qcsi_radar.png" width="100%" alt="Dual Radar Evidence"><br>
-  <sub><b>(a)</b> Relational vs. unary &Delta;AUROC across six corruption families (<i>n</i> = 480 patients): relational evidence dominates spatial inconsistency while unary statistics dominate intensity/visibility defects. <b>(b)</b> Five-contract radar on 90 locked patients comparing QCSI, QCSI+VIPR, soft attenuation, and capacity-matched comparators.</sub>
+<td width="45%" align="center" valign="middle">
+  <img src="docs/assets/qcsi_radar.png" width="94%" alt="Unified Quantitative Evidence"><br>
+  <sub><b>Unified quantitative evidence.</b> <b>(a)</b> Relational vs. unary &Delta;AUROC across six corruption families (<i>n</i> = 480 patients). <b>(b)</b> Five-contract policy radar on 90 locked patients comparing QCSI, QCSI+VIPR, soft attenuation, and capacity-matched comparators.</sub>
 </td>
 </tr>
 </table>
@@ -180,7 +180,7 @@ QCSI
 ├── data/percase/                 per-case utility and evidence arrays
 ├── results/                      summary JSON/CSV archives grouped by testbed
 ├── experiments/                  BraTS MRI, CodeBrain, IXI, SEN12MS-CR, SEN12MS-CR-TS pipelines
-├── docs/assets/                  paper overview, VIPR, and dual-radar figures
+├── docs/assets/                  paper overview, VIPR, and quantitative figures
 └── tests/                        unit and smoke tests
 ```
 
