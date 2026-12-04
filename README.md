@@ -46,10 +46,10 @@ Existing methods either assign **soft weights** (leaving nonzero computational p
 
 We introduce **Quality-Conditional Set Intervention (QCSI)**, which operationalizes source reliability jointly over the tuple `(source set, target, action, generator)` as:
 1. **Counterfactual executable utility** — the signed fidelity change $U_i^t(S) = L_S - L_{S\setminus\{i\}}$ realized by physically deleting source $i$ and regenerating through the generator's subset interface; and
-2. **Absolute output feasibility** — simultaneous Bonferroni certification ($1{-}\alpha = 0.90$) across all nonempty retained subsets $\mathcal{P}_+(S)$, decoupling relative gain from absolute safety so the policy **abstains** when no subset is safe.
+2. **Absolute output feasibility** — simultaneous Bonferroni certification ($1{-}\alpha = 0.90$) across all nonempty retained subsets $\mathcal{P}_+(S)$, decoupling relative gain from absolute safety so the policy executes the certified beneficial subset minimizing the upper loss bound, falls back to certified keep-all when no drop is beneficial, or **abstains** when no subset qualifies.
 
 The formulation is made falsifiable through **four contracts**:
-- **Harmful-source deletion** — realize feasible gain when oracle utility $U_b^t(S) > \delta_{\mathrm{gain}}$.
+- **Harmful-source deletion** — realize feasible gain when leave-one-out utility $U_b^t(S) > \delta_{\mathrm{gain}}$.
 - **Clean-source retention** — clean source addition remains non-inferior and rarely dropped.
 - **Addition–deletion equivalence (BADE)** — adding then physically dropping a harmful source matches never adding it.
 - **Selective generation** — lower retained risk $\mathcal{R}$ at matched coverage $\mathcal{C}$ under a common refusal cost.
@@ -62,19 +62,19 @@ The formulation is made falsifiable through **four contracts**:
 <tr>
 <td width="55%" align="center" valign="middle">
   <img src="docs/assets/qcsi_vipr.png" width="100%" alt="VIPR Training"><br>
-  <sub><b>VIPR training.</b> MRI-only InfoNCE (&tau; = 0.07) aligns synthesized 2-D slices with frozen BiomedCLIP image and MRI-text anchors during training without altering QCSI evidence or inference actions.</sub>
+  <sub><b>VIPR training.</b> MRI-only, training-only InfoNCE (&tau; = 0.07) aligns synthesized 2-D slices with frozen BiomedCLIP image and MRI-text prototypes to supervise <i>P</i><sub>&psi;</sub> and <i>G</i><sub>&theta;</sub>, leaving the QCSI inference procedure unchanged.</sub>
 </td>
 <td width="45%" align="center" valign="middle">
   <img src="docs/assets/qcsi_radar.png" width="94%" alt="Unified Quantitative Evidence"><br>
-  <sub><b>Unified quantitative evidence.</b> <b>(a)</b> Relational vs. unary &Delta;AUROC across six corruption families (<i>n</i> = 480 patients). <b>(b)</b> Five-contract policy radar on 90 locked patients comparing QCSI, QCSI+VIPR, soft attenuation, and capacity-matched comparators.</sub>
+  <sub><b>Unified quantitative evidence.</b> <b>(a)</b> Relational vs. unary &Delta;AUROC across six corruption families (<i>n</i> = 480 patients). <b>(b)</b> Four-contract policy profile (five metrics) on 90 locked patients comparing QCSI, QCSI+VIPR, soft attenuation, and capacity-matched comparators.</sub>
 </td>
 </tr>
 </table>
 
 ### Key Components of QCSI
-- **Dual-channel identity-preserving evidence**: combines standardized unary statistics $u_i$ (gradient energy, foreground quantiles, coverage) with target-space relational disagreement $c_i^t$ derived from singleton generator outputs $p_i^t = G(X_{\{i\}}, t)$. Per **Proposition 1**, symmetric $K=2$ disagreement cannot assign blame without unary asymmetry, so $c_i^t$ is active at $K=3$ and disabled at $K=2$.
+- **Dual-channel per-source evidence**: combines standardized unary statistics $u_i$ (gradient energy, foreground quantiles, coverage) with target-space relational disagreement $c_i^t$ derived from singleton generator outputs $p_i^t = G(X_{\{i\}}, t)$. Per **Proposition 1**, symmetric $K=2$ disagreement cannot identify which source to drop without unary cues, so $c_i^t$ is active at $K=3$ and disabled at $K=2$.
 - **Signed-monotone proposer & permutation-invariant lattice verifier**: scores every canonical nonempty subset $A \in \mathcal{P}_+(S)$ directly against generator-executed raw losses $L_A$ and structural guardrails.
-- **Simultaneous Bonferroni certification & physical regeneration**: selects the lowest upper-bound certified beneficial subset ($U_A \le \gamma_t$, $U_A \le \tau_{|A|,t}$, $U_{m,A}^g \le \gamma_{m,t}$, $B_A > \delta_{\mathrm{gain}}$), physically zeroes dropped paths before regeneration, or **abstains** when $\mathcal{F} = \varnothing$.
+- **Simultaneous Bonferroni certification & physical regeneration**: selects the certified beneficial subset minimizing the upper loss bound ($U_A \le \gamma_t$, $U_A \le \tau_{|A|,t}$, $U_{m,A}^g \le \gamma_{m,t}$, $B_A > \delta_{\mathrm{gain}}$) and removes dropped computational paths during final regeneration, falls back to certified keep-all when no drop is beneficial, or **abstains** otherwise.
 
 ---
 
@@ -83,13 +83,13 @@ The formulation is made falsifiable through **four contracts**:
 ### Four-Tier Evaluation Arc
 | Tier | Question | Domain / Cohort | Core Finding |
 | :---: | :--- | :--- | :--- |
-| **Tier 1** | Is source harm removable and relational? | Multi-contrast BraTS MRI ($K=3$, 480 patients, 6 families) | Oracle deletion gains **+0.0350 SSIM** (`[0.0328, 0.0372]`); relational evidence dominates spatial errors (subject swap **+0.4124**, misregistration **+0.1297** $\Delta$AUROC), while unary dominates noise (**−0.3677**), dropout (**−0.1641**), and bias (**−0.1273**). |
-| **Tier 2** | Does a corruption label determine utility? | Frozen CodeBrain cross-generator audit (420 patients, 3,360 cases) | Removing bias field **lowers** SSIM (**−0.0051 / −0.0053**), whereas removing noise raises SSIM (**+0.2293 / +0.2362**) while degrading HF retention (**−0.0874**) and lesion boundary (**+0.0083**). |
+| **Tier 1** | Is source harm removable and relational? | Multi-contrast BraTS MRI ($K=3$, 480 patients, 6 families) | Label-informed deletion gains **+0.0350 SSIM** (`[0.0328, 0.0372]`); relational evidence dominates spatial errors (subject swap **+0.4124**, misregistration **+0.1297** $\Delta$AUROC), while unary dominates noise (**−0.3677**), dropout (**−0.1641**), and bias (**−0.1273**); equalized mean **−0.0223** ($p=0.1276$). |
+| **Tier 2** | Does a corruption label determine utility? | Frozen CodeBrain cross-generator audit (420 patients, 3,360 cases) | Deleting bias-field-corrupted inputs **lowers** SSIM (**−0.0051 / −0.0053**), whereas deleting noisy inputs raises SSIM (**+0.2293 / +0.2362**) while degrading HF retention (**−0.0874**) and lesion boundary (**+0.0083**). |
 | **Tier 3** | Does QCSI beat soft attenuation & comparators? | Locked 90-patient policy test (10,000 patient-bootstrap draws) | QCSI cuts action regret by **73%** vs. keep-all and **51%** vs. matched-soft across all four contracts; QCSI+VIPR further improves regret and non-CLIP segmentation Dice (**+0.022**). |
-| **Tier 4** | What transfers across imaging physics? | Natural-cloud SEN12MS-CR SAR–optical ($K=2$, 43 holdout ROIs) | Perfect unary cloud recognition (**1.0000/1.0000** AUROC/AUPRC) coexists with a negative optical-drop effect (**−0.0055** SSIM); unadapted QCSI **correctly abstains** on all 13 heavy-cloud ROIs. |
+| **Tier 4** | What transfers across imaging physics? | Natural-cloud SEN12MS-CR SAR–optical ($K=2$, 43 held-out ROIs) | Perfect unary cloud recognition (**1.0000/1.0000** AUROC/AUPRC) coexists with a negative mean optical-drop effect (**−0.0055** SSIM, 95% CI strictly below zero); unadapted QCSI **correctly abstains** on all 13 heavy-cloud ROIs. |
 
 ### Locked 90-Patient Learned Policy Evaluation (Table 7)
-| Method | $R_{\mathrm{act}}\downarrow$ | RecovMargin $\uparrow$ | HarmRec $\uparrow$ | CleanFD $\downarrow$ | $D_{\mathrm{BADE}}\downarrow$ | Coverage | RetRisk $\downarrow$ |
+| Method | $R_{\mathrm{act}}\downarrow$ | Recov. $\uparrow$ | HarmRec $\uparrow$ | CleanFD $\downarrow$ | $D_{\mathrm{BADE}}\downarrow$ | Coverage | RetRisk $\downarrow$ |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | Keep-all | 0.0350 | -- | 0.0000 | 0.0000 | 0.0000 | 1.0000 | 0.0350 |
 | Matched-soft | 0.0195 | 0.4429 | 0.3816 | 0.0521 | 0.0038 | 1.0000 | 0.0195 |
@@ -97,7 +97,7 @@ The formulation is made falsifiable through **four contracts**:
 | DyMo-adapted | 0.0163 | -- | 0.3924 | 0.0692 | 0.0049 | 1.0000 | -- |
 | **QCSI (full-hard)** | **0.0095** | **0.7286** | **0.6824** | 0.0713 | **0.0021** | 0.9215 | **0.0078** |
 | **QCSI+VIPR** | **0.0081** | **0.7686** | **0.7041** | 0.0682 | **0.0019** | 0.9314 | **0.0066** |
-| *Oracle (upper bound)* | *0.0000* | *1.0000* | *1.0000* | *0.0000* | *0.0000* | *1.0000* | *0.0000* |
+| *Oracle (strict min-loss bound)* | *0.0000* | *1.0000* | *1.0000* | *0.0000* | *0.0000* | *1.0000* | *0.0000* |
 
 ---
 
@@ -202,7 +202,7 @@ If you find this paper or codebase useful in your research, please cite our **AA
 
 ## 🙏 Acknowledgments
 
-This work was supported in part by the National Natural Science Foundation of China (General Program, Grant No. 82372052; Joint Fund, Grant No. U24A20757).
+This work was supported in part by the National Natural Science Foundation of China (General Program, Grant No. 82372052; Joint Fund, Grant No. U24A20757), and by the Taishan Industrial Experts Program under Grant tscx202312131.
 
 ## 📄 License
 

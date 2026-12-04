@@ -46,7 +46,7 @@
 
 本文提出 **质量条件集合干预（Quality-Conditional Set Intervention, QCSI）**，在四元组 `(源集合, 目标, 动作, 生成器)` 上联合定义源可靠性：
 1. **反事实可执行效用**：通过生成器的合法子集接口物理删除源 $i$ 并重新生成所实现的有符号保真度变化 $U_i^t(S) = L_S - L_{S\setminus\{i\}}$；
-2. **绝对输出可行性认证**：在整个非空保留子集格 $\mathcal{P}_+(S)$ 上进行 Bonferroni 联合置信区间认证（名义覆盖率 $1{-}\alpha = 0.90$），将相对收益与绝对安全解耦；当没有任何子集满足安全护栏时主动**拒识（Abstain）**。
+2. **绝对输出可行性认证**：在整个非空保留子集格 $\mathcal{P}_+(S)$ 上进行 Bonferroni 联合置信区间认证（名义覆盖率 $1{-}\alpha = 0.90$），将相对收益与绝对安全解耦；优先执行损失上界最低的认证有益子集，无有益删源时回退至认证全保留（Keep-all），无任何子集满足安全护栏时主动**拒识（Abstain）**。
 
 整个框架由**四项可证伪契约**检验：有害源删除（Deletion）、干净源保留（Retention）、增删等价性（BADE）以及选择性生成风险控制（Selective Risk）。
 
@@ -58,11 +58,11 @@
 <tr>
 <td width="55%" align="center" valign="middle">
   <img src="docs/assets/qcsi_vipr.png" width="100%" alt="VIPR 训练框架"><br>
-  <sub><b>VIPR 训练。</b>仅在 MRI 训练阶段利用冻结 BiomedCLIP 图像编码器与文本锚点进行 InfoNCE（&tau;=0.07）对齐，不改变 QCSI 推理证据与动作机制。</sub>
+  <sub><b>VIPR 训练。</b>仅在 MRI 训练阶段利用冻结 BiomedCLIP 图像编码器与文本原型进行 InfoNCE（&tau;=0.07）对齐以监督 <i>P</i><sub>&psi;</sub> 和 <i>G</i><sub>&theta;</sub>，不改变 QCSI 推理流程。</sub>
 </td>
 <td width="45%" align="center" valign="middle">
   <img src="docs/assets/qcsi_radar.png" width="94%" alt="定量证据合图"><br>
-  <sub><b>定量证据合图。</b><b>(a)</b> 6 类污染族上关系证据相对一元证据的 &Delta;AUROC 对比（<i>n</i> = 480 患者）；<b>(b)</b> 锁定 90 例患者测试集上的 5 契约策略对比雷达图，QCSI 与 QCSI+VIPR 在遗憾降幅、有害源召回和 BADE 上全面领先。</sub>
+  <sub><b>定量证据合图。</b><b>(a)</b> 6 类污染族上关系证据相对一元证据的 &Delta;AUROC 对比（<i>n</i> = 480 患者）；<b>(b)</b> 锁定 90 例患者测试集上的四契约（五项指标）策略对比雷达图，QCSI 与 QCSI+VIPR 在遗憾降幅、有害源召回和 BADE 上全面领先。</sub>
 </td>
 </tr>
 </table>
@@ -71,7 +71,7 @@
 
 ## 📊 核心实验结论（AAAI 2027）
 
-- **Tier 1（多对比度脑 MRI 前提验证，480 例患者）**：理想物理删除平均提升 **+0.0350 SSIM**；关系证据在空间不一致类（Subject swap **+0.4124**、Misregistration **+0.1297** $\Delta$AUROC）占绝对优势，而一元统计在强度/可见度缺陷类（Noise **−0.3677**、Dropout **−0.1641**、Bias **−0.1273**）占优，双通道互补不可或缺。
+- **Tier 1（多对比度脑 MRI 前提验证，480 例患者）**：标签引导物理删除（Label-informed deletion）平均提升 **+0.0350 SSIM**；关系证据在空间不一致类（Subject swap **+0.4124**、Misregistration **+0.1297** $\Delta$AUROC）占绝对优势，而一元统计在强度/可见度缺陷类（Noise **−0.3677**、Dropout **−0.1641**、Bias **−0.1273**）占优（族均差 **−0.0223**，$p=0.1276$），双通道互补不可或缺。
 - **Tier 2（跨生成器与多指标审计，CodeBrain，420 例患者）**：同一伪影标签不能直接决定删除效用——删除 Bias field 会**降低** SSIM（**−0.0051 / −0.0053**）；删除 Noise 虽大幅提高 SSIM（**+0.2293 / +0.2362**），但同时损伤高频保留（**−0.0874**）与病灶边界保真度（**+0.0083**）。
 - **Tier 3（锁定 90 例患者策略评测）**：QCSI 将动作遗憾（Action Regret）相比 Keep-all 降低 **73%**（`0.0350 → 0.0095`），相比同容量软衰减（Matched-soft）降低 **51%**（`0.0195 → 0.0095`）；结合训练期 VIPR 后进一步降至 **0.0081**，同时将独立非 CLIP 肿瘤分割指标提升 **+0.022 Dice**。
 - **Tier 4（跨成像物理迁移，SEN12MS-CR 真实含云 SAR–光学，$K=2$）**：云检测达到完美精度（AUROC/AUPRC **1.0000 / 1.0000**），但删除含云光学输入反而产生负效应（**−0.0055 SSIM**）；直接冻结迁移的 QCSI 在全部 13 个重云 ROI 上**正确触发拒识（Abstain）**，避免负迁移伤害。
@@ -114,7 +114,7 @@ python -m reproduce.make_figures       # 重新生成定量数据图
 
 ## 🙏 致谢（Acknowledgments）
 
-本研究受国家自然科学基金项目资助（面上项目，批准号：82372052；联合基金项目，批准号：U24A20757）。
+本研究受国家自然科学基金项目资助（面上项目，批准号：82372052；联合基金项目，批准号：U24A20757），并受泰山产业领军人才工程项目资助（项目编号：tscx202312131）。
 
 ## 📄 开源协议
 
