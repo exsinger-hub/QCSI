@@ -24,6 +24,7 @@
 </p>
 
 <p>
+<a href="https://arxiv.org/abs/2612.07968"><img src="https://img.shields.io/badge/arXiv-2612.07968-b31b1b?logo=arxiv&logoColor=white" alt="arXiv"></a>
 <img src="https://img.shields.io/badge/Venue-AAAI%202027-26466D" alt="AAAI 2027">
 <img src="https://img.shields.io/badge/Python-3.10%2B-2E6DA4?logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
@@ -188,21 +189,19 @@ QCSI
 
 ## 📌 Citation
 
-If you find this paper or codebase useful in your research, please cite our **AAAI 2027** paper:
+If you find this paper or codebase useful in your research, please cite our paper ([arXiv:2612.07968](https://arxiv.org/abs/2612.07968)):
 
 ```bibtex
-@inproceedings{yuan2027qcsi,
-  title     = {To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation},
-  author    = {Yuan, Feng and Hu, Dingdu and Xuan, Xi and Hua, Menglei and Wang, Lanfeng and Li, Haoyue and Luo, Guoping and Ye, Yuehua and Gao, Xin},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)},
-  year      = {2027},
-  url       = {https://github.com/exsinger-hub/QCSI}
+@misc{yuan2026dropqualityconditionalsetintervention,
+  title         = {To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation},
+  author        = {Feng Yuan and Dingdu Hu and Xi Xuan and Menglei Hua and Lanfeng Wang and Haoyue Li and Guoping Luo and Yuehua Ye and Xin Gao},
+  year          = {2026},
+  eprint        = {2612.07968},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.07968}
 }
 ```
-
-## 🙏 Acknowledgments
-
-This work was supported in part by the National Natural Science Foundation of China (General Program, Grant No. 82372052; Joint Fund, Grant No. U24A20757), and by the Taishan Industrial Experts Program under Grant tscx202312131.
 
 ## 📄 License
 

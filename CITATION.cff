@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this paper, code, or data, please cite our AAAI 2027 work below."
+message: "If you use this paper, code, or data, please cite our arXiv paper below."
 title: "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation"
 type: software
 authors:
@@ -25,9 +25,9 @@ authors:
 repository-code: "https://github.com/exsinger-hub/QCSI"
 license: MIT
 version: 1.0.0
-date-released: 2026-12-03
+date-released: 2026-12-04
 preferred-citation:
-  type: conference-paper
+  type: article
   title: "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation"
   authors:
     - family-names: "Yuan"
@@ -48,6 +48,9 @@ preferred-citation:
       given-names: "Yuehua"
     - family-names: "Gao"
       given-names: "Xin"
-  collection-title: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)"
-  year: 2027
-  url: "https://github.com/exsinger-hub/QCSI"
+  journal: "arXiv preprint arXiv:2612.07968"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.07968"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.07968"
