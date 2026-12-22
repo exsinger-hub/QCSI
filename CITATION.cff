@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this paper, code, or data, please cite our arXiv paper below."
+title: "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation"
+type: software
+authors:
+  - family-names: "Yuan"
+    given-names: "Feng"
+    email: "yuanfeng2317@mail.ustc.edu.cn"
+  - family-names: "Hu"
+    given-names: "Dingdu"
+  - family-names: "Xuan"
+    given-names: "Xi"
+  - family-names: "Hua"
+    given-names: "Menglei"
+  - family-names: "Wang"
+    given-names: "Lanfeng"
+  - family-names: "Li"
+    given-names: "Haoyue"
+  - family-names: "Luo"
+    given-names: "Guoping"
+  - family-names: "Ye"
+    given-names: "Yuehua"
+  - family-names: "Gao"
+    given-names: "Xin"
+repository-code: "https://github.com/exsinger-hub/QCSI"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-04
+preferred-citation:
+  type: article
+  title: "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation"
+  authors:
+    - family-names: "Yuan"
+      given-names: "Feng"
+    - family-names: "Hu"
+      given-names: "Dingdu"
+    - family-names: "Xuan"
+      given-names: "Xi"
+    - family-names: "Hua"
+      given-names: "Menglei"
+    - family-names: "Wang"
+      given-names: "Lanfeng"
+    - family-names: "Li"
+      given-names: "Haoyue"
+    - family-names: "Luo"
+      given-names: "Guoping"
+    - family-names: "Ye"
+      given-names: "Yuehua"
+    - family-names: "Gao"
+      given-names: "Xin"
+  journal: "arXiv preprint arXiv:2612.07968"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.07968"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.07968"
